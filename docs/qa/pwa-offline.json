@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-24",
+  "url": "http://127.0.0.1:4173/",
+  "build": "final 0.2.0-m1 production build (dist)",
+  "serviceWorker": { "ready": true, "active": true, "controller": true, "scope": "http://127.0.0.1:4173/" },
+  "online": "title -> start -> explore loaded; BGM resources requested",
+  "offline": { "setOffline": true, "reload": true, "navigatorOnLine": false, "title": "萱萱的星灵世界", "booted": true, "canvasLogicalWidth": 480, "startAfterOffline": { "screen": "explore", "booted": true, "heroX": 138 } },
+  "pageErrors": [],
+  "screenshot": "docs/screenshots/offline-preview.png",
+  "note": "未首次缓存的 BGM 曲目离线不可用；应用壳、代码像素、Phaser 与数据可离线运行。"
+}

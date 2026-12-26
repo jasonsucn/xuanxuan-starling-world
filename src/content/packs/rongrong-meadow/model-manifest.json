@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    { "key": "world", "src": "assets/pixel/world-panorama-1440x270.png", "kind": "image" },
+    { "key": "dots", "src": "assets/pixel/spritesheet-1x.png", "kind": "spritesheet", "frameWidth": 38, "frameHeight": 40 },
+    { "key": "sparrow", "src": "assets/pixel/extra/sparrow-v2-sheet.png", "kind": "spritesheet", "frameWidth": 52, "frameHeight": 55 },
+    { "key": "battleBg", "src": "assets/pixel/battle-bg-480x270.png", "kind": "image" },
+    { "key": "luluIdle", "src": "assets/pixel/lulu-snail-idle-82x68.png", "kind": "image" },
+    { "key": "luluBob", "src": "assets/pixel/lulu-snail-bob-82x68.png", "kind": "image" },
+    { "key": "luluWorld", "src": "assets/pixel/extra/lulu-world.png", "kind": "image" },
+    { "key": "rabbitWorld", "src": "assets/pixel/extra/rabbit-world.png", "kind": "image" },
+    { "key": "rabbitIdle", "src": "assets/pixel/extra/rabbit-battle-idle.png", "kind": "image" },
+    { "key": "rabbitBob", "src": "assets/pixel/extra/rabbit-battle-bob.png", "kind": "image" },
+    { "key": "owlWorld", "src": "assets/pixel/extra/owl-world.png", "kind": "image" },
+    { "key": "owlIdle", "src": "assets/pixel/extra/owl-battle-idle.png", "kind": "image" },
+    { "key": "owlBob", "src": "assets/pixel/extra/owl-battle-bob.png", "kind": "image" },
+    { "key": "heroBack", "src": "assets/pixel/xuanxuan-back-battle-62x80.png", "kind": "image" },
+    { "key": "yayaBattle", "src": "assets/pixel/yaya-battle-50x46.png", "kind": "image" },
+    { "key": "pixelStar", "src": "assets/pixel/icons/star.png", "kind": "image" },
+    { "key": "rotor0", "src": "assets/pixel/extra/rotor-0.png", "kind": "image" },
+    { "key": "rotor1", "src": "assets/pixel/extra/rotor-1.png", "kind": "image" },
+    { "key": "rotor2", "src": "assets/pixel/extra/rotor-2.png", "kind": "image" },
+    { "key": "rotor3", "src": "assets/pixel/extra/rotor-3.png", "kind": "image" },
+    { "key": "rotor4", "src": "assets/pixel/extra/rotor-4.png", "kind": "image" },
+    { "key": "rotor5", "src": "assets/pixel/extra/rotor-5.png", "kind": "image" },
+    { "key": "rotor6", "src": "assets/pixel/extra/rotor-6.png", "kind": "image" },
+    { "key": "rotor7", "src": "assets/pixel/extra/rotor-7.png", "kind": "image" },
+    { "key": "grass0", "src": "assets/pixel/extra/grass-0.png", "kind": "image" },
+    { "key": "grass1", "src": "assets/pixel/extra/grass-1.png", "kind": "image" },
+    { "key": "grass2", "src": "assets/pixel/extra/grass-2.png", "kind": "image" },
+    { "key": "flower0", "src": "assets/pixel/extra/flower-0.png", "kind": "image" },
+    { "key": "flower1", "src": "assets/pixel/extra/flower-1.png", "kind": "image" },
+    { "key": "flower2", "src": "assets/pixel/extra/flower-2.png", "kind": "image" },
+    { "key": "butterfly0-0", "src": "assets/pixel/extra/butterfly-0-0.png", "kind": "image" },
+    { "key": "butterfly0-1", "src": "assets/pixel/extra/butterfly-0-1.png", "kind": "image" },
+    { "key": "butterfly1-0", "src": "assets/pixel/extra/butterfly-1-0.png", "kind": "image" },
+    { "key": "butterfly1-1", "src": "assets/pixel/extra/butterfly-1-1.png", "kind": "image" },
+    { "key": "butterfly2-0", "src": "assets/pixel/extra/butterfly-2-0.png", "kind": "image" },
+    { "key": "butterfly2-1", "src": "assets/pixel/extra/butterfly-2-1.png", "kind": "image" }
+  ],
+  "animations": [
+    { "key": "hero-down-walk", "texture": "dots", "start": 0, "end": 3, "frameRate": 8.6, "repeat": -1 },
+    { "key": "hero-up-walk", "texture": "dots", "start": 6, "end": 9, "frameRate": 8.6, "repeat": -1 },
+    { "key": "hero-side-walk", "texture": "dots", "start": 12, "end": 15, "frameRate": 8.6, "repeat": -1 },
+    { "key": "yaya-hop", "texture": "dots", "start": 24, "end": 27, "frameRate": 7.2, "repeat": -1 },
+    { "key": "sparrow-fly", "texture": "sparrow", "start": 0, "end": 3, "frameRate": 9, "repeat": -1 }
+  ],
+  "actors": [
+    {
+      "id": "xuanxuan",
+      "name": "萱萱",
+      "world": {
+        "kind": "player", "texture": "dots", "idleFrame": 18, "origin": [0.5, 1], "depth": 5,
+        "walkAnims": { "down": "hero-down-walk", "up": "hero-up-walk", "side": "hero-side-walk" },
+        "idleFrames": { "down": [18, 19], "up": [20, 21], "side": [22, 23] }, "idleFps": 1.6
+      },
+      "battle": { "textures": ["heroBack"], "origin": [0.5, 1], "x": 338, "y": 195, "depth": 6, "motion": { "type": "float", "toY": 193, "durationMs": 1700 } },
+      "ui": { "portrait": "assets/pixel/icons/portrait.png" }
+    },
+    {
+      "id": "yaya",
+      "name": "芽芽",
+      "world": {
+        "kind": "follower", "texture": "dots", "frame": 28, "origin": [0.5, 1], "depth": 4, "anim": "yaya-hop",
+        "idleFrames": [28, 29], "idleFps": 1.6, "initialOffset": -31, "lag": 3.0, "minX": 24, "maxX": 1420,
+        "groundOffsetY": 1, "groundTargetSideOffset": -30, "groundTargetLeftOffset": 30, "groundTargetRightOffset": -30
+      },
+      "battle": { "textures": ["dots"], "frame": 24, "anim": "yaya-hop", "origin": [0.5, 1], "x": 278, "y": 190, "depth": 5, "motion": { "type": "scaleY", "scale": 1.04, "durationMs": 900 } },
+      "ui": { "portrait": "assets/pixel/icons/leaf.png" }
+    },
+    {
+      "id": "windbell-sparrow",
+      "name": "风铃雀",
+      "world": {
+        "kind": "follower", "texture": "sparrow", "frame": 0, "origin": [0.5, 0.5], "depth": 7, "anim": "sparrow-fly",
+        "initialOffset": -26, "lag": 2.7, "minX": 24, "maxX": 1420,
+        "hoverYOffset": -58, "bobAmp": 4, "bobFreq": 2.4, "hoverTargetLeftOffset": 22, "hoverTargetRightOffset": -24, "flipWithMoveDir": true
+      },
+      "battle": { "textures": ["sparrow"], "frame": 0, "anim": "sparrow-fly", "origin": [0.5, 0.5], "x": 374, "y": 122, "depth": 8, "flipX": true, "motion": { "type": "float", "toY": 116, "durationMs": 1300 } },
+      "ui": { "portrait": "assets/pixel/icons/feather.png" }
+    },
+    {
+      "id": "lulu",
+      "name": "露露蜗",
+      "world": {
+        "kind": "wild", "texture": "luluWorld", "frame": 0, "origin": [0.5, 0.9], "depth": 4,
+        "bobAmp": 2, "bobDurationMs": 760, "interactionRadiusBonus": 10, "blockOffset": 36, "autoApproachOffset": 40,
+        "friendMark": { "texture": "pixelStar", "offsetY": -25, "bobAmp": 1.5, "bobFreq": 2, "rotateMs": 5000, "scale": 0.55 }
+      },
+      "battle": { "textures": ["luluIdle", "luluBob"], "origin": [0.5, 1], "x": 154, "y": 190, "depth": 4, "motion": { "type": "frameSwap", "intervalMs": 520 } },
+      "ui": { "portrait": "assets/pixel/extra/lulu-world.png" }
+    },
+    {
+      "id": "lingling-rabbit",
+      "name": "铃铃兔",
+      "world": {
+        "kind": "wild", "texture": "rabbitWorld", "frame": 0, "origin": [0.5, 0.95], "depth": 4,
+        "bobAmp": 2, "bobDurationMs": 680, "interactionRadiusBonus": 10, "blockOffset": 37, "autoApproachOffset": 40,
+        "friendMark": { "texture": "pixelStar", "offsetY": -48, "bobAmp": 1.6, "bobFreq": 2.1, "rotateMs": 4200, "scale": 0.55 }
+      },
+      "battle": { "textures": ["rabbitIdle", "rabbitBob"], "origin": [0.5, 1], "x": 154, "y": 190, "depth": 4, "motion": { "type": "frameSwap", "intervalMs": 680 } },
+      "ui": { "portrait": "assets/pixel/extra/rabbit-world.png" }
+    },
+    {
+      "id": "starlamp-owl",
+      "name": "星灯鸮",
+      "world": {
+        "kind": "wild", "texture": "owlWorld", "frame": 0, "origin": [0.5, 0.96], "depth": 4,
+        "bobAmp": 1.8, "bobDurationMs": 820, "interactionRadiusBonus": 10, "blockOffset": 44, "autoApproachOffset": 42,
+        "friendMark": { "texture": "pixelStar", "offsetY": -56, "bobAmp": 1.6, "bobFreq": 1.9, "rotateMs": 4600, "scale": 0.55 }
+      },
+      "battle": { "textures": ["owlIdle", "owlBob"], "origin": [0.5, 1], "x": 154, "y": 190, "depth": 4, "motion": { "type": "frameSwap", "intervalMs": 760 } },
+      "ui": { "portrait": "assets/pixel/extra/owl-world.png" }
+    }
+  ]
+}

@@ -1,0 +1,457 @@
+{
+  "suite": "xingya-open-v2",
+  "base": "http://127.0.0.1:5190/",
+  "startedAt": "2026-12-25T02:05:29.762Z",
+  "tests": [
+    {
+      "name": "random parent gate changes, computes dynamic answers and gently retries",
+      "ok": true,
+      "prompts": [
+        "5 × 3 = ?",
+        "6 × 6 = ?",
+        "4 × 2 = ?",
+        "9 × 3 = ?"
+      ]
+    },
+    {
+      "name": "learning settings persist and reset defaults without changing time settings",
+      "ok": true
+    },
+    {
+      "name": "exploration separates all HUD and controls from actual sprites",
+      "ok": true,
+      "canvas": {
+        "x": 0,
+        "y": 84,
+        "width": 1446,
+        "height": 595
+      },
+      "actors": {
+        "hero": {
+          "x": 681.066,
+          "y": 341.47272727272724,
+          "width": 82.422,
+          "height": 86.54545454545455
+        },
+        "partner": {
+          "x": 668.0519999999999,
+          "y": 330.6545454545454,
+          "width": 82.422,
+          "height": 86.54545454545455
+        }
+      },
+      "ui": [
+        {
+          "sel": "#hud-explore .world-card",
+          "x": 12,
+          "y": 6.671875,
+          "width": 340,
+          "height": 69.640625
+        },
+        {
+          "sel": "#partnerChip",
+          "x": 366,
+          "y": 11.75,
+          "width": 135.5,
+          "height": 59.5
+        },
+        {
+          "sel": "#btnHudPause",
+          "x": 1390,
+          "y": 19.5,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "sel": "#btnHudSound",
+          "x": 1339,
+          "y": 19.5,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "sel": "#exploreCta",
+          "x": 364.71875,
+          "y": 695.59375,
+          "width": 480,
+          "height": 56
+        },
+        {
+          "sel": "#btnCodex",
+          "x": 868.71875,
+          "y": 710.5,
+          "width": 100.28125,
+          "height": 50
+        },
+        {
+          "sel": "#btnSpirit",
+          "x": 981,
+          "y": 710.5,
+          "width": 100.28125,
+          "height": 50
+        }
+      ],
+      "aspectError": 0.0060096765979116284
+    },
+    {
+      "name": "real map click automatically walks a long distance to exact destination then idles",
+      "ok": true
+    },
+    {
+      "name": "new click immediately reroutes automatic movement",
+      "ok": true
+    },
+    {
+      "name": "building click safely routes to the clinic door instead of through its footprint",
+      "ok": true
+    },
+    {
+      "name": "clinic and shop placeholder interactions remain intact",
+      "ok": true
+    },
+    {
+      "name": "modal cancels path, locks movement and preserves silhouette codex",
+      "ok": true
+    },
+    {
+      "name": "1446x791 command: all three actors fully visible",
+      "ok": true,
+      "canvas": {
+        "x": 0,
+        "y": 169.8125,
+        "width": 966,
+        "height": 543.375
+      },
+      "actors": {
+        "enemy": {
+          "x": 219.3625,
+          "y": 415.3375,
+          "width": 165.025,
+          "height": 136.85
+        },
+        "partner": {
+          "x": 589.6625,
+          "y": 458.6052837321926,
+          "width": 100.625,
+          "height": 92.575
+        },
+        "hero": {
+          "x": 756.9012500000001,
+          "y": 418.5804962096653,
+          "width": 112.29750000000003,
+          "height": 144.9
+        }
+      },
+      "ui": [
+        {
+          "sel": "#battle-panel",
+          "x": 968,
+          "y": 0,
+          "width": 478,
+          "height": 791
+        },
+        {
+          "sel": "#hud-battle .battle-card",
+          "x": 8,
+          "y": 8.5,
+          "width": 445,
+          "height": 74
+        },
+        {
+          "sel": "#hud-battle .battle-card",
+          "x": 513,
+          "y": 8.5,
+          "width": 445,
+          "height": 74
+        },
+        {
+          "sel": "#btnBattlePause",
+          "x": 461,
+          "y": 23.5,
+          "width": 44,
+          "height": 44
+        }
+      ],
+      "aspectError": 0
+    },
+    {
+      "name": "energy basic attack is genuinely quiz-free and executes a normal HP round",
+      "ok": true
+    },
+    {
+      "name": "1446x791 quiz: all three actors fully visible",
+      "ok": true,
+      "canvas": {
+        "x": 0,
+        "y": 169.8125,
+        "width": 966,
+        "height": 543.375
+      },
+      "actors": {
+        "enemy": {
+          "x": 219.3625,
+          "y": 415.3375,
+          "width": 165.025,
+          "height": 136.85
+        },
+        "partner": {
+          "x": 589.6625,
+          "y": 459.54977885956447,
+          "width": 100.625,
+          "height": 92.575
+        },
+        "hero": {
+          "x": 756.9012500000001,
+          "y": 418.82372124124174,
+          "width": 112.29750000000003,
+          "height": 144.9
+        }
+      },
+      "ui": [
+        {
+          "sel": "#battle-panel",
+          "x": 968,
+          "y": 0,
+          "width": 478,
+          "height": 791
+        },
+        {
+          "sel": "#hud-battle .battle-card",
+          "x": 8,
+          "y": 8.5,
+          "width": 445,
+          "height": 74
+        },
+        {
+          "sel": "#hud-battle .battle-card",
+          "x": 513,
+          "y": 8.5,
+          "width": 445,
+          "height": 74
+        },
+        {
+          "sel": "#btnBattlePause",
+          "x": 461,
+          "y": 23.5,
+          "width": 44,
+          "height": 44
+        }
+      ],
+      "aspectError": 0
+    },
+    {
+      "name": "1446x791 cooldown: all three actors fully visible",
+      "ok": true,
+      "canvas": {
+        "x": 0,
+        "y": 169.8125,
+        "width": 966,
+        "height": 543.375
+      },
+      "actors": {
+        "enemy": {
+          "x": 219.3625,
+          "y": 415.3375,
+          "width": 165.025,
+          "height": 136.85
+        },
+        "partner": {
+          "x": 589.6625,
+          "y": 456.87783947083034,
+          "width": 100.625,
+          "height": 92.575
+        },
+        "hero": {
+          "x": 756.9012500000001,
+          "y": 419.2459215318785,
+          "width": 112.29750000000003,
+          "height": 144.9
+        }
+      },
+      "ui": [
+        {
+          "sel": "#battle-panel",
+          "x": 968,
+          "y": 0,
+          "width": 478,
+          "height": 791
+        },
+        {
+          "sel": "#hud-battle .battle-card",
+          "x": 8,
+          "y": 8.5,
+          "width": 445,
+          "height": 74
+        },
+        {
+          "sel": "#hud-battle .battle-card",
+          "x": 513,
+          "y": 8.5,
+          "width": 445,
+          "height": 74
+        },
+        {
+          "sel": "#btnBattlePause",
+          "x": 461,
+          "y": 23.5,
+          "width": 44,
+          "height": 44
+        }
+      ],
+      "aspectError": 0
+    },
+    {
+      "name": "energy enhanced requires quiz; wrong never changes HP/round/cooldown; correct resumes exactly one round",
+      "ok": true,
+      "prompt": "10 − 7 = ?",
+      "answer": 3,
+      "before": {
+        "round": 2,
+        "playerHp": 43,
+        "enemyHp": 37,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "after": {
+        "round": 3,
+        "playerHp": 38,
+        "enemyHp": 15,
+        "cooldowns": [
+          0,
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "1446x791 result: all three actors fully visible",
+      "ok": true,
+      "canvas": {
+        "x": 0,
+        "y": 169.8125,
+        "width": 966,
+        "height": 543.375
+      },
+      "actors": {
+        "enemy": {
+          "x": 205.63461076800027,
+          "y": 441.418006669464,
+          "width": 178.1378535693043,
+          "height": 136.92523752825323
+        },
+        "partner": {
+          "x": 589.6625,
+          "y": 454.2720869488283,
+          "width": 100.625,
+          "height": 92.575
+        },
+        "hero": {
+          "x": 756.9012500000001,
+          "y": 417.97626274746847,
+          "width": 112.29750000000003,
+          "height": 144.9
+        }
+      },
+      "ui": [
+        {
+          "sel": "#battle-panel",
+          "x": 968,
+          "y": 0,
+          "width": 478,
+          "height": 791
+        },
+        {
+          "sel": "#hud-battle .battle-card",
+          "x": 8,
+          "y": 6,
+          "width": 445,
+          "height": 90.34375
+        },
+        {
+          "sel": "#hud-battle .battle-card",
+          "x": 513,
+          "y": 14.171875,
+          "width": 445,
+          "height": 74
+        },
+        {
+          "sel": "#btnBattlePause",
+          "x": 461,
+          "y": 29.171875,
+          "width": 44,
+          "height": 44
+        }
+      ],
+      "aspectError": 0
+    },
+    {
+      "name": "invitation question gates capture, XP, win totals and codex unlock in every mode",
+      "ok": true
+    },
+    {
+      "name": "capture unlocks full codex and changes the actual follower sprite",
+      "ok": true
+    },
+    {
+      "name": "strict mode gates even basic skills and retains gentle wrong-answer retries",
+      "ok": true
+    },
+    {
+      "name": "relaxed skills are quiz-free while victory still requires an invitation question",
+      "ok": true
+    },
+    {
+      "name": "defeat needs no invitation, removes wild spirit and increments loss exactly once",
+      "ok": true
+    },
+    {
+      "name": "exploration save-and-exit reliably saves first and provides safe resume fallback",
+      "ok": true
+    },
+    {
+      "name": "in-battle exit persists position/partner/settings without false wins, losses or captures; reload restores",
+      "ok": true
+    },
+    {
+      "name": "night clears wilds and blocks respawn while click movement and codex remain usable",
+      "ok": true
+    },
+    {
+      "name": "night stays night on reload; home rest advances exactly one day with a full new timer",
+      "ok": true
+    },
+    {
+      "name": "full-flow: zero runtime/console/HTTP/request errors",
+      "ok": true
+    }
+  ],
+  "errors": [],
+  "runtimeErrors": [],
+  "screenshots": [
+    "docs/screenshots/open-v2-title.png",
+    "docs/screenshots/open-v2-parent-learning.png",
+    "docs/screenshots/open-v2-explore.png",
+    "docs/screenshots/open-1446x791-battle.png",
+    "docs/screenshots/open-1446x791-quiz.png",
+    "docs/screenshots/open-1446x791-cooldown.png",
+    "docs/screenshots/open-v2-invite-quiz.png",
+    "docs/screenshots/open-1446x791-result.png",
+    "docs/screenshots/open-v2-defense-colors.png",
+    "docs/screenshots/open-v2-save-exit.png",
+    "docs/screenshots/open-v2-night.png",
+    "docs/screenshots/open-v2-rested.png"
+  ],
+  "offline": {
+    "requested": false,
+    "status": "not-run"
+  },
+  "endedAt": "2026-12-25T02:06:31.002Z",
+  "ok": true,
+  "passed": 24,
+  "failed": 0
+}

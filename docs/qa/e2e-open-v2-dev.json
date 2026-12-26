@@ -1,0 +1,3164 @@
+{
+  "suite": "xingya-open-v2",
+  "base": "http://127.0.0.1:5190/",
+  "startedAt": "2026-12-25T02:28:02.296Z",
+  "tests": [
+    {
+      "name": "random parent gate changes, computes dynamic answers and gently retries",
+      "ok": true,
+      "prompts": [
+        "2 × 3 = ?",
+        "4 × 2 = ?",
+        "6 × 7 = ?"
+      ]
+    },
+    {
+      "name": "learning settings persist and reset defaults without changing time settings",
+      "ok": true
+    },
+    {
+      "name": "exploration separates all HUD and controls from actual sprites",
+      "ok": true,
+      "canvas": {
+        "x": 0,
+        "y": 84,
+        "width": 1446,
+        "height": 595
+      },
+      "actors": {
+        "hero": {
+          "x": 681.066,
+          "y": 341.47272727272724,
+          "width": 82.422,
+          "height": 86.54545454545455
+        },
+        "partner": {
+          "x": 668.0519999999999,
+          "y": 330.6545454545454,
+          "width": 82.422,
+          "height": 86.54545454545455
+        }
+      },
+      "ui": [
+        {
+          "sel": "#hud-explore .world-card",
+          "x": 12,
+          "y": 6.671875,
+          "width": 340,
+          "height": 69.640625
+        },
+        {
+          "sel": "#partnerChip",
+          "x": 366,
+          "y": 11.75,
+          "width": 135.5,
+          "height": 59.5
+        },
+        {
+          "sel": "#btnHudPause",
+          "x": 1390,
+          "y": 19.5,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "sel": "#btnHudSound",
+          "x": 1339,
+          "y": 19.5,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "sel": "#exploreCta",
+          "x": 364.71875,
+          "y": 695.59375,
+          "width": 480,
+          "height": 56
+        },
+        {
+          "sel": "#btnCodex",
+          "x": 868.71875,
+          "y": 710.5,
+          "width": 100.28125,
+          "height": 50
+        },
+        {
+          "sel": "#btnSpirit",
+          "x": 981,
+          "y": 710.5,
+          "width": 100.28125,
+          "height": 50
+        },
+        {
+          "sel": "#toast-root",
+          "x": 413,
+          "y": 90,
+          "width": 620,
+          "height": 41
+        }
+      ],
+      "aspectError": 0.0060096765979116284
+    },
+    {
+      "name": "real map click automatically walks a long distance to exact destination then idles",
+      "ok": true
+    },
+    {
+      "name": "new click immediately reroutes automatic movement",
+      "ok": true
+    },
+    {
+      "name": "desktop keyboard remains available and cancels the automatic route",
+      "ok": true
+    },
+    {
+      "name": "lake crossing uses a safe detour; clicks in water snap to nearest reachable land",
+      "ok": true
+    },
+    {
+      "name": "building click safely routes to the clinic door instead of through its footprint",
+      "ok": true
+    },
+    {
+      "name": "clinic and shop placeholder interactions remain intact",
+      "ok": true
+    },
+    {
+      "name": "modal cancels path, locks movement and preserves silhouette codex",
+      "ok": true
+    },
+    {
+      "name": "1446x791 command: all three actors fully visible",
+      "ok": true,
+      "canvas": {
+        "x": 0,
+        "y": 169.8125,
+        "width": 966,
+        "height": 543.375
+      },
+      "actors": {
+        "enemy": {
+          "x": 219.3625,
+          "y": 415.3375,
+          "width": 165.025,
+          "height": 136.85
+        },
+        "partner": {
+          "x": 589.6625,
+          "y": 458.7187271641734,
+          "width": 100.625,
+          "height": 92.575
+        },
+        "hero": {
+          "x": 756.9012500000001,
+          "y": 418.6697368516294,
+          "width": 112.29750000000003,
+          "height": 144.9
+        }
+      },
+      "ui": [
+        {
+          "sel": "#battle-panel",
+          "x": 968,
+          "y": 0,
+          "width": 478,
+          "height": 791
+        },
+        {
+          "sel": "#hud-battle .battle-card",
+          "x": 8,
+          "y": 8.5,
+          "width": 445,
+          "height": 74
+        },
+        {
+          "sel": "#hud-battle .battle-card",
+          "x": 513,
+          "y": 8.5,
+          "width": 445,
+          "height": 74
+        },
+        {
+          "sel": "#btnBattlePause",
+          "x": 461,
+          "y": 23.5,
+          "width": 44,
+          "height": 44
+        }
+      ],
+      "aspectError": 0
+    },
+    {
+      "name": "energy basic attack is genuinely quiz-free and executes a normal HP round",
+      "ok": true
+    },
+    {
+      "name": "1446x791 quiz: all three actors fully visible",
+      "ok": true,
+      "canvas": {
+        "x": 0,
+        "y": 169.8125,
+        "width": 966,
+        "height": 543.375
+      },
+      "actors": {
+        "enemy": {
+          "x": 219.3625,
+          "y": 415.3375,
+          "width": 165.025,
+          "height": 136.85
+        },
+        "partner": {
+          "x": 589.6625,
+          "y": 459.61079005421936,
+          "width": 100.625,
+          "height": 92.575
+        },
+        "hero": {
+          "x": 756.9012500000001,
+          "y": 418.41454340682037,
+          "width": 112.29750000000003,
+          "height": 144.9
+        }
+      },
+      "ui": [
+        {
+          "sel": "#battle-panel",
+          "x": 968,
+          "y": 0,
+          "width": 478,
+          "height": 791
+        },
+        {
+          "sel": "#hud-battle .battle-card",
+          "x": 8,
+          "y": 8.5,
+          "width": 445,
+          "height": 74
+        },
+        {
+          "sel": "#hud-battle .battle-card",
+          "x": 513,
+          "y": 8.5,
+          "width": 445,
+          "height": 74
+        },
+        {
+          "sel": "#btnBattlePause",
+          "x": 461,
+          "y": 23.5,
+          "width": 44,
+          "height": 44
+        }
+      ],
+      "aspectError": 0
+    },
+    {
+      "name": "1446x791 cooldown: all three actors fully visible",
+      "ok": true,
+      "canvas": {
+        "x": 0,
+        "y": 169.8125,
+        "width": 966,
+        "height": 543.375
+      },
+      "actors": {
+        "enemy": {
+          "x": 219.3625,
+          "y": 415.3375,
+          "width": 165.025,
+          "height": 136.85
+        },
+        "partner": {
+          "x": 589.6625,
+          "y": 457.8913169547438,
+          "width": 100.625,
+          "height": 92.575
+        },
+        "hero": {
+          "x": 756.9012500000001,
+          "y": 418.8603155864116,
+          "width": 112.29750000000003,
+          "height": 144.9
+        }
+      },
+      "ui": [
+        {
+          "sel": "#battle-panel",
+          "x": 968,
+          "y": 0,
+          "width": 478,
+          "height": 791
+        },
+        {
+          "sel": "#hud-battle .battle-card",
+          "x": 8,
+          "y": 8.5,
+          "width": 445,
+          "height": 74
+        },
+        {
+          "sel": "#hud-battle .battle-card",
+          "x": 513,
+          "y": 8.5,
+          "width": 445,
+          "height": 74
+        },
+        {
+          "sel": "#btnBattlePause",
+          "x": 461,
+          "y": 23.5,
+          "width": 44,
+          "height": 44
+        }
+      ],
+      "aspectError": 0
+    },
+    {
+      "name": "energy enhanced requires quiz; wrong never changes HP/round/cooldown; correct resumes exactly one round",
+      "ok": true,
+      "prompt": "8 + 2 = ?",
+      "answer": 10,
+      "before": {
+        "round": 2,
+        "playerHp": 43,
+        "enemyHp": 36,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "after": {
+        "round": 3,
+        "playerHp": 38,
+        "enemyHp": 11,
+        "cooldowns": [
+          0,
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "1446x791 result: all three actors fully visible",
+      "ok": true,
+      "canvas": {
+        "x": 0,
+        "y": 169.8125,
+        "width": 966,
+        "height": 543.375
+      },
+      "actors": {
+        "enemy": {
+          "x": 205.63461076800027,
+          "y": 441.418006669464,
+          "width": 178.1378535693043,
+          "height": 136.92523752825323
+        },
+        "partner": {
+          "x": 589.6625,
+          "y": 454.79752372676694,
+          "width": 100.625,
+          "height": 92.575
+        },
+        "hero": {
+          "x": 756.9012500000001,
+          "y": 419.0950486413432,
+          "width": 112.29750000000003,
+          "height": 144.9
+        }
+      },
+      "ui": [
+        {
+          "sel": "#battle-panel",
+          "x": 968,
+          "y": 0,
+          "width": 478,
+          "height": 791
+        },
+        {
+          "sel": "#hud-battle .battle-card",
+          "x": 8,
+          "y": 8.5,
+          "width": 445,
+          "height": 74
+        },
+        {
+          "sel": "#hud-battle .battle-card",
+          "x": 513,
+          "y": 8.5,
+          "width": 445,
+          "height": 74
+        },
+        {
+          "sel": "#btnBattlePause",
+          "x": 461,
+          "y": 23.5,
+          "width": 44,
+          "height": 44
+        }
+      ],
+      "aspectError": 0
+    },
+    {
+      "name": "invitation question gates capture, XP, win totals and codex unlock in every mode",
+      "ok": true
+    },
+    {
+      "name": "capture unlocks full codex and changes the actual follower sprite",
+      "ok": true
+    },
+    {
+      "name": "strict mode gates even basic skills and retains gentle wrong-answer retries",
+      "ok": true
+    },
+    {
+      "name": "relaxed skills are quiz-free while victory still requires an invitation question",
+      "ok": true
+    },
+    {
+      "name": "real captured rabbit/owl skills prove buff and debuff differ from attack; codex and partner share type labels",
+      "ok": true
+    },
+    {
+      "name": "defeat needs no invitation, removes wild spirit and increments loss exactly once",
+      "ok": true
+    },
+    {
+      "name": "exploration save-and-exit reliably saves first and provides safe resume fallback",
+      "ok": true
+    },
+    {
+      "name": "in-battle exit persists position/partner/settings without false wins, losses or captures; reload restores",
+      "ok": true
+    },
+    {
+      "name": "pause music switching, independent audio/voice mute and reduced motion settings remain usable",
+      "ok": true
+    },
+    {
+      "name": "night clears wilds and blocks respawn while click movement and codex remain usable",
+      "ok": true
+    },
+    {
+      "name": "night stays night on reload; home rest advances exactly one day with a full new timer",
+      "ok": true
+    },
+    {
+      "name": "full-flow: zero runtime/console/HTTP/request errors",
+      "ok": true
+    },
+    {
+      "name": "1446x791: exploration actors unobstructed",
+      "ok": true,
+      "canvas": {
+        "x": 0,
+        "y": 84,
+        "width": 1446,
+        "height": 595
+      },
+      "actors": {
+        "hero": {
+          "x": 681.066,
+          "y": 341.47272727272724,
+          "width": 82.422,
+          "height": 86.54545454545455
+        },
+        "partner": {
+          "x": 669.1365000000001,
+          "y": 330.6545454545454,
+          "width": 82.422,
+          "height": 86.54545454545455
+        }
+      },
+      "ui": [
+        {
+          "sel": "#hud-explore .world-card",
+          "x": 12,
+          "y": 6.671875,
+          "width": 340,
+          "height": 69.640625
+        },
+        {
+          "sel": "#partnerChip",
+          "x": 366,
+          "y": 11.75,
+          "width": 135.5,
+          "height": 59.5
+        },
+        {
+          "sel": "#btnHudPause",
+          "x": 1390,
+          "y": 19.5,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "sel": "#btnHudSound",
+          "x": 1339,
+          "y": 19.5,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "sel": "#exploreCta",
+          "x": 364.71875,
+          "y": 695.59375,
+          "width": 480,
+          "height": 56
+        },
+        {
+          "sel": "#btnCodex",
+          "x": 868.71875,
+          "y": 710.5,
+          "width": 100.28125,
+          "height": 50
+        },
+        {
+          "sel": "#btnSpirit",
+          "x": 981,
+          "y": 710.5,
+          "width": 100.28125,
+          "height": 50
+        },
+        {
+          "sel": "#toast-root",
+          "x": 413,
+          "y": 90,
+          "width": 620,
+          "height": 41
+        }
+      ],
+      "aspectError": 0.0060096765979116284
+    },
+    {
+      "name": "1446x791: real touch maps correctly through zoom/scroll and stops at destination",
+      "ok": true
+    },
+    {
+      "name": "1446x791: command actors unobstructed",
+      "ok": true,
+      "canvas": {
+        "x": 0,
+        "y": 169.8125,
+        "width": 966,
+        "height": 543.375
+      },
+      "actors": {
+        "enemy": {
+          "x": 219.3625,
+          "y": 415.3375,
+          "width": 165.025,
+          "height": 136.85
+        },
+        "partner": {
+          "x": 589.6625,
+          "y": 458.7187271641734,
+          "width": 100.625,
+          "height": 92.575
+        },
+        "hero": {
+          "x": 756.9012500000001,
+          "y": 418.6697368516294,
+          "width": 112.29750000000003,
+          "height": 144.9
+        }
+      },
+      "ui": [
+        {
+          "sel": "#battle-panel",
+          "x": 968,
+          "y": 0,
+          "width": 478,
+          "height": 791
+        },
+        {
+          "sel": "#hud-battle .battle-card",
+          "x": 8,
+          "y": 8.5,
+          "width": 445,
+          "height": 74
+        },
+        {
+          "sel": "#hud-battle .battle-card",
+          "x": 513,
+          "y": 8.5,
+          "width": 445,
+          "height": 74
+        },
+        {
+          "sel": "#btnBattlePause",
+          "x": 461,
+          "y": 23.5,
+          "width": 44,
+          "height": 44
+        }
+      ],
+      "aspectError": 0
+    },
+    {
+      "name": "1446x791: question actors unobstructed",
+      "ok": true,
+      "canvas": {
+        "x": 0,
+        "y": 169.8125,
+        "width": 966,
+        "height": 543.375
+      },
+      "actors": {
+        "enemy": {
+          "x": 219.3625,
+          "y": 415.3375,
+          "width": 165.025,
+          "height": 136.85
+        },
+        "partner": {
+          "x": 589.6625,
+          "y": 455.69317555419434,
+          "width": 100.625,
+          "height": 92.575
+        },
+        "hero": {
+          "x": 756.9012500000001,
+          "y": 416.1364576934928,
+          "width": 112.29750000000003,
+          "height": 144.9
+        }
+      },
+      "ui": [
+        {
+          "sel": "#battle-panel",
+          "x": 968,
+          "y": 0,
+          "width": 478,
+          "height": 791
+        },
+        {
+          "sel": "#hud-battle .battle-card",
+          "x": 8,
+          "y": 8.5,
+          "width": 445,
+          "height": 74
+        },
+        {
+          "sel": "#hud-battle .battle-card",
+          "x": 513,
+          "y": 8.5,
+          "width": 445,
+          "height": 74
+        },
+        {
+          "sel": "#btnBattlePause",
+          "x": 461,
+          "y": 23.5,
+          "width": 44,
+          "height": 44
+        }
+      ],
+      "aspectError": 0
+    },
+    {
+      "name": "1446x791: cooldown actors unobstructed",
+      "ok": true,
+      "canvas": {
+        "x": 0,
+        "y": 169.8125,
+        "width": 966,
+        "height": 543.375
+      },
+      "actors": {
+        "enemy": {
+          "x": 219.3625,
+          "y": 415.3375,
+          "width": 165.025,
+          "height": 136.85
+        },
+        "partner": {
+          "x": 589.6625,
+          "y": 454.22937860133067,
+          "width": 100.625,
+          "height": 92.575
+        },
+        "hero": {
+          "x": 756.9012500000001,
+          "y": 416.926864367746,
+          "width": 112.29750000000003,
+          "height": 144.9
+        }
+      },
+      "ui": [
+        {
+          "sel": "#battle-panel",
+          "x": 968,
+          "y": 0,
+          "width": 478,
+          "height": 791
+        },
+        {
+          "sel": "#hud-battle .battle-card",
+          "x": 8,
+          "y": 6,
+          "width": 445,
+          "height": 90.34375
+        },
+        {
+          "sel": "#hud-battle .battle-card",
+          "x": 513,
+          "y": 14.171875,
+          "width": 445,
+          "height": 74
+        },
+        {
+          "sel": "#btnBattlePause",
+          "x": 461,
+          "y": 29.171875,
+          "width": 44,
+          "height": 44
+        }
+      ],
+      "aspectError": 0
+    },
+    {
+      "name": "1446x791: result actors unobstructed",
+      "ok": true,
+      "canvas": {
+        "x": 0,
+        "y": 169.8125,
+        "width": 966,
+        "height": 543.375
+      },
+      "actors": {
+        "enemy": {
+          "x": 205.63461076800027,
+          "y": 441.418006669464,
+          "width": 178.1378535693043,
+          "height": 136.92523752825323
+        },
+        "partner": {
+          "x": 589.6625,
+          "y": 454.9819464577115,
+          "width": 100.625,
+          "height": 92.575
+        },
+        "hero": {
+          "x": 756.9012500000001,
+          "y": 417.2257172507584,
+          "width": 112.29750000000003,
+          "height": 144.9
+        }
+      },
+      "ui": [
+        {
+          "sel": "#battle-panel",
+          "x": 968,
+          "y": 0,
+          "width": 478,
+          "height": 791
+        },
+        {
+          "sel": "#hud-battle .battle-card",
+          "x": 8,
+          "y": 8.5,
+          "width": 445,
+          "height": 74
+        },
+        {
+          "sel": "#hud-battle .battle-card",
+          "x": 513,
+          "y": 8.5,
+          "width": 445,
+          "height": 74
+        },
+        {
+          "sel": "#btnBattlePause",
+          "x": 461,
+          "y": 23.5,
+          "width": 44,
+          "height": 44
+        }
+      ],
+      "aspectError": 0
+    },
+    {
+      "name": "1446x791: touch quiz/capture/partner complete, all controls >=44px",
+      "ok": true
+    },
+    {
+      "name": "1446x791: zero runtime/console/HTTP/request errors",
+      "ok": true
+    },
+    {
+      "name": "1440x810: exploration actors unobstructed",
+      "ok": true,
+      "canvas": {
+        "x": 0,
+        "y": 84,
+        "width": 1440,
+        "height": 614
+      },
+      "actors": {
+        "hero": {
+          "x": 678.2399999999999,
+          "y": 362.1869268292683,
+          "width": 82.08,
+          "height": 86.25951219512194
+        },
+        "partner": {
+          "x": 667.44,
+          "y": 349.248,
+          "width": 82.08,
+          "height": 86.25951219512194
+        }
+      },
+      "ui": [
+        {
+          "sel": "#hud-explore .world-card",
+          "x": 12,
+          "y": 6.671875,
+          "width": 340,
+          "height": 69.640625
+        },
+        {
+          "sel": "#partnerChip",
+          "x": 366,
+          "y": 11.75,
+          "width": 135.5,
+          "height": 59.5
+        },
+        {
+          "sel": "#btnHudPause",
+          "x": 1384,
+          "y": 19.5,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "sel": "#btnHudSound",
+          "x": 1333,
+          "y": 19.5,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "sel": "#exploreCta",
+          "x": 361.71875,
+          "y": 714.59375,
+          "width": 480,
+          "height": 56
+        },
+        {
+          "sel": "#btnCodex",
+          "x": 865.71875,
+          "y": 729.5,
+          "width": 100.28125,
+          "height": 50
+        },
+        {
+          "sel": "#btnSpirit",
+          "x": 978,
+          "y": 729.5,
+          "width": 100.28125,
+          "height": 50
+        },
+        {
+          "sel": "#toast-root",
+          "x": 410,
+          "y": 90,
+          "width": 620,
+          "height": 41
+        }
+      ],
+      "aspectError": 0.003813458330023334
+    },
+    {
+      "name": "1440x810: real touch maps correctly through zoom/scroll and stops at destination",
+      "ok": true
+    },
+    {
+      "name": "1440x810: command actors unobstructed",
+      "ok": true,
+      "canvas": {
+        "x": 0,
+        "y": 181,
+        "width": 960,
+        "height": 540
+      },
+      "actors": {
+        "enemy": {
+          "x": 218,
+          "y": 425,
+          "width": 164,
+          "height": 136
+        },
+        "partner": {
+          "x": 586,
+          "y": 468.14498747999403,
+          "width": 100,
+          "height": 92
+        },
+        "hero": {
+          "x": 752.2,
+          "y": 428.33760372792153,
+          "width": 111.60000000000004,
+          "height": 144
+        }
+      },
+      "ui": [
+        {
+          "sel": "#battle-panel",
+          "x": 962,
+          "y": 0,
+          "width": 478,
+          "height": 810
+        },
+        {
+          "sel": "#hud-battle .battle-card",
+          "x": 8,
+          "y": 8.5,
+          "width": 442,
+          "height": 74
+        },
+        {
+          "sel": "#hud-battle .battle-card",
+          "x": 510,
+          "y": 8.5,
+          "width": 442,
+          "height": 74
+        },
+        {
+          "sel": "#btnBattlePause",
+          "x": 458,
+          "y": 23.5,
+          "width": 44,
+          "height": 44
+        }
+      ],
+      "aspectError": 0
+    },
+    {
+      "name": "1440x810: question actors unobstructed",
+      "ok": true,
+      "canvas": {
+        "x": 0,
+        "y": 181,
+        "width": 960,
+        "height": 540
+      },
+      "actors": {
+        "enemy": {
+          "x": 218,
+          "y": 425,
+          "width": 164,
+          "height": 136
+        },
+        "partner": {
+          "x": 586,
+          "y": 464.9395754686622,
+          "width": 100,
+          "height": 92
+        },
+        "hero": {
+          "x": 752.2,
+          "y": 425.6415388350337,
+          "width": 111.60000000000004,
+          "height": 144
+        }
+      },
+      "ui": [
+        {
+          "sel": "#battle-panel",
+          "x": 962,
+          "y": 0,
+          "width": 478,
+          "height": 810
+        },
+        {
+          "sel": "#hud-battle .battle-card",
+          "x": 8,
+          "y": 8.5,
+          "width": 442,
+          "height": 74
+        },
+        {
+          "sel": "#hud-battle .battle-card",
+          "x": 510,
+          "y": 8.5,
+          "width": 442,
+          "height": 74
+        },
+        {
+          "sel": "#btnBattlePause",
+          "x": 458,
+          "y": 23.5,
+          "width": 44,
+          "height": 44
+        }
+      ],
+      "aspectError": 0
+    },
+    {
+      "name": "1440x810: cooldown actors unobstructed",
+      "ok": true,
+      "canvas": {
+        "x": 0,
+        "y": 181,
+        "width": 960,
+        "height": 540
+      },
+      "actors": {
+        "enemy": {
+          "x": 218,
+          "y": 425,
+          "width": 164,
+          "height": 136
+        },
+        "partner": {
+          "x": 586,
+          "y": 463.5416861043708,
+          "width": 100,
+          "height": 92
+        },
+        "hero": {
+          "x": 752.2,
+          "y": 426.42270369581274,
+          "width": 111.60000000000004,
+          "height": 144
+        }
+      },
+      "ui": [
+        {
+          "sel": "#battle-panel",
+          "x": 962,
+          "y": 0,
+          "width": 478,
+          "height": 810
+        },
+        {
+          "sel": "#hud-battle .battle-card",
+          "x": 8,
+          "y": 6,
+          "width": 442,
+          "height": 90.34375
+        },
+        {
+          "sel": "#hud-battle .battle-card",
+          "x": 510,
+          "y": 14.171875,
+          "width": 442,
+          "height": 74
+        },
+        {
+          "sel": "#btnBattlePause",
+          "x": 458,
+          "y": 29.171875,
+          "width": 44,
+          "height": 44
+        }
+      ],
+      "aspectError": 0
+    },
+    {
+      "name": "1440x810: result actors unobstructed",
+      "ok": true,
+      "canvas": {
+        "x": 0,
+        "y": 181,
+        "width": 960,
+        "height": 540
+      },
+      "actors": {
+        "enemy": {
+          "x": 204.3573771607456,
+          "y": 450.9185159448089,
+          "width": 177.03140727384277,
+          "height": 136.07477021441315
+        },
+        "partner": {
+          "x": 586,
+          "y": 463.82696864900964,
+          "width": 100,
+          "height": 92
+        },
+        "hero": {
+          "x": 752.2,
+          "y": 427.4710003212182,
+          "width": 111.60000000000004,
+          "height": 144
+        }
+      },
+      "ui": [
+        {
+          "sel": "#battle-panel",
+          "x": 962,
+          "y": 0,
+          "width": 478,
+          "height": 810
+        },
+        {
+          "sel": "#hud-battle .battle-card",
+          "x": 8,
+          "y": 8.5,
+          "width": 442,
+          "height": 74
+        },
+        {
+          "sel": "#hud-battle .battle-card",
+          "x": 510,
+          "y": 8.5,
+          "width": 442,
+          "height": 74
+        },
+        {
+          "sel": "#btnBattlePause",
+          "x": 458,
+          "y": 23.5,
+          "width": 44,
+          "height": 44
+        }
+      ],
+      "aspectError": 0
+    },
+    {
+      "name": "1440x810: touch quiz/capture/partner complete, all controls >=44px",
+      "ok": true
+    },
+    {
+      "name": "1440x810: zero runtime/console/HTTP/request errors",
+      "ok": true
+    },
+    {
+      "name": "1366x768: exploration actors unobstructed",
+      "ok": true,
+      "canvas": {
+        "x": 0,
+        "y": 84,
+        "width": 1366,
+        "height": 572
+      },
+      "actors": {
+        "hero": {
+          "x": 643.386,
+          "y": 336.0214925373134,
+          "width": 77.86200000000001,
+          "height": 81.95820895522387
+        },
+        "partner": {
+          "x": 633.141,
+          "y": 323.7277611940299,
+          "width": 77.86200000000001,
+          "height": 81.95820895522387
+        }
+      },
+      "ui": [
+        {
+          "sel": "#hud-explore .world-card",
+          "x": 12,
+          "y": 6.671875,
+          "width": 340,
+          "height": 69.640625
+        },
+        {
+          "sel": "#partnerChip",
+          "x": 366,
+          "y": 11.75,
+          "width": 135.5,
+          "height": 59.5
+        },
+        {
+          "sel": "#btnHudPause",
+          "x": 1310,
+          "y": 19.5,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "sel": "#btnHudSound",
+          "x": 1259,
+          "y": 19.5,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "sel": "#exploreCta",
+          "x": 324.71875,
+          "y": 672.59375,
+          "width": 480,
+          "height": 56
+        },
+        {
+          "sel": "#btnCodex",
+          "x": 828.71875,
+          "y": 687.5,
+          "width": 100.28125,
+          "height": 50
+        },
+        {
+          "sel": "#btnSpirit",
+          "x": 941,
+          "y": 687.5,
+          "width": 100.28125,
+          "height": 50
+        },
+        {
+          "sel": "#toast-root",
+          "x": 373,
+          "y": 90,
+          "width": 620,
+          "height": 41
+        }
+      ],
+      "aspectError": 0.00005218661935080249
+    },
+    {
+      "name": "1366x768: real touch maps correctly through zoom/scroll and stops at destination",
+      "ok": true
+    },
+    {
+      "name": "1366x768: command actors unobstructed",
+      "ok": true,
+      "canvas": {
+        "x": -0.21875,
+        "y": 176.3125,
+        "width": 902,
+        "height": 507.375
+      },
+      "actors": {
+        "enemy": {
+          "x": 204.61041666666668,
+          "y": 405.5708333333333,
+          "width": 154.09166666666667,
+          "height": 127.78333333333333
+        },
+        "partner": {
+          "x": 550.3770833333333,
+          "y": 446.0689366501521,
+          "width": 93.95833333333333,
+          "height": 86.44166666666666
+        },
+        "hero": {
+          "x": 706.5358333333334,
+          "y": 408.6752283642578,
+          "width": 104.85750000000003,
+          "height": 135.3
+        }
+      },
+      "ui": [
+        {
+          "sel": "#battle-panel",
+          "x": 903.5625,
+          "y": 0,
+          "width": 462.4375,
+          "height": 768
+        },
+        {
+          "sel": "#hud-battle .battle-card",
+          "x": 8,
+          "y": 8.5,
+          "width": 412.78125,
+          "height": 74
+        },
+        {
+          "sel": "#hud-battle .battle-card",
+          "x": 480.78125,
+          "y": 8.5,
+          "width": 412.78125,
+          "height": 74
+        },
+        {
+          "sel": "#btnBattlePause",
+          "x": 428.78125,
+          "y": 23.5,
+          "width": 44,
+          "height": 44
+        }
+      ],
+      "aspectError": 0
+    },
+    {
+      "name": "1366x768: question actors unobstructed",
+      "ok": true,
+      "canvas": {
+        "x": -0.21875,
+        "y": 176.3125,
+        "width": 902,
+        "height": 507.375
+      },
+      "actors": {
+        "enemy": {
+          "x": 204.61041666666668,
+          "y": 405.5708333333333,
+          "width": 154.09166666666667,
+          "height": 127.78333333333333
+        },
+        "partner": {
+          "x": 550.3770833333333,
+          "y": 443.0384793286395,
+          "width": 93.95833333333333,
+          "height": 86.44166666666666
+        },
+        "hero": {
+          "x": 706.5358333333334,
+          "y": 406.1187314688121,
+          "width": 104.85750000000003,
+          "height": 135.3
+        }
+      },
+      "ui": [
+        {
+          "sel": "#battle-panel",
+          "x": 903.5625,
+          "y": 0,
+          "width": 462.4375,
+          "height": 768
+        },
+        {
+          "sel": "#hud-battle .battle-card",
+          "x": 8,
+          "y": 8.5,
+          "width": 412.78125,
+          "height": 74
+        },
+        {
+          "sel": "#hud-battle .battle-card",
+          "x": 480.78125,
+          "y": 8.5,
+          "width": 412.78125,
+          "height": 74
+        },
+        {
+          "sel": "#btnBattlePause",
+          "x": 428.78125,
+          "y": 23.5,
+          "width": 44,
+          "height": 44
+        }
+      ],
+      "aspectError": 0
+    },
+    {
+      "name": "1366x768: cooldown actors unobstructed",
+      "ok": true,
+      "canvas": {
+        "x": -0.21875,
+        "y": 176.3125,
+        "width": 902,
+        "height": 507.375
+      },
+      "actors": {
+        "enemy": {
+          "x": 204.61041666666668,
+          "y": 405.5708333333333,
+          "width": 154.09166666666667,
+          "height": 127.78333333333333
+        },
+        "partner": {
+          "x": 550.3770833333333,
+          "y": 441.69037053672685,
+          "width": 93.95833333333333,
+          "height": 86.44166666666666
+        },
+        "hero": {
+          "x": 706.5358333333334,
+          "y": 406.759149848571,
+          "width": 104.85750000000003,
+          "height": 135.3
+        }
+      },
+      "ui": [
+        {
+          "sel": "#battle-panel",
+          "x": 903.5625,
+          "y": 0,
+          "width": 462.4375,
+          "height": 768
+        },
+        {
+          "sel": "#hud-battle .battle-card",
+          "x": 8,
+          "y": 6,
+          "width": 412.78125,
+          "height": 90.34375
+        },
+        {
+          "sel": "#hud-battle .battle-card",
+          "x": 480.78125,
+          "y": 14.171875,
+          "width": 412.78125,
+          "height": 74
+        },
+        {
+          "sel": "#btnBattlePause",
+          "x": 428.78125,
+          "y": 29.171875,
+          "width": 44,
+          "height": 44
+        }
+      ],
+      "aspectError": 0
+    },
+    {
+      "name": "1366x768: result actors unobstructed",
+      "ok": true,
+      "canvas": {
+        "x": -0.21875,
+        "y": 176.3125,
+        "width": 902,
+        "height": 507.375
+      },
+      "actors": {
+        "enemy": {
+          "x": 191.79203562395057,
+          "y": 429.92343893981,
+          "width": 166.3357597510481,
+          "height": 127.85358618062568
+        },
+        "partner": {
+          "x": 550.3770833333333,
+          "y": 442.15957679095845,
+          "width": 93.95833333333333,
+          "height": 86.44166666666666
+        },
+        "hero": {
+          "x": 706.5358333333334,
+          "y": 407.77528617097073,
+          "width": 104.85750000000003,
+          "height": 135.3
+        }
+      },
+      "ui": [
+        {
+          "sel": "#battle-panel",
+          "x": 903.5625,
+          "y": 0,
+          "width": 462.4375,
+          "height": 768
+        },
+        {
+          "sel": "#hud-battle .battle-card",
+          "x": 8,
+          "y": 8.5,
+          "width": 412.78125,
+          "height": 74
+        },
+        {
+          "sel": "#hud-battle .battle-card",
+          "x": 480.78125,
+          "y": 8.5,
+          "width": 412.78125,
+          "height": 74
+        },
+        {
+          "sel": "#btnBattlePause",
+          "x": 428.78125,
+          "y": 23.5,
+          "width": 44,
+          "height": 44
+        }
+      ],
+      "aspectError": 0
+    },
+    {
+      "name": "1366x768: touch quiz/capture/partner complete, all controls >=44px",
+      "ok": true
+    },
+    {
+      "name": "1366x768: zero runtime/console/HTTP/request errors",
+      "ok": true
+    },
+    {
+      "name": "844x390: exploration actors unobstructed",
+      "ok": true,
+      "canvas": {
+        "x": 0,
+        "y": 76,
+        "width": 844,
+        "height": 220
+      },
+      "actors": {
+        "hero": {
+          "x": 397.524,
+          "y": 135.5584,
+          "width": 48.108,
+          "height": 50.687999999999995
+        },
+        "partner": {
+          "x": 391.194,
+          "y": 127.95519999999999,
+          "width": 48.108,
+          "height": 50.687999999999995
+        }
+      },
+      "ui": [
+        {
+          "sel": "#hud-explore .world-card",
+          "x": 12,
+          "y": 6.921875,
+          "width": 340,
+          "height": 61.140625
+        },
+        {
+          "sel": "#partnerChip",
+          "x": 366,
+          "y": 7.75,
+          "width": 135.5,
+          "height": 59.5
+        },
+        {
+          "sel": "#btnHudPause",
+          "x": 788,
+          "y": 15.5,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "sel": "#btnHudSound",
+          "x": 737,
+          "y": 15.5,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "sel": "#exploreCta",
+          "x": 68.234375,
+          "y": 304.5,
+          "width": 470.953125,
+          "height": 56
+        },
+        {
+          "sel": "#btnCodex",
+          "x": 563.1875,
+          "y": 318.5,
+          "width": 100.28125,
+          "height": 50
+        },
+        {
+          "sel": "#btnSpirit",
+          "x": 675.46875,
+          "y": 318.5,
+          "width": 100.28125,
+          "height": 50
+        },
+        {
+          "sel": "#toast-root",
+          "x": 112,
+          "y": 82,
+          "width": 620,
+          "height": 41
+        }
+      ],
+      "aspectError": 0.0036363636363634377
+    },
+    {
+      "name": "844x390: real touch maps correctly through zoom/scroll and stops at destination",
+      "ok": true
+    },
+    {
+      "name": "844x390: command actors unobstructed",
+      "ok": true,
+      "canvas": {
+        "x": 0,
+        "y": 91.4375,
+        "width": 514,
+        "height": 289.125
+      },
+      "actors": {
+        "enemy": {
+          "x": 116.72083333333333,
+          "y": 222.07916666666668,
+          "width": 87.80833333333334,
+          "height": 72.81666666666666
+        },
+        "partner": {
+          "x": 313.75416666666666,
+          "y": 245.13866133357973,
+          "width": 53.541666666666664,
+          "height": 49.25833333333333
+        },
+        "hero": {
+          "x": 402.7404166666667,
+          "y": 223.83393479130672,
+          "width": 59.75250000000001,
+          "height": 77.1
+        }
+      },
+      "ui": [
+        {
+          "sel": "#battle-panel",
+          "x": 516,
+          "y": 0,
+          "width": 328,
+          "height": 390
+        },
+        {
+          "sel": "#hud-battle .battle-card",
+          "x": 8,
+          "y": 6,
+          "width": 219,
+          "height": 72
+        },
+        {
+          "sel": "#hud-battle .battle-card",
+          "x": 287,
+          "y": 6,
+          "width": 219,
+          "height": 72
+        },
+        {
+          "sel": "#btnBattlePause",
+          "x": 235,
+          "y": 20,
+          "width": 44,
+          "height": 44
+        }
+      ],
+      "aspectError": 0
+    },
+    {
+      "name": "844x390: question actors unobstructed",
+      "ok": true,
+      "canvas": {
+        "x": 0,
+        "y": 91.4375,
+        "width": 514,
+        "height": 289.125
+      },
+      "actors": {
+        "enemy": {
+          "x": 116.72083333333333,
+          "y": 222.07916666666668,
+          "width": 87.80833333333334,
+          "height": 72.81666666666666
+        },
+        "partner": {
+          "x": 313.75416666666666,
+          "y": 243.40991085622798,
+          "width": 53.541666666666664,
+          "height": 49.25833333333333
+        },
+        "hero": {
+          "x": 402.7404166666667,
+          "y": 222.3726598847018,
+          "width": 59.75250000000001,
+          "height": 77.1
+        }
+      },
+      "ui": [
+        {
+          "sel": "#battle-panel",
+          "x": 516,
+          "y": 0,
+          "width": 328,
+          "height": 390
+        },
+        {
+          "sel": "#hud-battle .battle-card",
+          "x": 8,
+          "y": 6,
+          "width": 219,
+          "height": 72
+        },
+        {
+          "sel": "#hud-battle .battle-card",
+          "x": 287,
+          "y": 6,
+          "width": 219,
+          "height": 72
+        },
+        {
+          "sel": "#btnBattlePause",
+          "x": 235,
+          "y": 20,
+          "width": 44,
+          "height": 44
+        }
+      ],
+      "aspectError": 0
+    },
+    {
+      "name": "844x390: cooldown actors unobstructed",
+      "ok": true,
+      "canvas": {
+        "x": 0,
+        "y": 91.4375,
+        "width": 514,
+        "height": 289.125
+      },
+      "actors": {
+        "enemy": {
+          "x": 116.72083333333333,
+          "y": 222.07916666666668,
+          "width": 87.80833333333334,
+          "height": 72.81666666666666
+        },
+        "partner": {
+          "x": 313.75416666666666,
+          "y": 242.4465031041429,
+          "width": 53.541666666666664,
+          "height": 49.25833333333333
+        },
+        "hero": {
+          "x": 402.7404166666667,
+          "y": 222.21818075017705,
+          "width": 59.75250000000001,
+          "height": 77.1
+        }
+      },
+      "ui": [
+        {
+          "sel": "#battle-panel",
+          "x": 516,
+          "y": 0,
+          "width": 328,
+          "height": 390
+        },
+        {
+          "sel": "#hud-battle .battle-card",
+          "x": 8,
+          "y": 6,
+          "width": 219,
+          "height": 72
+        },
+        {
+          "sel": "#hud-battle .battle-card",
+          "x": 287,
+          "y": 6,
+          "width": 219,
+          "height": 72
+        },
+        {
+          "sel": "#btnBattlePause",
+          "x": 235,
+          "y": 20,
+          "width": 44,
+          "height": 44
+        }
+      ],
+      "aspectError": 0
+    },
+    {
+      "name": "844x390: result actors unobstructed",
+      "ok": true,
+      "canvas": {
+        "x": 0,
+        "y": 91.4375,
+        "width": 514,
+        "height": 289.125
+      },
+      "actors": {
+        "enemy": {
+          "x": 109.41634568814922,
+          "y": 235.95637207878312,
+          "width": 94.78556597786998,
+          "height": 72.85669988563372
+        },
+        "partner": {
+          "x": 313.75416666666666,
+          "y": 243.06106995188472,
+          "width": 53.541666666666664,
+          "height": 49.25833333333333
+        },
+        "hero": {
+          "x": 402.7404166666667,
+          "y": 223.19707602141744,
+          "width": 59.75250000000001,
+          "height": 77.1
+        }
+      },
+      "ui": [
+        {
+          "sel": "#battle-panel",
+          "x": 516,
+          "y": 0,
+          "width": 328,
+          "height": 390
+        },
+        {
+          "sel": "#hud-battle .battle-card",
+          "x": 8,
+          "y": 6,
+          "width": 219,
+          "height": 72
+        },
+        {
+          "sel": "#hud-battle .battle-card",
+          "x": 287,
+          "y": 6,
+          "width": 219,
+          "height": 72
+        },
+        {
+          "sel": "#btnBattlePause",
+          "x": 235,
+          "y": 20,
+          "width": 44,
+          "height": 44
+        }
+      ],
+      "aspectError": 0
+    },
+    {
+      "name": "844x390: touch quiz/capture/partner complete, all controls >=44px",
+      "ok": true
+    },
+    {
+      "name": "844x390: zero runtime/console/HTTP/request errors",
+      "ok": true
+    },
+    {
+      "name": "932x430: exploration actors unobstructed",
+      "ok": true,
+      "canvas": {
+        "x": 0,
+        "y": 76,
+        "width": 932,
+        "height": 260
+      },
+      "actors": {
+        "hero": {
+          "x": 438.972,
+          "y": 150.04179104477612,
+          "width": 53.124,
+          "height": 55.880597014925364
+        },
+        "partner": {
+          "x": 431.98199999999997,
+          "y": 141.6597014925373,
+          "width": 53.124,
+          "height": 55.880597014925364
+        }
+      },
+      "ui": [
+        {
+          "sel": "#hud-explore .world-card",
+          "x": 12,
+          "y": 6.921875,
+          "width": 340,
+          "height": 61.140625
+        },
+        {
+          "sel": "#partnerChip",
+          "x": 366,
+          "y": 7.75,
+          "width": 135.5,
+          "height": 59.5
+        },
+        {
+          "sel": "#btnHudPause",
+          "x": 876,
+          "y": 15.5,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "sel": "#btnHudSound",
+          "x": 825,
+          "y": 15.5,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "sel": "#exploreCta",
+          "x": 107.71875,
+          "y": 344.5,
+          "width": 480,
+          "height": 56
+        },
+        {
+          "sel": "#btnCodex",
+          "x": 611.71875,
+          "y": 358.5,
+          "width": 100.28125,
+          "height": 50
+        },
+        {
+          "sel": "#btnSpirit",
+          "x": 724,
+          "y": 358.5,
+          "width": 100.28125,
+          "height": 50
+        },
+        {
+          "sel": "#toast-root",
+          "x": 156,
+          "y": 82,
+          "width": 620,
+          "height": 41
+        }
+      ],
+      "aspectError": 0.0025258323765786628
+    },
+    {
+      "name": "932x430: real touch maps correctly through zoom/scroll and stops at destination",
+      "ok": true
+    },
+    {
+      "name": "932x430: command actors unobstructed",
+      "ok": true,
+      "canvas": {
+        "x": 0,
+        "y": 86.6875,
+        "width": 602,
+        "height": 338.625
+      },
+      "actors": {
+        "enemy": {
+          "x": 136.70416666666668,
+          "y": 239.69583333333333,
+          "width": 102.84166666666667,
+          "height": 85.28333333333333
+        },
+        "partner": {
+          "x": 367.47083333333336,
+          "y": 266.71240107389383,
+          "width": 62.708333333333336,
+          "height": 57.69166666666667
+        },
+        "hero": {
+          "x": 471.69208333333336,
+          "y": 241.75821724280635,
+          "width": 69.98250000000002,
+          "height": 90.3
+        }
+      },
+      "ui": [
+        {
+          "sel": "#battle-panel",
+          "x": 604,
+          "y": 0,
+          "width": 328,
+          "height": 430
+        },
+        {
+          "sel": "#hud-battle .battle-card",
+          "x": 8,
+          "y": 6,
+          "width": 263,
+          "height": 72
+        },
+        {
+          "sel": "#hud-battle .battle-card",
+          "x": 331,
+          "y": 6,
+          "width": 263,
+          "height": 72
+        },
+        {
+          "sel": "#btnBattlePause",
+          "x": 279,
+          "y": 20,
+          "width": 44,
+          "height": 44
+        }
+      ],
+      "aspectError": 0
+    },
+    {
+      "name": "932x430: question actors unobstructed",
+      "ok": true,
+      "canvas": {
+        "x": 0,
+        "y": 86.6875,
+        "width": 602,
+        "height": 338.625
+      },
+      "actors": {
+        "enemy": {
+          "x": 136.70416666666668,
+          "y": 239.69583333333333,
+          "width": 102.84166666666667,
+          "height": 85.28333333333333
+        },
+        "partner": {
+          "x": 367.47083333333336,
+          "y": 264.88951102897795,
+          "width": 62.708333333333336,
+          "height": 57.69166666666667
+        },
+        "hero": {
+          "x": 471.69208333333336,
+          "y": 240.23429765626918,
+          "width": 69.98250000000002,
+          "height": 90.3
+        }
+      },
+      "ui": [
+        {
+          "sel": "#battle-panel",
+          "x": 604,
+          "y": 0,
+          "width": 328,
+          "height": 430
+        },
+        {
+          "sel": "#hud-battle .battle-card",
+          "x": 8,
+          "y": 6,
+          "width": 263,
+          "height": 72
+        },
+        {
+          "sel": "#hud-battle .battle-card",
+          "x": 331,
+          "y": 6,
+          "width": 263,
+          "height": 72
+        },
+        {
+          "sel": "#btnBattlePause",
+          "x": 279,
+          "y": 20,
+          "width": 44,
+          "height": 44
+        }
+      ],
+      "aspectError": 0
+    },
+    {
+      "name": "932x430: cooldown actors unobstructed",
+      "ok": true,
+      "canvas": {
+        "x": 0,
+        "y": 86.6875,
+        "width": 602,
+        "height": 338.625
+      },
+      "actors": {
+        "enemy": {
+          "x": 136.70416666666668,
+          "y": 239.69583333333333,
+          "width": 102.84166666666667,
+          "height": 85.28333333333333
+        },
+        "partner": {
+          "x": 367.47083333333336,
+          "y": 264.1526855002278,
+          "width": 62.708333333333336,
+          "height": 57.69166666666667
+        },
+        "hero": {
+          "x": 471.69208333333336,
+          "y": 240.95669070336078,
+          "width": 69.98250000000002,
+          "height": 90.3
+        }
+      },
+      "ui": [
+        {
+          "sel": "#battle-panel",
+          "x": 604,
+          "y": 0,
+          "width": 328,
+          "height": 430
+        },
+        {
+          "sel": "#hud-battle .battle-card",
+          "x": 8,
+          "y": 6,
+          "width": 263,
+          "height": 88.34375
+        },
+        {
+          "sel": "#hud-battle .battle-card",
+          "x": 331,
+          "y": 14.171875,
+          "width": 263,
+          "height": 72
+        },
+        {
+          "sel": "#btnBattlePause",
+          "x": 279,
+          "y": 28.171875,
+          "width": 44,
+          "height": 44
+        }
+      ],
+      "aspectError": 0
+    },
+    {
+      "name": "932x430: result actors unobstructed",
+      "ok": true,
+      "canvas": {
+        "x": 0,
+        "y": 86.6875,
+        "width": 602,
+        "height": 338.625
+      },
+      "actors": {
+        "enemy": {
+          "x": 128.14910526121756,
+          "y": 255.94890270705724,
+          "width": 111.01344497797224,
+          "height": 85.33022048862158
+        },
+        "partner": {
+          "x": 367.47083333333336,
+          "y": 263.54036801302766,
+          "width": 62.708333333333336,
+          "height": 57.69166666666667
+        },
+        "hero": {
+          "x": 471.69208333333336,
+          "y": 241.96968591768038,
+          "width": 69.98250000000002,
+          "height": 90.3
+        }
+      },
+      "ui": [
+        {
+          "sel": "#battle-panel",
+          "x": 604,
+          "y": 0,
+          "width": 328,
+          "height": 430
+        },
+        {
+          "sel": "#hud-battle .battle-card",
+          "x": 8,
+          "y": 6,
+          "width": 263,
+          "height": 88.34375
+        },
+        {
+          "sel": "#hud-battle .battle-card",
+          "x": 331,
+          "y": 14.171875,
+          "width": 263,
+          "height": 72
+        },
+        {
+          "sel": "#btnBattlePause",
+          "x": 279,
+          "y": 28.171875,
+          "width": 44,
+          "height": 44
+        }
+      ],
+      "aspectError": 0
+    },
+    {
+      "name": "932x430: touch quiz/capture/partner complete, all controls >=44px",
+      "ok": true
+    },
+    {
+      "name": "932x430: zero runtime/console/HTTP/request errors",
+      "ok": true
+    },
+    {
+      "name": "915x412: exploration actors unobstructed",
+      "ok": true,
+      "canvas": {
+        "x": 0,
+        "y": 76,
+        "width": 915,
+        "height": 242
+      },
+      "actors": {
+        "hero": {
+          "x": 430.965,
+          "y": 141.85448818897638,
+          "width": 52.154999999999994,
+          "height": 54.87874015748031
+        },
+        "partner": {
+          "x": 423.41625000000005,
+          "y": 134.99464566929134,
+          "width": 52.154999999999994,
+          "height": 54.87874015748031
+        }
+      },
+      "ui": [
+        {
+          "sel": "#hud-explore .world-card",
+          "x": 12,
+          "y": 6.921875,
+          "width": 340,
+          "height": 61.140625
+        },
+        {
+          "sel": "#partnerChip",
+          "x": 366,
+          "y": 7.75,
+          "width": 135.5,
+          "height": 59.5
+        },
+        {
+          "sel": "#btnHudPause",
+          "x": 859,
+          "y": 15.5,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "sel": "#btnHudSound",
+          "x": 808,
+          "y": 15.5,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "sel": "#exploreCta",
+          "x": 99.21875,
+          "y": 326.5,
+          "width": 480,
+          "height": 56
+        },
+        {
+          "sel": "#btnCodex",
+          "x": 603.21875,
+          "y": 340.5,
+          "width": 100.28125,
+          "height": 50
+        },
+        {
+          "sel": "#btnSpirit",
+          "x": 715.5,
+          "y": 340.5,
+          "width": 100.28125,
+          "height": 50
+        },
+        {
+          "sel": "#toast-root",
+          "x": 147.5,
+          "y": 82,
+          "width": 620,
+          "height": 41
+        }
+      ],
+      "aspectError": 0.0014641764820719771
+    },
+    {
+      "name": "915x412: real touch maps correctly through zoom/scroll and stops at destination",
+      "ok": true
+    },
+    {
+      "name": "915x412: command actors unobstructed",
+      "ok": true,
+      "canvas": {
+        "x": 0,
+        "y": 82.46875,
+        "width": 585,
+        "height": 329.0625
+      },
+      "actors": {
+        "enemy": {
+          "x": 132.84375,
+          "y": 231.15625,
+          "width": 99.9375,
+          "height": 82.875
+        },
+        "partner": {
+          "x": 357.09375,
+          "y": 257.35878983781856,
+          "width": 60.9375,
+          "height": 56.0625
+        },
+        "hero": {
+          "x": 458.371875,
+          "y": 233.12017627603953,
+          "width": 68.00625000000001,
+          "height": 87.75
+        }
+      },
+      "ui": [
+        {
+          "sel": "#battle-panel",
+          "x": 587,
+          "y": 0,
+          "width": 328,
+          "height": 412
+        },
+        {
+          "sel": "#hud-battle .battle-card",
+          "x": 8,
+          "y": 6,
+          "width": 254.5,
+          "height": 72
+        },
+        {
+          "sel": "#hud-battle .battle-card",
+          "x": 322.5,
+          "y": 6,
+          "width": 254.5,
+          "height": 72
+        },
+        {
+          "sel": "#btnBattlePause",
+          "x": 270.5,
+          "y": 20,
+          "width": 44,
+          "height": 44
+        }
+      ],
+      "aspectError": 0
+    },
+    {
+      "name": "915x412: question actors unobstructed",
+      "ok": true,
+      "canvas": {
+        "x": 0,
+        "y": 82.46875,
+        "width": 585,
+        "height": 329.0625
+      },
+      "actors": {
+        "enemy": {
+          "x": 132.84375,
+          "y": 231.15625,
+          "width": 99.9375,
+          "height": 82.875
+        },
+        "partner": {
+          "x": 357.09375,
+          "y": 255.50211023283236,
+          "width": 60.9375,
+          "height": 56.0625
+        },
+        "hero": {
+          "x": 458.371875,
+          "y": 231.55431699134897,
+          "width": 68.00625000000001,
+          "height": 87.75
+        }
+      },
+      "ui": [
+        {
+          "sel": "#battle-panel",
+          "x": 587,
+          "y": 0,
+          "width": 328,
+          "height": 412
+        },
+        {
+          "sel": "#hud-battle .battle-card",
+          "x": 8,
+          "y": 6,
+          "width": 254.5,
+          "height": 72
+        },
+        {
+          "sel": "#hud-battle .battle-card",
+          "x": 322.5,
+          "y": 6,
+          "width": 254.5,
+          "height": 72
+        },
+        {
+          "sel": "#btnBattlePause",
+          "x": 270.5,
+          "y": 20,
+          "width": 44,
+          "height": 44
+        }
+      ],
+      "aspectError": 0
+    },
+    {
+      "name": "915x412: cooldown actors unobstructed",
+      "ok": true,
+      "canvas": {
+        "x": 0,
+        "y": 82.46875,
+        "width": 585,
+        "height": 329.0625
+      },
+      "actors": {
+        "enemy": {
+          "x": 132.84375,
+          "y": 231.15625,
+          "width": 99.9375,
+          "height": 82.875
+        },
+        "partner": {
+          "x": 357.09375,
+          "y": 254.32849886282852,
+          "width": 60.9375,
+          "height": 56.0625
+        },
+        "hero": {
+          "x": 458.371875,
+          "y": 231.2659441388155,
+          "width": 68.00625000000001,
+          "height": 87.75
+        }
+      },
+      "ui": [
+        {
+          "sel": "#battle-panel",
+          "x": 587,
+          "y": 0,
+          "width": 328,
+          "height": 412
+        },
+        {
+          "sel": "#hud-battle .battle-card",
+          "x": 8,
+          "y": 6,
+          "width": 254.5,
+          "height": 72
+        },
+        {
+          "sel": "#hud-battle .battle-card",
+          "x": 322.5,
+          "y": 6,
+          "width": 254.5,
+          "height": 72
+        },
+        {
+          "sel": "#btnBattlePause",
+          "x": 270.5,
+          "y": 20,
+          "width": 44,
+          "height": 44
+        }
+      ],
+      "aspectError": 0
+    },
+    {
+      "name": "915x412: result actors unobstructed",
+      "ok": true,
+      "canvas": {
+        "x": 0,
+        "y": 82.46875,
+        "width": 585,
+        "height": 329.0625
+      },
+      "actors": {
+        "enemy": {
+          "x": 124.53027670732936,
+          "y": 246.95034565386794,
+          "width": 107.87851380749794,
+          "height": 82.92056309940801
+        },
+        "partner": {
+          "x": 357.09375,
+          "y": 254.97533426874068,
+          "width": 60.9375,
+          "height": 56.0625
+        },
+        "hero": {
+          "x": 458.371875,
+          "y": 232.49166098756672,
+          "width": 68.00625000000001,
+          "height": 87.75
+        }
+      },
+      "ui": [
+        {
+          "sel": "#battle-panel",
+          "x": 587,
+          "y": 0,
+          "width": 328,
+          "height": 412
+        },
+        {
+          "sel": "#hud-battle .battle-card",
+          "x": 8,
+          "y": 6,
+          "width": 254.5,
+          "height": 72
+        },
+        {
+          "sel": "#hud-battle .battle-card",
+          "x": 322.5,
+          "y": 6,
+          "width": 254.5,
+          "height": 72
+        },
+        {
+          "sel": "#btnBattlePause",
+          "x": 270.5,
+          "y": 20,
+          "width": 44,
+          "height": 44
+        }
+      ],
+      "aspectError": 0
+    },
+    {
+      "name": "915x412: touch quiz/capture/partner complete, all controls >=44px",
+      "ok": true
+    },
+    {
+      "name": "915x412: zero runtime/console/HTTP/request errors",
+      "ok": true
+    },
+    {
+      "name": "390x844: exploration actors unobstructed",
+      "ok": true,
+      "canvas": {
+        "x": 0,
+        "y": 74,
+        "width": 390,
+        "height": 596
+      },
+      "actors": {
+        "hero": {
+          "x": 182.86284722222223,
+          "y": 570.6666666666666,
+          "width": 24.211805555555554,
+          "height": 25.47008547008547
+        },
+        "partner": {
+          "x": 179.35850694444443,
+          "y": 567.4829059829059,
+          "width": 24.211805555555554,
+          "height": 25.47008547008547
+        }
+      },
+      "ui": [
+        {
+          "sel": "#hud-explore .world-card",
+          "x": 6,
+          "y": 6.921875,
+          "width": 277,
+          "height": 59.140625
+        },
+        {
+          "sel": "#btnHudPause",
+          "x": 340,
+          "y": 14.5,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "sel": "#btnHudSound",
+          "x": 289,
+          "y": 14.5,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "sel": "#exploreCta",
+          "x": 16,
+          "y": 691.90625,
+          "width": 358,
+          "height": 52
+        },
+        {
+          "sel": "#btnCodex",
+          "x": 16,
+          "y": 779.09375,
+          "width": 172,
+          "height": 44
+        },
+        {
+          "sel": "#btnSpirit",
+          "x": 202,
+          "y": 779.09375,
+          "width": 172,
+          "height": 44
+        },
+        {
+          "sel": "#toast-root",
+          "x": 19.5,
+          "y": 80,
+          "width": 351,
+          "height": 62
+        }
+      ],
+      "aspectError": 0.00041146242890843787
+    },
+    {
+      "name": "390x844: real touch maps correctly through zoom/scroll and stops at destination",
+      "ok": true
+    },
+    {
+      "name": "390x844: command actors unobstructed",
+      "ok": true,
+      "canvas": {
+        "x": 0.328125,
+        "y": 84.1875,
+        "width": 389.328125,
+        "height": 219
+      },
+      "actors": {
+        "enemy": {
+          "x": 88.73805338541666,
+          "y": 183.14305555555555,
+          "width": 66.51022135416666,
+          "height": 55.15555555555556
+        },
+        "partner": {
+          "x": 237.98050130208333,
+          "y": 200.59770947499752,
+          "width": 40.555013020833336,
+          "height": 37.31111111111111
+        },
+        "hero": {
+          "x": 305.38293294270835,
+          "y": 184.4628243063196,
+          "width": 45.25939453125001,
+          "height": 58.4
+        }
+      },
+      "ui": [
+        {
+          "sel": "#battle-panel",
+          "x": 0,
+          "y": 305.375,
+          "width": 390,
+          "height": 538.625
+        },
+        {
+          "sel": "#hud-battle .battle-card",
+          "x": 5,
+          "y": 8,
+          "width": 163,
+          "height": 67
+        },
+        {
+          "sel": "#hud-battle .battle-card",
+          "x": 222,
+          "y": 8,
+          "width": 163,
+          "height": 67
+        },
+        {
+          "sel": "#btnBattlePause",
+          "x": 173,
+          "y": 19.5,
+          "width": 44,
+          "height": 44
+        }
+      ],
+      "aspectError": 0.000023782343987699406
+    },
+    {
+      "name": "390x844: question actors unobstructed",
+      "ok": true,
+      "canvas": {
+        "x": 0.328125,
+        "y": 84.1875,
+        "width": 389.328125,
+        "height": 219
+      },
+      "actors": {
+        "enemy": {
+          "x": 88.73805338541666,
+          "y": 183.14305555555555,
+          "width": 66.51022135416666,
+          "height": 55.15555555555556
+        },
+        "partner": {
+          "x": 237.98050130208333,
+          "y": 199.41308427096737,
+          "width": 40.555013020833336,
+          "height": 37.31111111111111
+        },
+        "hero": {
+          "x": 305.38293294270835,
+          "y": 183.46983192238577,
+          "width": 45.25939453125001,
+          "height": 58.4
+        }
+      },
+      "ui": [
+        {
+          "sel": "#battle-panel",
+          "x": 0,
+          "y": 305.375,
+          "width": 390,
+          "height": 538.625
+        },
+        {
+          "sel": "#hud-battle .battle-card",
+          "x": 5,
+          "y": 8,
+          "width": 163,
+          "height": 67
+        },
+        {
+          "sel": "#hud-battle .battle-card",
+          "x": 222,
+          "y": 8,
+          "width": 163,
+          "height": 67
+        },
+        {
+          "sel": "#btnBattlePause",
+          "x": 173,
+          "y": 19.5,
+          "width": 44,
+          "height": 44
+        }
+      ],
+      "aspectError": 0.000023782343987699406
+    },
+    {
+      "name": "390x844: cooldown actors unobstructed",
+      "ok": true,
+      "canvas": {
+        "x": 0.328125,
+        "y": 84.1875,
+        "width": 389.328125,
+        "height": 219
+      },
+      "actors": {
+        "enemy": {
+          "x": 88.73805338541666,
+          "y": 183.14305555555555,
+          "width": 66.51022135416666,
+          "height": 55.15555555555556
+        },
+        "partner": {
+          "x": 237.98050130208333,
+          "y": 198.6233465645227,
+          "width": 40.555013020833336,
+          "height": 37.31111111111111
+        },
+        "hero": {
+          "x": 305.38293294270835,
+          "y": 183.43173456817738,
+          "width": 45.25939453125001,
+          "height": 58.4
+        }
+      },
+      "ui": [
+        {
+          "sel": "#battle-panel",
+          "x": 0,
+          "y": 305.375,
+          "width": 390,
+          "height": 538.625
+        },
+        {
+          "sel": "#hud-battle .battle-card",
+          "x": 5,
+          "y": 8,
+          "width": 163,
+          "height": 67
+        },
+        {
+          "sel": "#hud-battle .battle-card",
+          "x": 222,
+          "y": 8,
+          "width": 163,
+          "height": 67
+        },
+        {
+          "sel": "#btnBattlePause",
+          "x": 173,
+          "y": 19.5,
+          "width": 44,
+          "height": 44
+        }
+      ],
+      "aspectError": 0.000023782343987699406
+    },
+    {
+      "name": "390x844: result actors unobstructed",
+      "ok": true,
+      "canvas": {
+        "x": 0.328125,
+        "y": 84.1875,
+        "width": 389.328125,
+        "height": 219
+      },
+      "actors": {
+        "enemy": {
+          "x": 83.20528591657386,
+          "y": 193.65445368872804,
+          "width": 71.79511027087142,
+          "height": 55.18587903140089
+        },
+        "partner": {
+          "x": 237.98050130208333,
+          "y": 198.59515380918373,
+          "width": 40.555013020833336,
+          "height": 37.31111111111111
+        },
+        "hero": {
+          "x": 305.38293294270835,
+          "y": 184.5385013913371,
+          "width": 45.25939453125001,
+          "height": 58.4
+        }
+      },
+      "ui": [
+        {
+          "sel": "#battle-panel",
+          "x": 0,
+          "y": 305.375,
+          "width": 390,
+          "height": 538.625
+        },
+        {
+          "sel": "#hud-battle .battle-card",
+          "x": 5,
+          "y": 5,
+          "width": 163,
+          "height": 83.34375
+        },
+        {
+          "sel": "#hud-battle .battle-card",
+          "x": 222,
+          "y": 13.171875,
+          "width": 163,
+          "height": 67
+        },
+        {
+          "sel": "#btnBattlePause",
+          "x": 173,
+          "y": 24.671875,
+          "width": 44,
+          "height": 44
+        }
+      ],
+      "aspectError": 0.000023782343987699406
+    },
+    {
+      "name": "390x844: touch quiz/capture/partner complete, all controls >=44px",
+      "ok": true
+    },
+    {
+      "name": "390x844: zero runtime/console/HTTP/request errors",
+      "ok": true
+    },
+    {
+      "name": "360x740: exploration actors unobstructed",
+      "ok": true,
+      "canvas": {
+        "x": 0,
+        "y": 74,
+        "width": 360,
+        "height": 492
+      },
+      "actors": {
+        "hero": {
+          "x": 169.55999999999997,
+          "y": 481.70000000000005,
+          "width": 20.52,
+          "height": 21.599999999999998
+        },
+        "partner": {
+          "x": 166.59,
+          "y": 479,
+          "width": 20.52,
+          "height": 21.599999999999998
+        }
+      },
+      "ui": [
+        {
+          "sel": "#hud-explore .world-card",
+          "x": 6,
+          "y": 6.921875,
+          "width": 247,
+          "height": 59.140625
+        },
+        {
+          "sel": "#btnHudPause",
+          "x": 310,
+          "y": 14.5,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "sel": "#btnHudSound",
+          "x": 259,
+          "y": 14.5,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "sel": "#exploreCta",
+          "x": 16,
+          "y": 587.90625,
+          "width": 328,
+          "height": 52
+        },
+        {
+          "sel": "#btnCodex",
+          "x": 16,
+          "y": 675.09375,
+          "width": 157,
+          "height": 44
+        },
+        {
+          "sel": "#btnSpirit",
+          "x": 187,
+          "y": 675.09375,
+          "width": 157,
+          "height": 44
+        },
+        {
+          "sel": "#toast-root",
+          "x": 18,
+          "y": 80,
+          "width": 324,
+          "height": 62
+        }
+      ],
+      "aspectError": 0
+    },
+    {
+      "name": "360x740: real touch maps correctly through zoom/scroll and stops at destination",
+      "ok": true
+    },
+    {
+      "name": "360x740: command actors unobstructed",
+      "ok": true,
+      "canvas": {
+        "x": 0,
+        "y": 84,
+        "width": 360,
+        "height": 202.5
+      },
+      "actors": {
+        "enemy": {
+          "x": 81.75,
+          "y": 175.5,
+          "width": 61.5,
+          "height": 51
+        },
+        "partner": {
+          "x": 219.75,
+          "y": 191.65608702093323,
+          "width": 37.5,
+          "height": 34.5
+        },
+        "hero": {
+          "x": 282.075,
+          "y": 176.73331928141243,
+          "width": 41.85000000000001,
+          "height": 54
+        }
+      },
+      "ui": [
+        {
+          "sel": "#battle-panel",
+          "x": 0,
+          "y": 288.5,
+          "width": 360,
+          "height": 451.5
+        },
+        {
+          "sel": "#hud-battle .battle-card",
+          "x": 5,
+          "y": 8,
+          "width": 148,
+          "height": 67
+        },
+        {
+          "sel": "#hud-battle .battle-card",
+          "x": 207,
+          "y": 8,
+          "width": 148,
+          "height": 67
+        },
+        {
+          "sel": "#btnBattlePause",
+          "x": 158,
+          "y": 19.5,
+          "width": 44,
+          "height": 44
+        }
+      ],
+      "aspectError": 0
+    },
+    {
+      "name": "360x740: question actors unobstructed",
+      "ok": true,
+      "canvas": {
+        "x": 0,
+        "y": 84,
+        "width": 360,
+        "height": 202.5
+      },
+      "actors": {
+        "enemy": {
+          "x": 81.75,
+          "y": 175.5,
+          "width": 61.5,
+          "height": 51
+        },
+        "partner": {
+          "x": 219.75,
+          "y": 190.60011704309488,
+          "width": 37.5,
+          "height": 34.5
+        },
+        "hero": {
+          "x": 282.075,
+          "y": 175.85291209598176,
+          "width": 41.85000000000001,
+          "height": 54
+        }
+      },
+      "ui": [
+        {
+          "sel": "#battle-panel",
+          "x": 0,
+          "y": 288.5,
+          "width": 360,
+          "height": 451.5
+        },
+        {
+          "sel": "#hud-battle .battle-card",
+          "x": 5,
+          "y": 8,
+          "width": 148,
+          "height": 67
+        },
+        {
+          "sel": "#hud-battle .battle-card",
+          "x": 207,
+          "y": 8,
+          "width": 148,
+          "height": 67
+        },
+        {
+          "sel": "#btnBattlePause",
+          "x": 158,
+          "y": 19.5,
+          "width": 44,
+          "height": 44
+        }
+      ],
+      "aspectError": 0
+    },
+    {
+      "name": "360x740: cooldown actors unobstructed",
+      "ok": true,
+      "canvas": {
+        "x": 0,
+        "y": 84,
+        "width": 360,
+        "height": 202.5
+      },
+      "actors": {
+        "enemy": {
+          "x": 81.75,
+          "y": 175.5,
+          "width": 61.5,
+          "height": 51
+        },
+        "partner": {
+          "x": 219.75,
+          "y": 190.12536009980397,
+          "width": 37.5,
+          "height": 34.5
+        },
+        "hero": {
+          "x": 282.075,
+          "y": 176.25400108506625,
+          "width": 41.85000000000001,
+          "height": 54
+        }
+      },
+      "ui": [
+        {
+          "sel": "#battle-panel",
+          "x": 0,
+          "y": 288.5,
+          "width": 360,
+          "height": 451.5
+        },
+        {
+          "sel": "#hud-battle .battle-card",
+          "x": 5,
+          "y": 5,
+          "width": 148,
+          "height": 83.34375
+        },
+        {
+          "sel": "#hud-battle .battle-card",
+          "x": 207,
+          "y": 13.171875,
+          "width": 148,
+          "height": 67
+        },
+        {
+          "sel": "#btnBattlePause",
+          "x": 158,
+          "y": 24.671875,
+          "width": 44,
+          "height": 44
+        }
+      ],
+      "aspectError": 0
+    },
+    {
+      "name": "360x740: result actors unobstructed",
+      "ok": true,
+      "canvas": {
+        "x": 0,
+        "y": 84,
+        "width": 360,
+        "height": 202.5
+      },
+      "actors": {
+        "enemy": {
+          "x": 76.6340164352796,
+          "y": 185.21944347930332,
+          "width": 66.38677772769104,
+          "height": 51.02803883040493
+        },
+        "partner": {
+          "x": 219.75,
+          "y": 190.5225575254529,
+          "width": 37.5,
+          "height": 34.5
+        },
+        "hero": {
+          "x": 282.075,
+          "y": 175.96767003665155,
+          "width": 41.85000000000001,
+          "height": 54
+        }
+      },
+      "ui": [
+        {
+          "sel": "#battle-panel",
+          "x": 0,
+          "y": 288.5,
+          "width": 360,
+          "height": 451.5
+        },
+        {
+          "sel": "#hud-battle .battle-card",
+          "x": 5,
+          "y": 8,
+          "width": 148,
+          "height": 67
+        },
+        {
+          "sel": "#hud-battle .battle-card",
+          "x": 207,
+          "y": 8,
+          "width": 148,
+          "height": 67
+        },
+        {
+          "sel": "#btnBattlePause",
+          "x": 158,
+          "y": 19.5,
+          "width": 44,
+          "height": 44
+        }
+      ],
+      "aspectError": 0
+    },
+    {
+      "name": "360x740: touch quiz/capture/partner complete, all controls >=44px",
+      "ok": true
+    },
+    {
+      "name": "360x740: zero runtime/console/HTTP/request errors",
+      "ok": true
+    }
+  ],
+  "errors": [],
+  "runtimeErrors": [],
+  "screenshots": [],
+  "offline": {
+    "requested": false,
+    "status": "not-run"
+  },
+  "endedAt": "2026-12-25T02:31:37.514Z",
+  "ok": true,
+  "passed": 92,
+  "failed": 0
+}

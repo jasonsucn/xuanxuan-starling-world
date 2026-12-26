@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>pixel art bake</title></head>
+<body>
+<script src="../pixel-src/pixel-core.js"></script>
+<script src="../pixel-src/icons.js"></script>
+<script src="../pixel-src/world.js"></script>
+<script src="spirits-extra.js"></script>
+<script src="spirits-m1.js"></script>
+<script src="spirits-m2.js"></script>
+<script src="spirits-m3.js"></script>
+<script src="world-open.js"></script>
+<script>
+window.BAKE = {
+  sparrowSheet() { return PixelExtra.bakeSparrow().sheet.toDataURL('image/png'); },
+  sparrowFrame(i) { const S = new PixelCore.Surface(PixelExtra.SW, PixelExtra.SH); PixelExtra.drawSparrowV2(S, i || 0); return S.toDataURL('image/png'); },
+  luluWorld() { const S = new PixelCore.Surface(42, 34); PixelExtra.drawLuluWorld(S); return S.toDataURL('image/png'); },
+  rabbitWorld(f) { const S = new PixelCore.Surface(PixelM1.RABBIT_W[0], PixelM1.RABBIT_W[1]); PixelM1.drawRabbitWorld(S, f || 0); return S.toDataURL('image/png'); },
+  rabbitBattle(f) { const S = new PixelCore.Surface(PixelM1.RABBIT_B[0], PixelM1.RABBIT_B[1]); PixelM1.drawRabbitBattle(S, f || 0); return S.toDataURL('image/png'); },
+  owlWorld(f) { const S = new PixelCore.Surface(PixelM1.OWL_W[0], PixelM1.OWL_W[1]); PixelM1.drawOwlWorld(S, f || 0); return S.toDataURL('image/png'); },
+  owlBattle(f) { const S = new PixelCore.Surface(PixelM1.OWL_B[0], PixelM1.OWL_B[1]); PixelM1.drawOwlBattle(S, f || 0); return S.toDataURL('image/png'); },
+  foxWorld(f) { const S = new PixelCore.Surface(PixelM2.FOX_W[0], PixelM2.FOX_W[1]); PixelM2.drawFoxWorld(S, f || 0); return S.toDataURL('image/png'); },
+  foxBattle(f) { const S = new PixelCore.Surface(PixelM2.FOX_B[0], PixelM2.FOX_B[1]); PixelM2.drawFoxBattle(S, f || 0); return S.toDataURL('image/png'); },
+  deerWorld(f) { const S = new PixelCore.Surface(PixelM2.DEER_W[0], PixelM2.DEER_W[1]); PixelM2.drawDeerWorld(S, f || 0); return S.toDataURL('image/png'); },
+  deerBattle(f) { const S = new PixelCore.Surface(PixelM2.DEER_B[0], PixelM2.DEER_B[1]); PixelM2.drawDeerBattle(S, f || 0); return S.toDataURL('image/png'); },
+  yunmianWorld(f) { const S = new PixelCore.Surface(PixelM3.YUNMIAN_W[0], PixelM3.YUNMIAN_W[1]); PixelM3.drawYunmianWorld(S, f || 0); return S.toDataURL('image/png'); },
+  yunmianIdle() { const S = new PixelCore.Surface(PixelM3.YUNMIAN_B[0], PixelM3.YUNMIAN_B[1]); PixelM3.drawYunmianBattle(S, 0); return S.toDataURL('image/png'); },
+  yunmianBob() { const S = new PixelCore.Surface(PixelM3.YUNMIAN_B[0], PixelM3.YUNMIAN_B[1]); PixelM3.drawYunmianBattle(S, 1); return S.toDataURL('image/png'); },
+  xingpaoWorld(f) { const S = new PixelCore.Surface(PixelM3.XINGPAO_W[0], PixelM3.XINGPAO_W[1]); PixelM3.drawXingpaoWorld(S, f || 0); return S.toDataURL('image/png'); },
+  xingpaoIdle() { const S = new PixelCore.Surface(PixelM3.XINGPAO_B[0], PixelM3.XINGPAO_B[1]); PixelM3.drawXingpaoBattle(S, 0); return S.toDataURL('image/png'); },
+  xingpaoBob() { const S = new PixelCore.Surface(PixelM3.XINGPAO_B[0], PixelM3.XINGPAO_B[1]); PixelM3.drawXingpaoBattle(S, 1); return S.toDataURL('image/png'); },
+  liliweiWorld(f) { const S = new PixelCore.Surface(PixelM3.LILIWEI_W[0], PixelM3.LILIWEI_W[1]); PixelM3.drawLiliweiWorld(S, f || 0); return S.toDataURL('image/png'); },
+  liliweiIdle() { const S = new PixelCore.Surface(PixelM3.LILIWEI_B[0], PixelM3.LILIWEI_B[1]); PixelM3.drawLiliweiBattle(S, 0); return S.toDataURL('image/png'); },
+  liliweiBob() { const S = new PixelCore.Surface(PixelM3.LILIWEI_B[0], PixelM3.LILIWEI_B[1]); PixelM3.drawLiliweiBattle(S, 1); return S.toDataURL('image/png'); },
+  openWorld() { const w = PixelOpenWorld.build(20261225); return { png: w.surface.toDataURL('image/png'), collision: w.collision, meta: w.meta }; },
+  icons() { return PixelIcons.generate(); },
+  worldExtras() {
+    const w = PixelWorld.build();
+    return {
+      rotor: w.rotor.map(c => c.toDataURL('image/png')),
+      rotorOrigin: w.rotorOrigin, rotorHub: w.effects.windmillHub,
+      grass: w.grassSprites.map(c => c.toDataURL('image/png')),
+      flowers: w.flowerSprites.map(c => c.toDataURL('image/png')),
+      butterflies: w.butterflies.map(v => v.map(c => c.toDataURL('image/png'))),
+      tallGrass: w.effects.tallGrass, flowerPatches: w.effects.flowerPatches,
+      butterfliesPos: w.effects.butterflies, starMotes: w.effects.starMotes,
+      regionNames: w.regionNames
+    };
+  }
+};
+</script>
+</body></html>

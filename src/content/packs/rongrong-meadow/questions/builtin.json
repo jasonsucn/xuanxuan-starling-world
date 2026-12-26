@@ -1,0 +1,785 @@
+[
+  {
+    "id": "math.builtin.01",
+    "type": "choice",
+    "category": "math",
+    "skill": "10以内加法",
+    "difficulty": 1,
+    "prompt": "1 + 2 = ?",
+    "readAloud": "一加二等于几？",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 1,
+    "hint": "从 1 开始，接着往后数 2 个：2、3。",
+    "explain": "1 和 2 合起来是 3。",
+    "media": {
+      "visual": {
+        "kind": "dots",
+        "a": 1,
+        "b": 2,
+        "op": "+"
+      }
+    },
+    "constraints": {
+      "maxNumber": 10,
+      "operators": [
+        "+"
+      ]
+    },
+    "tags": [
+      "M0",
+      "默认10以内",
+      "实物起步"
+    ],
+    "enabled": true,
+    "source": "builtin"
+  },
+  {
+    "id": "math.builtin.02",
+    "type": "choice",
+    "category": "math",
+    "skill": "10以内加法",
+    "difficulty": 1,
+    "prompt": "2 + 2 = ?",
+    "readAloud": "二加二等于几？",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 2,
+    "hint": "从 2 开始，接着往后数 2 个：3、4。",
+    "explain": "2 和 2 合起来是 4。",
+    "media": {
+      "visual": {
+        "kind": "dots",
+        "a": 2,
+        "b": 2,
+        "op": "+"
+      }
+    },
+    "constraints": {
+      "maxNumber": 10,
+      "operators": [
+        "+"
+      ]
+    },
+    "tags": [
+      "M0",
+      "默认10以内",
+      "实物起步"
+    ],
+    "enabled": true,
+    "source": "builtin"
+  },
+  {
+    "id": "math.builtin.03",
+    "type": "choice",
+    "category": "math",
+    "skill": "10以内加法",
+    "difficulty": 1,
+    "prompt": "1 + 3 = ?",
+    "readAloud": "一加三等于几？",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "answer": 1,
+    "hint": "从 1 开始，接着往后数 3 个：2、3、4。",
+    "explain": "1 和 3 合起来是 4。",
+    "media": {
+      "visual": {
+        "kind": "dots",
+        "a": 1,
+        "b": 3,
+        "op": "+"
+      }
+    },
+    "constraints": {
+      "maxNumber": 10,
+      "operators": [
+        "+"
+      ]
+    },
+    "tags": [
+      "M0",
+      "默认10以内",
+      "实物起步"
+    ],
+    "enabled": true,
+    "source": "builtin"
+  },
+  {
+    "id": "math.builtin.04",
+    "type": "choice",
+    "category": "math",
+    "skill": "10以内减法",
+    "difficulty": 1,
+    "prompt": "3 − 1 = ?",
+    "readAloud": "三减一等于几？",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 1,
+    "hint": "从 3 开始，往回数 1 格：2。",
+    "explain": "3 去掉 1，还剩 2。",
+    "media": {
+      "visual": {
+        "kind": "dots",
+        "a": 3,
+        "b": 1,
+        "op": "-"
+      }
+    },
+    "constraints": {
+      "maxNumber": 10,
+      "operators": [
+        "-"
+      ]
+    },
+    "tags": [
+      "M0",
+      "默认10以内",
+      "实物起步"
+    ],
+    "enabled": true,
+    "source": "builtin"
+  },
+  {
+    "id": "math.builtin.05",
+    "type": "choice",
+    "category": "math",
+    "skill": "10以内减法",
+    "difficulty": 1,
+    "prompt": "4 − 2 = ?",
+    "readAloud": "四减二等于几？",
+    "options": [
+      "1",
+      "2",
+      "3"
+    ],
+    "answer": 1,
+    "hint": "从 4 开始，往回数 2 格：3、2。",
+    "explain": "4 去掉 2，还剩 2。",
+    "media": {
+      "visual": {
+        "kind": "dots",
+        "a": 4,
+        "b": 2,
+        "op": "-"
+      }
+    },
+    "constraints": {
+      "maxNumber": 10,
+      "operators": [
+        "-"
+      ]
+    },
+    "tags": [
+      "M0",
+      "默认10以内",
+      "实物起步"
+    ],
+    "enabled": true,
+    "source": "builtin"
+  },
+  {
+    "id": "math.builtin.06",
+    "type": "choice",
+    "category": "math",
+    "skill": "10以内减法",
+    "difficulty": 1,
+    "prompt": "5 − 3 = ?",
+    "readAloud": "五减三等于几？",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 1,
+    "hint": "从 5 开始，往回数 3 格：4、3、2。",
+    "explain": "5 去掉 3，还剩 2。",
+    "media": {
+      "visual": {
+        "kind": "dots",
+        "a": 5,
+        "b": 3,
+        "op": "-"
+      }
+    },
+    "constraints": {
+      "maxNumber": 10,
+      "operators": [
+        "-"
+      ]
+    },
+    "tags": [
+      "M0",
+      "默认10以内",
+      "实物起步"
+    ],
+    "enabled": true,
+    "source": "builtin"
+  },
+  {
+    "id": "math.builtin.07",
+    "type": "choice",
+    "category": "math",
+    "skill": "10以内加法",
+    "difficulty": 1,
+    "prompt": "4 + 1 = ?",
+    "readAloud": "四加一等于几？",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "answer": 1,
+    "hint": "从 4 开始，接着往后数 1 个：5。",
+    "explain": "4 和 1 合起来是 5。",
+    "media": {
+      "visual": {
+        "kind": "dots",
+        "a": 4,
+        "b": 1,
+        "op": "+"
+      }
+    },
+    "constraints": {
+      "maxNumber": 10,
+      "operators": [
+        "+"
+      ]
+    },
+    "tags": [
+      "M0",
+      "默认10以内",
+      "实物起步"
+    ],
+    "enabled": true,
+    "source": "builtin"
+  },
+  {
+    "id": "math.builtin.08",
+    "type": "choice",
+    "category": "math",
+    "skill": "10以内减法",
+    "difficulty": 1,
+    "prompt": "5 − 1 = ?",
+    "readAloud": "五减一等于几？",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 2,
+    "hint": "从 5 开始，往回数 1 格：4。",
+    "explain": "5 去掉 1，还剩 4。",
+    "media": {
+      "visual": {
+        "kind": "dots",
+        "a": 5,
+        "b": 1,
+        "op": "-"
+      }
+    },
+    "constraints": {
+      "maxNumber": 10,
+      "operators": [
+        "-"
+      ]
+    },
+    "tags": [
+      "M0",
+      "默认10以内",
+      "实物起步"
+    ],
+    "enabled": true,
+    "source": "builtin"
+  },
+  {
+    "id": "math.builtin.09",
+    "type": "choice",
+    "category": "math",
+    "skill": "10以内加法",
+    "difficulty": 2,
+    "prompt": "6 + 2 = ?",
+    "readAloud": "六加二等于几？",
+    "options": [
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "answer": 1,
+    "hint": "从 6 开始，接着往后数 2 个：7、8。",
+    "explain": "6 和 2 合起来是 8。",
+    "constraints": {
+      "maxNumber": 10,
+      "operators": [
+        "+"
+      ]
+    },
+    "tags": [
+      "M0",
+      "默认10以内",
+      "图画过渡"
+    ],
+    "enabled": true,
+    "source": "builtin"
+  },
+  {
+    "id": "math.builtin.10",
+    "type": "choice",
+    "category": "math",
+    "skill": "10以内加法",
+    "difficulty": 2,
+    "prompt": "3 + 4 = ?",
+    "readAloud": "三加四等于几？",
+    "options": [
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "answer": 1,
+    "hint": "从 3 开始，接着往后数 4 个：4、5、6、7。",
+    "explain": "3 和 4 合起来是 7。",
+    "constraints": {
+      "maxNumber": 10,
+      "operators": [
+        "+"
+      ]
+    },
+    "tags": [
+      "M0",
+      "默认10以内",
+      "图画过渡"
+    ],
+    "enabled": true,
+    "source": "builtin"
+  },
+  {
+    "id": "math.builtin.11",
+    "type": "choice",
+    "category": "math",
+    "skill": "10以内加法",
+    "difficulty": 2,
+    "prompt": "5 + 4 = ?",
+    "readAloud": "五加四等于几？",
+    "options": [
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "answer": 2,
+    "hint": "从 5 开始，接着往后数 4 个：6、7、8、9。",
+    "explain": "5 和 4 合起来是 9。",
+    "constraints": {
+      "maxNumber": 10,
+      "operators": [
+        "+"
+      ]
+    },
+    "tags": [
+      "M0",
+      "默认10以内",
+      "图画过渡"
+    ],
+    "enabled": true,
+    "source": "builtin"
+  },
+  {
+    "id": "math.builtin.12",
+    "type": "choice",
+    "category": "math",
+    "skill": "10以内减法",
+    "difficulty": 2,
+    "prompt": "8 − 3 = ?",
+    "readAloud": "八减三等于几？",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "answer": 1,
+    "hint": "从 8 开始，往回数 3 格：7、6、5。",
+    "explain": "8 去掉 3，还剩 5。",
+    "constraints": {
+      "maxNumber": 10,
+      "operators": [
+        "-"
+      ]
+    },
+    "tags": [
+      "M0",
+      "默认10以内",
+      "图画过渡"
+    ],
+    "enabled": true,
+    "source": "builtin"
+  },
+  {
+    "id": "math.builtin.13",
+    "type": "choice",
+    "category": "math",
+    "skill": "10以内减法",
+    "difficulty": 2,
+    "prompt": "7 − 2 = ?",
+    "readAloud": "七减二等于几？",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "answer": 1,
+    "hint": "从 7 开始，往回数 2 格：6、5。",
+    "explain": "7 去掉 2，还剩 5。",
+    "constraints": {
+      "maxNumber": 10,
+      "operators": [
+        "-"
+      ]
+    },
+    "tags": [
+      "M0",
+      "默认10以内",
+      "图画过渡"
+    ],
+    "enabled": true,
+    "source": "builtin"
+  },
+  {
+    "id": "math.builtin.14",
+    "type": "choice",
+    "category": "math",
+    "skill": "10以内减法",
+    "difficulty": 2,
+    "prompt": "9 − 4 = ?",
+    "readAloud": "九减四等于几？",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "answer": 2,
+    "hint": "从 9 开始，往回数 4 格：8、7、6、5。",
+    "explain": "9 去掉 4，还剩 5。",
+    "constraints": {
+      "maxNumber": 10,
+      "operators": [
+        "-"
+      ]
+    },
+    "tags": [
+      "M0",
+      "默认10以内",
+      "图画过渡"
+    ],
+    "enabled": true,
+    "source": "builtin"
+  },
+  {
+    "id": "math.builtin.15",
+    "type": "choice",
+    "category": "math",
+    "skill": "10以内减法",
+    "difficulty": 2,
+    "prompt": "10 − 3 = ?",
+    "readAloud": "十减三等于几？",
+    "options": [
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "answer": 1,
+    "hint": "从 10 开始，往回数 3 格：9、8、7。",
+    "explain": "10 去掉 3，还剩 7。",
+    "constraints": {
+      "maxNumber": 10,
+      "operators": [
+        "-"
+      ]
+    },
+    "tags": [
+      "M0",
+      "默认10以内",
+      "图画过渡"
+    ],
+    "enabled": true,
+    "source": "builtin"
+  },
+  {
+    "id": "math.builtin.16",
+    "type": "choice",
+    "category": "math",
+    "skill": "10以内加法",
+    "difficulty": 2,
+    "prompt": "6 + 3 = ?",
+    "readAloud": "六加三等于几？",
+    "options": [
+      "8",
+      "9",
+      "10",
+      "11"
+    ],
+    "answer": 1,
+    "hint": "从 6 开始，接着往后数 3 个：7、8、9。",
+    "explain": "6 和 3 合起来是 9。",
+    "constraints": {
+      "maxNumber": 10,
+      "operators": [
+        "+"
+      ]
+    },
+    "tags": [
+      "M0",
+      "默认10以内",
+      "图画过渡"
+    ],
+    "enabled": true,
+    "source": "builtin"
+  },
+  {
+    "id": "math.builtin.17",
+    "type": "choice",
+    "category": "math",
+    "skill": "10以内加法",
+    "difficulty": 2,
+    "prompt": "4 + 5 = ?",
+    "readAloud": "四加五等于几？",
+    "options": [
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "answer": 2,
+    "hint": "从 4 开始，接着往后数 5 个：5、6、7、8、9。",
+    "explain": "4 和 5 合起来是 9。",
+    "constraints": {
+      "maxNumber": 10,
+      "operators": [
+        "+"
+      ]
+    },
+    "tags": [
+      "M0",
+      "默认10以内",
+      "图画过渡"
+    ],
+    "enabled": true,
+    "source": "builtin"
+  },
+  {
+    "id": "math.builtin.18",
+    "type": "choice",
+    "category": "math",
+    "skill": "10以内加法",
+    "difficulty": 3,
+    "prompt": "7 + 3 = ?",
+    "readAloud": "七加三等于几？",
+    "options": [
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "answer": 1,
+    "hint": "从 7 开始，接着往后数 3 个：8、9、10。",
+    "explain": "7 和 3 合起来是 10。",
+    "constraints": {
+      "maxNumber": 10,
+      "operators": [
+        "+"
+      ]
+    },
+    "tags": [
+      "M0",
+      "默认10以内",
+      "数字符号"
+    ],
+    "enabled": true,
+    "source": "builtin"
+  },
+  {
+    "id": "math.builtin.19",
+    "type": "choice",
+    "category": "math",
+    "skill": "10以内减法",
+    "difficulty": 3,
+    "prompt": "10 − 4 = ?",
+    "readAloud": "十减四等于几？",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "answer": 1,
+    "hint": "从 10 开始，往回数 4 格：9、8、7、6。",
+    "explain": "10 去掉 4，还剩 6。",
+    "constraints": {
+      "maxNumber": 10,
+      "operators": [
+        "-"
+      ]
+    },
+    "tags": [
+      "M0",
+      "默认10以内",
+      "数字符号"
+    ],
+    "enabled": true,
+    "source": "builtin"
+  },
+  {
+    "id": "math.builtin.20",
+    "type": "choice",
+    "category": "math",
+    "skill": "10以内加法",
+    "difficulty": 3,
+    "prompt": "9 + 1 = ?",
+    "readAloud": "九加一等于几？",
+    "options": [
+      "8",
+      "9",
+      "10",
+      "11"
+    ],
+    "answer": 2,
+    "hint": "从 9 开始，接着往后数 1 个：10。",
+    "explain": "9 和 1 合起来是 10。",
+    "constraints": {
+      "maxNumber": 10,
+      "operators": [
+        "+"
+      ]
+    },
+    "tags": [
+      "M0",
+      "默认10以内",
+      "数字符号"
+    ],
+    "enabled": true,
+    "source": "builtin"
+  },
+  {
+    "id": "lang.builtin.01",
+    "category": "language",
+    "skill": "组词",
+    "difficulty": 1,
+    "prompt": "「花」和「园」合在一起，是哪个词？",
+    "readAloud": "花和园合在一起，是哪个词？",
+    "options": [
+      "花园",
+      "果园",
+      "花园里"
+    ],
+    "answer": 0,
+    "hint": "花和园，手拉手就是花园。",
+    "explain": "花园就是开满花的地方。",
+    "type": "choice",
+    "media": {},
+    "constraints": {},
+    "tags": [
+      "M0",
+      "固定题"
+    ],
+    "enabled": true,
+    "source": "builtin"
+  },
+  {
+    "id": "lang.builtin.02",
+    "category": "language",
+    "skill": "听音选图",
+    "difficulty": 1,
+    "prompt": "哪个小伙伴飞起来时，尾羽上的小铃铛会「叮铃」响？",
+    "readAloud": "哪个小伙伴飞起来时，尾羽上的小铃铛会叮铃响？",
+    "options": [
+      "风铃雀",
+      "露露蜗",
+      "云朵羊"
+    ],
+    "answer": 0,
+    "hint": "风铃雀的尾羽上挂着一颗黄铜小铃铛。",
+    "explain": "风铃雀飞起来的时候，尾铃就会叮铃叮铃地唱歌。",
+    "type": "choice",
+    "media": {},
+    "constraints": {},
+    "tags": [
+      "M0",
+      "固定题"
+    ],
+    "enabled": true,
+    "source": "builtin"
+  },
+  {
+    "id": "life.builtin.01",
+    "category": "life",
+    "skill": "安全常识",
+    "difficulty": 1,
+    "prompt": "看到红灯亮了，我们应该怎么做？",
+    "readAloud": "看到红灯亮了，我们应该怎么做？",
+    "options": [
+      "停下来等一等",
+      "快快跑过去",
+      "闭上眼睛"
+    ],
+    "answer": 0,
+    "hint": "红灯是提醒大家先停下来的信号。",
+    "explain": "红灯停，绿灯行，安全最重要。",
+    "type": "choice",
+    "media": {},
+    "constraints": {},
+    "tags": [
+      "M0",
+      "固定题"
+    ],
+    "enabled": true,
+    "source": "builtin"
+  },
+  {
+    "id": "life.builtin.02",
+    "category": "life",
+    "skill": "自然常识",
+    "difficulty": 1,
+    "prompt": "小树苗长大，最需要下面哪一组？",
+    "readAloud": "小树苗长大，最需要下面哪一组？",
+    "options": [
+      "阳光和水",
+      "糖果和玩具",
+      "枕头和棉被"
+    ],
+    "answer": 0,
+    "hint": "叶子爱晒太阳，根儿爱喝水。",
+    "explain": "阳光、水和空气帮助小树苗慢慢长大。",
+    "type": "choice",
+    "media": {},
+    "constraints": {},
+    "tags": [
+      "M0",
+      "固定题"
+    ],
+    "enabled": true,
+    "source": "builtin"
+  }
+]

@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=no" />
+  <meta name="theme-color" content="#0b1c23" />
+  <meta name="description" content="《萱萱的星灵世界》——面向 4 岁孩子的原创开放世界像素收集冒险 RPG。在星芽原野自由探索，随机遇见星灵，回合制切磋并邀请它们成为伙伴。" />
+  <title>萱萱的星灵世界</title>
+  <link rel="icon" type="image/png" href="assets/pixel/icons/star.png" />
+</head>
+<body>
+  <div id="app" data-screen="title" data-layout="landscape" data-phase="day">
+    <div id="stage">
+      <div id="viewport">
+        <div id="game-host"></div>
+        <div id="night-overlay" class="night-overlay" hidden aria-hidden="true">
+          <div class="night-moon"></div><div class="night-star ns1"></div><div class="night-star ns2"></div><div class="night-star ns3"></div><div class="night-star ns4"></div><div class="night-star ns5"></div>
+          <div class="night-hint">🌙 夜幕降临，星灵们都回家啦</div>
+        </div>
+      </div>
+
+        <!-- ===================== open-world HUD overlay ===================== -->
+        <div id="hud-explore" class="hud-layer open-world-hud">
+          <div class="world-card px-panel">
+            <div class="world-loc">
+              <div class="loc-kicker" id="locKicker">星芽世界 · 晨风镇</div>
+              <div class="world-name-row"><h1 class="world-name" id="locName">晨风镇</h1><span class="world-tag" id="regionTag">开放世界</span></div>
+              <div class="world-sub" id="worldSub">暖融融的小镇，有我们的家</div>
+            </div>
+            <div class="day-clock">
+              <div class="day-main"><span class="day-icon" id="dayIcon">☀</span><span class="day-phase" id="dayPhaseText">白天</span><span class="day-number" id="dayNumber">第 1 天</span></div>
+              <div class="day-timer" id="dayTimer">05:00</div>
+              <div class="day-bar"><div id="dayBarFill"></div></div>
+            </div>
+          </div>
+          <div class="partner-chip px-panel" id="partnerChip">
+            <div class="partner-avatar"><img id="partnerAvatar" alt="伙伴" width="48" height="48"></div>
+            <div class="partner-info"><span class="partner-cap">跟随伙伴</span><strong id="partnerName">芽芽</strong><span id="partnerMeta">叶 · Lv.1</span></div>
+            <span class="partner-hp-mini" id="partnerMini" aria-hidden="true">一起冒险中</span>
+          </div>
+          <div class="hud-tr">
+            <button class="pixel-round-btn" id="btnHudSound" type="button" aria-label="音乐开关" title="音乐开关"><img src="assets/pixel/icons/voice.png" alt=""></button>
+            <button class="pixel-round-btn" id="btnHudPause" type="button" aria-label="暂停" title="暂停"><span class="pause-glyph" aria-hidden="true"></span></button>
+          </div>
+          <div id="bubble" class="open-bubble" hidden>
+            <div class="bubble-head"><span class="bubble-name" id="bubbleSpeaker"></span><span class="bubble-tag" id="bubbleTag"></span></div>
+            <div class="bubble-text" id="bubbleText"></div>
+          </div>
+        </div>
+
+        <!-- ===================== turn-based battle HUD ===================== -->
+        <div id="hud-battle" class="hud-layer open-battle-hud" hidden>
+          <div class="battle-card foe-card px-panel">
+            <div class="bc-head"><span class="bc-role">野生的星灵</span><span class="bc-rarity" id="enemyRarity">常见</span><span class="bc-level" id="enemyLevel">Lv.1</span></div>
+            <div class="bc-name-row"><span class="element-badge" id="enemyElement">露</span><span class="bc-name" id="enemyName">露露蜗</span></div>
+            <div class="hp-row"><div class="hp-bar"><div class="hp-fill" id="enemyHpFill"></div></div><span class="hp-text" id="enemyHpText">48/48</span></div>
+            <div class="status-chips" id="enemyStatus"></div>
+          </div>
+          <div class="battle-card ally-card px-panel">
+            <div class="bc-head"><span class="bc-role">我们的伙伴</span><span class="bc-rarity" id="partnerRarity">常见</span><span class="bc-level" id="partnerLevel">Lv.1</span></div>
+            <div class="bc-name-row"><span class="element-badge" id="partnerElement">叶</span><span class="bc-name" id="partnerNameBattle">芽芽</span><span class="bc-xp" id="partnerXpText"></span></div>
+            <div class="hp-row"><div class="hp-bar ally"><div class="hp-fill ally" id="partnerHpFill"></div></div><span class="hp-text" id="partnerHpText">52/52</span></div>
+            <div class="status-chips" id="partnerStatus"></div>
+          </div>
+          <div class="hud-tr">
+            <span class="mode-chip px-panel" id="battleRoundChip">第 1 回合</span>
+            <button class="pixel-round-btn" id="btnBattlePause" type="button" aria-label="暂停" title="暂停"><span class="pause-glyph" aria-hidden="true"></span></button>
+          </div>
+        </div>
+      <!-- ===================== deck: exploration controls / battle skill panel ===================== -->
+      <div id="deck">
+        <div id="explore-deck">
+          <div class="portrait-info" id="portraitInfo">
+            <div class="portrait-party"><img id="portraitPartnerIcon" alt="" width="32" height="32"><div><strong id="portraitLocName">晨风镇</strong><span id="portraitClock">☀ 白天 · 第 1 天 · 05:00</span></div></div>
+            <p id="portraitObjective">点击地图 / 轻触地面，萱萱会自动走过去</p>
+          </div>
+          <div class="cta-wrap">
+            <button id="exploreCta" class="pixel-cta" type="button"><span id="exploreCtaLabel">四处探索</span></button>
+            <div class="explore-hint" id="exploreHint">点击地图 / 轻触地面，自动走过去</div>
+          </div>
+          <div class="dock-buttons">
+            <button class="dock-btn" id="btnCodex" type="button"><span class="dock-ico"><img src="assets/pixel/icons/star.png" alt=""></span><span>图鉴</span></button>
+            <button class="dock-btn" id="btnSpirit" type="button"><span class="dock-ico"><img src="assets/pixel/icons/leaf.png" alt=""></span><span>伙伴</span></button>
+            <button class="dock-btn home-btn" id="btnGoHome" type="button" title="一键回家"><span class="dock-ico" aria-hidden="true">⌂</span><span>一键回家</span></button>
+          </div>
+        </div>
+        <section id="battle-panel" class="open-battle-panel" hidden aria-label="回合制星灵切磋"></section>
+      </div>
+
+      <!-- ===================== title screen ===================== -->
+      <section id="title-screen" class="screen-overlay" aria-label="开始游戏">
+        <div class="title-bg" aria-hidden="true"></div>
+        <div class="title-vignette" aria-hidden="true"></div>
+        <img class="title-sparrow" src="assets/pixel/extra/sparrow-v2-frame-1.png" alt="" aria-hidden="true">
+        <img class="title-fox" src="assets/pixel/extra/starfox-world.png" alt="" aria-hidden="true">
+        <img class="title-deer" src="assets/pixel/extra/stardeer-world.png" alt="" aria-hidden="true">
+        <div class="title-inner">
+          <div class="title-kicker"><span class="k-star">✦</span> 星芽世界 · 开放探索 <span class="k-star">✦</span></div>
+          <h1 class="game-title"><span class="title-line1">萱萱的</span><span class="title-line2">星灵世界</span></h1>
+          <div class="title-en">XUANXUAN'S STARLING WORLD</div>
+          <p class="title-tagline">自由探索星芽原野，和随机出现的星灵做朋友。</p>
+          <div class="title-actions">
+            <button id="btnTitlePrimary" class="px-btn primary" type="button">开始冒险</button>
+            <button id="btnTitleRestart" class="px-btn ghost" type="button" hidden>重新开始</button>
+            <button id="btnTitleParent" class="px-btn ghost small" type="button">家长中心</button>
+          </div>
+          <div class="title-save-note" id="titleSaveNote"></div>
+          <div class="title-feature-row"><span>开放世界</span><span>随机星灵</span><span>回合制切磋</span><span>昼夜与家</span><span>星灵图鉴</span></div>
+        </div>
+        <div class="title-foot">全代码生成像素美术 · 离线 PWA · 4 岁友好</div>
+        <div class="title-cloud c1" aria-hidden="true"></div><div class="title-cloud c2" aria-hidden="true"></div>
+      </section>
+
+      <!-- ===================== good-night / rest overlay ===================== -->
+      <div id="rest-overlay" class="rest-overlay" hidden>
+        <div class="rest-stars" aria-hidden="true"><span>✦</span><span>·</span><span>✧</span><span>·</span><span>✦</span></div>
+        <div class="rest-moon" aria-hidden="true"></div>
+        <h2 id="restTitle">晚安，萱萱。</h2>
+        <p id="restText">今天认识了新的星灵朋友，真开心呀。<br>好好睡一觉，明天再出发。</p>
+        <div class="rest-sub" id="restSub">正在关闭游戏，如果页面没有自动关闭，请手动关闭标签页或浏览器。</div>
+        <button id="btnRestReopen" class="px-btn cool small" type="button" hidden>重新睁开眼睛</button>
+      </div>
+
+      <div id="modal-root" class="modal-root" hidden>
+        <div id="modal-panel" class="modal-panel px-panel" role="dialog" aria-modal="true"></div>
+      </div>
+      <div id="toast-root" class="toast-root" aria-live="polite"></div>
+    </div>
+  </div>
+  <noscript>请启用 JavaScript 来进入《萱萱的星灵世界》。</noscript>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

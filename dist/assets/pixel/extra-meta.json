@@ -1,0 +1,224 @@
+{
+  "sparrow": {
+    "file": "extra/sparrow-v2-sheet.png",
+    "frameWidth": 52,
+    "frameHeight": 55,
+    "frames": 4,
+    "note": "Rebuilt Windbell Sparrow (M0). Side-profile bird: separate head, two-part orange beak, white eye, swept crest, layered wing feathers, forked tail, brass bell."
+  },
+  "luluWorld": {
+    "file": "extra/lulu-world.png",
+    "w": 42,
+    "h": 34
+  },
+  "icons": [
+    "star",
+    "starEmpty",
+    "leaf",
+    "feather",
+    "voice",
+    "bag",
+    "compass",
+    "portrait",
+    "sun",
+    "dew"
+  ],
+  "worldFx": {
+    "rotorCount": 8,
+    "rotorOrigin": [
+      36,
+      36
+    ],
+    "rotorHub": [
+      770,
+      82
+    ],
+    "grassCount": 3,
+    "flowerCount": 3,
+    "butterflyVariants": 3,
+    "tallGrass": [
+      [
+        160,
+        246,
+        0
+      ],
+      [
+        286,
+        239,
+        0
+      ],
+      [
+        402,
+        245,
+        0
+      ],
+      [
+        512,
+        236,
+        0
+      ],
+      [
+        590,
+        205,
+        0
+      ],
+      [
+        812,
+        236,
+        0
+      ],
+      [
+        1000,
+        241,
+        0
+      ],
+      [
+        1058,
+        253,
+        0
+      ],
+      [
+        1110,
+        218,
+        0
+      ],
+      [
+        1150,
+        242,
+        0
+      ],
+      [
+        1248,
+        260,
+        0
+      ],
+      [
+        1320,
+        250,
+        0
+      ],
+      [
+        1386,
+        235,
+        0
+      ]
+    ],
+    "flowerPatches": [
+      [
+        64,
+        233
+      ],
+      [
+        230,
+        236
+      ],
+      [
+        306,
+        238
+      ],
+      [
+        360,
+        240
+      ],
+      [
+        470,
+        245
+      ],
+      [
+        820,
+        242
+      ],
+      [
+        986,
+        246
+      ],
+      [
+        1084,
+        257
+      ],
+      [
+        1276,
+        258
+      ],
+      [
+        1360,
+        252
+      ],
+      [
+        1418,
+        224
+      ]
+    ],
+    "butterfliesPos": [
+      [
+        356,
+        182,
+        0.7,
+        0
+      ],
+      [
+        248,
+        206,
+        0.5,
+        1
+      ],
+      [
+        1044,
+        196,
+        0.6,
+        2
+      ],
+      [
+        1228,
+        186,
+        0.5,
+        0
+      ],
+      [
+        886,
+        176,
+        0.7,
+        2
+      ]
+    ],
+    "starMotes": [
+      [
+        1218,
+        58
+      ],
+      [
+        1360,
+        36
+      ],
+      [
+        1398,
+        70
+      ],
+      [
+        1224,
+        27
+      ],
+      [
+        1210,
+        236
+      ],
+      [
+        1186,
+        228
+      ],
+      [
+        1236,
+        232
+      ],
+      [
+        188,
+        194
+      ],
+      [
+        332,
+        188
+      ]
+    ]
+  },
+  "errors": []
+}

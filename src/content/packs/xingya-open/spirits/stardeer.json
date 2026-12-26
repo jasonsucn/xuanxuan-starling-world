@@ -1,0 +1,22 @@
+{
+  "id": "stardeer",
+  "no": 6,
+  "name": "星角鹿",
+  "title": "星角星灵",
+  "rarity": "legendary",
+  "element": "star",
+  "model": "stardeer",
+  "description": "传说中的星角星灵。优雅修长的四肢踏着金色蹄子，背脊披着一条星空般的深青色鞍斑。最美丽的是它头顶那对如树枝般分叉的星光鹿角，角尖总闪烁着小小的星星。",
+  "baseStats": { "hp": 64, "atk": 15, "def": 14, "spd": 13 },
+  "skills": [
+    { "id": "deer-glow", "name": "星角微光", "element": "star", "category": "attack", "power": 13, "cooldown": 0, "description": "鹿角尖上亮起柔和的星光，轻轻碰一碰对手。" },
+    { "id": "deer-charge", "name": "流星冲撞", "element": "star", "category": "attack", "power": 27, "cooldown": 1, "description": "像一颗流星一样轻快冲过去，需要休息 1 回合。" },
+    { "id": "deer-blessing", "name": "森之祝福", "element": "star", "category": "status", "power": 0, "cooldown": 3, "description": "星光像温暖的雨落下，恢复自己最大生命的 25%。", "effect": { "kind": "heal", "target": "self", "healRatio": 0.25 } },
+    { "id": "deer-guard", "name": "星耀守护", "element": "star", "category": "status", "power": 0, "cooldown": 2, "description": "星光织成一层柔亮的轻纱，自己的防御提高 1 级（3 回合）。", "effect": { "kind": "buff", "target": "self", "stat": "def", "stages": 1, "turns": 3 } }
+  ],
+  "spawn": { "habitat": ["forest"], "weight": 1.2, "levelRange": [4, 5] },
+  "intro": "……（星角鹿安静地抬起头，鹿角上的星星一闪一闪，好像在说：你好呀。）",
+  "captureLine": "星角鹿低下头，让你轻轻碰了碰它鹿角上最亮的那颗星。",
+  "faintLine": "星角鹿缓缓卧下，把鹿角上的星光收进怀里，打了个安静的哈欠。",
+  "modelingNote": "长腿长颈+叶耳+分叉星光鹿角（角尖星饰）+背脊星空鞍斑+小尾簇+金蹄；传说，仅星露林约 1% 刷新率，高生命高防御。"
+}

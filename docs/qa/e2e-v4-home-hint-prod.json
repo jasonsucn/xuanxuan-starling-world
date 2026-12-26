@@ -1,0 +1,4037 @@
+{
+  "suite": "xingya-open-v3",
+  "base": "http://127.0.0.1:4189/",
+  "startedAt": "2026-12-25T04:01:58.964Z",
+  "tests": [
+    {
+      "name": "906x405-dpr2: home hint is one readable unclipped line",
+      "ok": true,
+      "text": "按空格 / E 或点大按钮",
+      "lines": 1,
+      "width": 125.5,
+      "textWidth": 125.5,
+      "fits": true
+    },
+    {
+      "name": "906x405-dpr2 home hint: exploration toolbar/map geometry",
+      "ok": true,
+      "top": 50,
+      "bottom": 58,
+      "map": 297,
+      "mapPercent": 73.33,
+      "dpr": 2,
+      "logicalCanvas": [
+        480,
+        157
+      ],
+      "cssCanvas": [
+        906,
+        297
+      ]
+    },
+    {
+      "name": "home-hint-v4: zero runtime/console/HTTP/request errors",
+      "ok": true
+    },
+    {
+      "name": "1812x810: home hint is one readable unclipped line",
+      "ok": true,
+      "text": "按空格 / E 或点大按钮",
+      "lines": 1,
+      "width": 125.5,
+      "textWidth": 125.5,
+      "fits": true
+    },
+    {
+      "name": "1812x810 home hint: exploration toolbar/map geometry",
+      "ok": true,
+      "top": 50,
+      "bottom": 58,
+      "map": 702,
+      "mapPercent": 86.67,
+      "dpr": 1,
+      "logicalCanvas": [
+        480,
+        186
+      ],
+      "cssCanvas": [
+        1812,
+        702
+      ]
+    },
+    {
+      "name": "home-hint-v4: zero runtime/console/HTTP/request errors",
+      "ok": true
+    },
+    {
+      "name": "1446x791: home hint is one readable unclipped line",
+      "ok": true,
+      "text": "按空格 / E 或点大按钮",
+      "lines": 1,
+      "width": 125.5,
+      "textWidth": 125.5,
+      "fits": true
+    },
+    {
+      "name": "1446x791 home hint: exploration toolbar/map geometry",
+      "ok": true,
+      "top": 84,
+      "bottom": 112,
+      "map": 595,
+      "mapPercent": 75.22,
+      "dpr": 1,
+      "logicalCanvas": [
+        480,
+        198
+      ],
+      "cssCanvas": [
+        1446,
+        595
+      ]
+    },
+    {
+      "name": "home-hint-v4: zero runtime/console/HTTP/request errors",
+      "ok": true
+    },
+    {
+      "name": "1440x810: home hint is one readable unclipped line",
+      "ok": true,
+      "text": "按空格 / E 或点大按钮",
+      "lines": 1,
+      "width": 125.5,
+      "textWidth": 125.5,
+      "fits": true
+    },
+    {
+      "name": "1440x810 home hint: exploration toolbar/map geometry",
+      "ok": true,
+      "top": 84,
+      "bottom": 112,
+      "map": 614,
+      "mapPercent": 75.8,
+      "dpr": 1,
+      "logicalCanvas": [
+        480,
+        205
+      ],
+      "cssCanvas": [
+        1440,
+        614
+      ]
+    },
+    {
+      "name": "home-hint-v4: zero runtime/console/HTTP/request errors",
+      "ok": true
+    },
+    {
+      "name": "1366x768: home hint is one readable unclipped line",
+      "ok": true,
+      "text": "按空格 / E 或点大按钮",
+      "lines": 1,
+      "width": 125.5,
+      "textWidth": 125.5,
+      "fits": true
+    },
+    {
+      "name": "1366x768 home hint: exploration toolbar/map geometry",
+      "ok": true,
+      "top": 84,
+      "bottom": 112,
+      "map": 572,
+      "mapPercent": 74.48,
+      "dpr": 1,
+      "logicalCanvas": [
+        480,
+        201
+      ],
+      "cssCanvas": [
+        1366,
+        572
+      ]
+    },
+    {
+      "name": "home-hint-v4: zero runtime/console/HTTP/request errors",
+      "ok": true
+    },
+    {
+      "name": "844x390: home hint is one readable unclipped line",
+      "ok": true,
+      "text": "按空格 / E 或点大按钮",
+      "lines": 1,
+      "width": 125.5,
+      "textWidth": 125.5,
+      "fits": true
+    },
+    {
+      "name": "844x390 home hint: exploration toolbar/map geometry",
+      "ok": true,
+      "top": 50,
+      "bottom": 58,
+      "map": 282,
+      "mapPercent": 72.31,
+      "dpr": 1,
+      "logicalCanvas": [
+        480,
+        160
+      ],
+      "cssCanvas": [
+        844,
+        282
+      ]
+    },
+    {
+      "name": "home-hint-v4: zero runtime/console/HTTP/request errors",
+      "ok": true
+    },
+    {
+      "name": "932x430: home hint is one readable unclipped line",
+      "ok": true,
+      "text": "按空格 / E 或点大按钮",
+      "lines": 1,
+      "width": 125.5,
+      "textWidth": 125.5,
+      "fits": true
+    },
+    {
+      "name": "932x430 home hint: exploration toolbar/map geometry",
+      "ok": true,
+      "top": 50,
+      "bottom": 58,
+      "map": 322,
+      "mapPercent": 74.88,
+      "dpr": 1,
+      "logicalCanvas": [
+        480,
+        166
+      ],
+      "cssCanvas": [
+        932,
+        322
+      ]
+    },
+    {
+      "name": "home-hint-v4: zero runtime/console/HTTP/request errors",
+      "ok": true
+    },
+    {
+      "name": "915x412: home hint is one readable unclipped line",
+      "ok": true,
+      "text": "按空格 / E 或点大按钮",
+      "lines": 1,
+      "width": 125.5,
+      "textWidth": 125.5,
+      "fits": true
+    },
+    {
+      "name": "915x412 home hint: exploration toolbar/map geometry",
+      "ok": true,
+      "top": 50,
+      "bottom": 58,
+      "map": 304,
+      "mapPercent": 73.79,
+      "dpr": 1,
+      "logicalCanvas": [
+        480,
+        159
+      ],
+      "cssCanvas": [
+        915,
+        304
+      ]
+    },
+    {
+      "name": "home-hint-v4: zero runtime/console/HTTP/request errors",
+      "ok": true
+    },
+    {
+      "name": "390x844: home hint is one readable unclipped line",
+      "ok": true,
+      "text": "按空格 / E 或点大按钮",
+      "lines": 1,
+      "width": 125.5,
+      "textWidth": 125.5,
+      "fits": true
+    },
+    {
+      "name": "390x844 home hint: exploration toolbar/map geometry",
+      "ok": true,
+      "top": 74,
+      "bottom": 174,
+      "map": 596,
+      "mapPercent": 70.62,
+      "dpr": 1,
+      "logicalCanvas": [
+        480,
+        734
+      ],
+      "cssCanvas": [
+        390,
+        596
+      ]
+    },
+    {
+      "name": "home-hint-v4: zero runtime/console/HTTP/request errors",
+      "ok": true
+    },
+    {
+      "name": "360x740: home hint is one readable unclipped line",
+      "ok": true,
+      "text": "按空格 / E 或点大按钮",
+      "lines": 1,
+      "width": 125.5,
+      "textWidth": 125.5,
+      "fits": true
+    },
+    {
+      "name": "360x740 home hint: exploration toolbar/map geometry",
+      "ok": true,
+      "top": 74,
+      "bottom": 174,
+      "map": 492,
+      "mapPercent": 66.49,
+      "dpr": 1,
+      "logicalCanvas": [
+        480,
+        656
+      ],
+      "cssCanvas": [
+        360,
+        492
+      ]
+    },
+    {
+      "name": "home-hint-v4: zero runtime/console/HTTP/request errors",
+      "ok": true
+    }
+  ],
+  "errors": [],
+  "runtimeErrors": [],
+  "screenshots": [
+    "docs/screenshots/open-844x390-home-v4.png",
+    "docs/screenshots/open-390x844-home-v4.png"
+  ],
+  "explorationLayouts": [
+    {
+      "name": "906x405-dpr2 home hint",
+      "viewport": {
+        "width": 906,
+        "height": 405,
+        "dpr": 2
+      },
+      "compact": true,
+      "top": {
+        "x": 0,
+        "y": 0,
+        "width": 906,
+        "height": 50,
+        "right": 906,
+        "bottom": 50
+      },
+      "bottom": {
+        "x": 0,
+        "y": 347,
+        "width": 906,
+        "height": 58,
+        "right": 906,
+        "bottom": 405
+      },
+      "map": {
+        "x": 0,
+        "y": 50,
+        "width": 906,
+        "height": 297,
+        "right": 906,
+        "bottom": 347
+      },
+      "canvas": {
+        "x": 0,
+        "y": 50,
+        "width": 906,
+        "height": 297,
+        "right": 906,
+        "bottom": 347,
+        "logicalWidth": 480,
+        "logicalHeight": 157
+      },
+      "mapPercent": 73.33,
+      "labels": [
+        {
+          "selector": "#locName",
+          "text": "晨风镇",
+          "visible": true,
+          "box": {
+            "x": 12,
+            "y": 11.40625,
+            "width": 65.53125,
+            "height": 25.1875,
+            "right": 77.53125,
+            "bottom": 36.59375
+          },
+          "fontSize": "21px",
+          "lines": [
+            {
+              "x": 12,
+              "y": 12.40625,
+              "width": 65.53125,
+              "height": 23,
+              "right": 77.53125,
+              "bottom": 35.40625
+            }
+          ]
+        },
+        {
+          "selector": "#dayPhaseText",
+          "text": "白天",
+          "visible": true,
+          "box": {
+            "x": 129.53125,
+            "y": 16,
+            "width": 24,
+            "height": 16,
+            "right": 153.53125,
+            "bottom": 32
+          },
+          "fontSize": "12px",
+          "lines": [
+            {
+              "x": 129.53125,
+              "y": 16,
+              "width": 24,
+              "height": 16,
+              "right": 153.53125,
+              "bottom": 32
+            }
+          ]
+        },
+        {
+          "selector": "#dayNumber",
+          "text": "第 1 天",
+          "visible": true,
+          "box": {
+            "x": 159.53125,
+            "y": 16,
+            "width": 38.5625,
+            "height": 16,
+            "right": 198.09375,
+            "bottom": 32
+          },
+          "fontSize": "12px",
+          "lines": [
+            {
+              "x": 159.53125,
+              "y": 16,
+              "width": 38.5625,
+              "height": 16,
+              "right": 198.09375,
+              "bottom": 32
+            }
+          ]
+        },
+        {
+          "selector": "#dayTimer",
+          "text": "05:00",
+          "visible": true,
+          "box": {
+            "x": 207.09375,
+            "y": 11.40625,
+            "width": 60.890625,
+            "height": 25.1875,
+            "right": 267.984375,
+            "bottom": 36.59375
+          },
+          "fontSize": "21px",
+          "lines": [
+            {
+              "x": 207.09375,
+              "y": 11.40625,
+              "width": 60.890625,
+              "height": 24,
+              "right": 267.984375,
+              "bottom": 35.40625
+            }
+          ]
+        },
+        {
+          "selector": "#partnerName",
+          "text": "芽芽",
+          "visible": true,
+          "box": {
+            "x": 339.984375,
+            "y": 13.59375,
+            "width": 33.609375,
+            "height": 20.796875,
+            "right": 373.59375,
+            "bottom": 34.390625
+          },
+          "fontSize": "16px",
+          "lines": [
+            {
+              "x": 339.984375,
+              "y": 14.59375,
+              "width": 33.609375,
+              "height": 18,
+              "right": 373.59375,
+              "bottom": 32.59375
+            }
+          ]
+        },
+        {
+          "selector": "#partnerMeta",
+          "text": "叶 · 常见 · Lv.1",
+          "visible": true,
+          "box": {
+            "x": 381.59375,
+            "y": 17.59375,
+            "width": 70.5,
+            "height": 14.296875,
+            "right": 452.09375,
+            "bottom": 31.890625
+          },
+          "fontSize": "11px",
+          "lines": [
+            {
+              "x": 381.59375,
+              "y": 16.59375,
+              "width": 70.5,
+              "height": 15,
+              "right": 452.09375,
+              "bottom": 31.59375
+            }
+          ]
+        },
+        {
+          "selector": "#exploreCtaLabel",
+          "text": "看看我们的家",
+          "visible": true,
+          "box": {
+            "x": 145.390625,
+            "y": 363.921875,
+            "width": 129.78125,
+            "height": 24.140625,
+            "right": 275.171875,
+            "bottom": 388.0625
+          },
+          "fontSize": "21px",
+          "lines": [
+            {
+              "x": 145.390625,
+              "y": 363.921875,
+              "width": 129.78125,
+              "height": 23,
+              "right": 275.171875,
+              "bottom": 386.921875
+            }
+          ]
+        },
+        {
+          "selector": "#btnCodex > span:last-child",
+          "text": "图鉴",
+          "visible": true,
+          "box": {
+            "x": 539.28125,
+            "y": 365.5,
+            "width": 32.96875,
+            "height": 21,
+            "right": 572.25,
+            "bottom": 386.5
+          },
+          "fontSize": "16px",
+          "lines": [
+            {
+              "x": 539.28125,
+              "y": 365.5,
+              "width": 32.96875,
+              "height": 21,
+              "right": 572.25,
+              "bottom": 386.5
+            }
+          ]
+        },
+        {
+          "selector": "#btnSpirit > span:last-child",
+          "text": "伙伴",
+          "visible": true,
+          "box": {
+            "x": 639.28125,
+            "y": 365.5,
+            "width": 32.96875,
+            "height": 21,
+            "right": 672.25,
+            "bottom": 386.5
+          },
+          "fontSize": "16px",
+          "lines": [
+            {
+              "x": 639.28125,
+              "y": 365.5,
+              "width": 32.96875,
+              "height": 21,
+              "right": 672.25,
+              "bottom": 386.5
+            }
+          ]
+        },
+        {
+          "selector": "#btnGoHome > span:last-child",
+          "text": "一键回家",
+          "visible": true,
+          "box": {
+            "x": 739.28125,
+            "y": 365.5,
+            "width": 65.921875,
+            "height": 21,
+            "right": 805.203125,
+            "bottom": 386.5
+          },
+          "fontSize": "16px",
+          "lines": [
+            {
+              "x": 739.28125,
+              "y": 365.5,
+              "width": 65.921875,
+              "height": 21,
+              "right": 805.203125,
+              "bottom": 386.5
+            }
+          ]
+        },
+        {
+          "selector": "#exploreHint",
+          "text": "按空格 / E 或点大按钮",
+          "visible": true,
+          "box": {
+            "x": 348.78125,
+            "y": 367,
+            "width": 125.5,
+            "height": 18,
+            "right": 474.28125,
+            "bottom": 385
+          },
+          "fontSize": "12px",
+          "lines": [
+            {
+              "x": 348.78125,
+              "y": 368,
+              "width": 125.5,
+              "height": 16,
+              "right": 474.28125,
+              "bottom": 384
+            }
+          ]
+        }
+      ],
+      "targets": [
+        {
+          "selector": "#exploreCta",
+          "x": 87.78125,
+          "y": 353,
+          "width": 245,
+          "height": 46,
+          "right": 332.78125,
+          "bottom": 399
+        },
+        {
+          "selector": "#btnCodex",
+          "x": 496.28125,
+          "y": 354,
+          "width": 92,
+          "height": 44,
+          "right": 588.28125,
+          "bottom": 398
+        },
+        {
+          "selector": "#btnSpirit",
+          "x": 596.28125,
+          "y": 354,
+          "width": 92,
+          "height": 44,
+          "right": 688.28125,
+          "bottom": 398
+        },
+        {
+          "selector": "#btnGoHome",
+          "x": 696.28125,
+          "y": 354,
+          "width": 121.921875,
+          "height": 44,
+          "right": 818.203125,
+          "bottom": 398
+        },
+        {
+          "selector": "#btnHudSound",
+          "x": 800,
+          "y": 2,
+          "width": 44,
+          "height": 44,
+          "right": 844,
+          "bottom": 46
+        },
+        {
+          "selector": "#btnHudPause",
+          "x": 850,
+          "y": 2,
+          "width": 44,
+          "height": 44,
+          "right": 894,
+          "bottom": 46
+        }
+      ],
+      "toast": {
+        "x": 143,
+        "y": 56,
+        "width": 620,
+        "height": 41,
+        "right": 763,
+        "bottom": 97
+      },
+      "documentWidth": 906
+    },
+    {
+      "name": "1812x810 home hint",
+      "viewport": {
+        "width": 1812,
+        "height": 810,
+        "dpr": 1
+      },
+      "compact": true,
+      "top": {
+        "x": 0,
+        "y": 0,
+        "width": 1812,
+        "height": 50,
+        "right": 1812,
+        "bottom": 50
+      },
+      "bottom": {
+        "x": 0,
+        "y": 752,
+        "width": 1812,
+        "height": 58,
+        "right": 1812,
+        "bottom": 810
+      },
+      "map": {
+        "x": 0,
+        "y": 50,
+        "width": 1812,
+        "height": 702,
+        "right": 1812,
+        "bottom": 752
+      },
+      "canvas": {
+        "x": 0,
+        "y": 50,
+        "width": 1812,
+        "height": 702,
+        "right": 1812,
+        "bottom": 752,
+        "logicalWidth": 480,
+        "logicalHeight": 186
+      },
+      "mapPercent": 86.67,
+      "labels": [
+        {
+          "selector": "#locName",
+          "text": "晨风镇",
+          "visible": true,
+          "box": {
+            "x": 12,
+            "y": 11.40625,
+            "width": 65.53125,
+            "height": 25.1875,
+            "right": 77.53125,
+            "bottom": 36.59375
+          },
+          "fontSize": "21px",
+          "lines": [
+            {
+              "x": 12,
+              "y": 12.40625,
+              "width": 65.53125,
+              "height": 23,
+              "right": 77.53125,
+              "bottom": 35.40625
+            }
+          ]
+        },
+        {
+          "selector": "#dayPhaseText",
+          "text": "白天",
+          "visible": true,
+          "box": {
+            "x": 129.53125,
+            "y": 16,
+            "width": 24,
+            "height": 16,
+            "right": 153.53125,
+            "bottom": 32
+          },
+          "fontSize": "12px",
+          "lines": [
+            {
+              "x": 129.53125,
+              "y": 16,
+              "width": 24,
+              "height": 16,
+              "right": 153.53125,
+              "bottom": 32
+            }
+          ]
+        },
+        {
+          "selector": "#dayNumber",
+          "text": "第 1 天",
+          "visible": true,
+          "box": {
+            "x": 159.53125,
+            "y": 16,
+            "width": 38.5625,
+            "height": 16,
+            "right": 198.09375,
+            "bottom": 32
+          },
+          "fontSize": "12px",
+          "lines": [
+            {
+              "x": 159.53125,
+              "y": 16,
+              "width": 38.5625,
+              "height": 16,
+              "right": 198.09375,
+              "bottom": 32
+            }
+          ]
+        },
+        {
+          "selector": "#dayTimer",
+          "text": "05:00",
+          "visible": true,
+          "box": {
+            "x": 207.09375,
+            "y": 11.40625,
+            "width": 60.890625,
+            "height": 25.1875,
+            "right": 267.984375,
+            "bottom": 36.59375
+          },
+          "fontSize": "21px",
+          "lines": [
+            {
+              "x": 207.09375,
+              "y": 11.40625,
+              "width": 60.890625,
+              "height": 24,
+              "right": 267.984375,
+              "bottom": 35.40625
+            }
+          ]
+        },
+        {
+          "selector": "#partnerName",
+          "text": "芽芽",
+          "visible": true,
+          "box": {
+            "x": 339.984375,
+            "y": 13.59375,
+            "width": 33.609375,
+            "height": 20.796875,
+            "right": 373.59375,
+            "bottom": 34.390625
+          },
+          "fontSize": "16px",
+          "lines": [
+            {
+              "x": 339.984375,
+              "y": 14.59375,
+              "width": 33.609375,
+              "height": 18,
+              "right": 373.59375,
+              "bottom": 32.59375
+            }
+          ]
+        },
+        {
+          "selector": "#partnerMeta",
+          "text": "叶 · 常见 · Lv.1",
+          "visible": true,
+          "box": {
+            "x": 381.59375,
+            "y": 17.59375,
+            "width": 70.5,
+            "height": 14.296875,
+            "right": 452.09375,
+            "bottom": 31.890625
+          },
+          "fontSize": "11px",
+          "lines": [
+            {
+              "x": 381.59375,
+              "y": 16.59375,
+              "width": 70.5,
+              "height": 15,
+              "right": 452.09375,
+              "bottom": 31.59375
+            }
+          ]
+        },
+        {
+          "selector": "#exploreCtaLabel",
+          "text": "看看我们的家",
+          "visible": true,
+          "box": {
+            "x": 598.390625,
+            "y": 768.921875,
+            "width": 129.78125,
+            "height": 24.140625,
+            "right": 728.171875,
+            "bottom": 793.0625
+          },
+          "fontSize": "21px",
+          "lines": [
+            {
+              "x": 598.390625,
+              "y": 768.921875,
+              "width": 129.78125,
+              "height": 23,
+              "right": 728.171875,
+              "bottom": 791.921875
+            }
+          ]
+        },
+        {
+          "selector": "#btnCodex > span:last-child",
+          "text": "图鉴",
+          "visible": true,
+          "box": {
+            "x": 992.28125,
+            "y": 770.5,
+            "width": 32.96875,
+            "height": 21,
+            "right": 1025.25,
+            "bottom": 791.5
+          },
+          "fontSize": "16px",
+          "lines": [
+            {
+              "x": 992.28125,
+              "y": 770.5,
+              "width": 32.96875,
+              "height": 21,
+              "right": 1025.25,
+              "bottom": 791.5
+            }
+          ]
+        },
+        {
+          "selector": "#btnSpirit > span:last-child",
+          "text": "伙伴",
+          "visible": true,
+          "box": {
+            "x": 1092.28125,
+            "y": 770.5,
+            "width": 32.96875,
+            "height": 21,
+            "right": 1125.25,
+            "bottom": 791.5
+          },
+          "fontSize": "16px",
+          "lines": [
+            {
+              "x": 1092.28125,
+              "y": 770.5,
+              "width": 32.96875,
+              "height": 21,
+              "right": 1125.25,
+              "bottom": 791.5
+            }
+          ]
+        },
+        {
+          "selector": "#btnGoHome > span:last-child",
+          "text": "一键回家",
+          "visible": true,
+          "box": {
+            "x": 1192.28125,
+            "y": 770.5,
+            "width": 65.921875,
+            "height": 21,
+            "right": 1258.203125,
+            "bottom": 791.5
+          },
+          "fontSize": "16px",
+          "lines": [
+            {
+              "x": 1192.28125,
+              "y": 770.5,
+              "width": 65.921875,
+              "height": 21,
+              "right": 1258.203125,
+              "bottom": 791.5
+            }
+          ]
+        },
+        {
+          "selector": "#exploreHint",
+          "text": "按空格 / E 或点大按钮",
+          "visible": true,
+          "box": {
+            "x": 801.78125,
+            "y": 772,
+            "width": 125.5,
+            "height": 18,
+            "right": 927.28125,
+            "bottom": 790
+          },
+          "fontSize": "12px",
+          "lines": [
+            {
+              "x": 801.78125,
+              "y": 773,
+              "width": 125.5,
+              "height": 16,
+              "right": 927.28125,
+              "bottom": 789
+            }
+          ]
+        }
+      ],
+      "targets": [
+        {
+          "selector": "#exploreCta",
+          "x": 540.78125,
+          "y": 758,
+          "width": 245,
+          "height": 46,
+          "right": 785.78125,
+          "bottom": 804
+        },
+        {
+          "selector": "#btnCodex",
+          "x": 949.28125,
+          "y": 759,
+          "width": 92,
+          "height": 44,
+          "right": 1041.28125,
+          "bottom": 803
+        },
+        {
+          "selector": "#btnSpirit",
+          "x": 1049.28125,
+          "y": 759,
+          "width": 92,
+          "height": 44,
+          "right": 1141.28125,
+          "bottom": 803
+        },
+        {
+          "selector": "#btnGoHome",
+          "x": 1149.28125,
+          "y": 759,
+          "width": 121.921875,
+          "height": 44,
+          "right": 1271.203125,
+          "bottom": 803
+        },
+        {
+          "selector": "#btnHudSound",
+          "x": 1706,
+          "y": 2,
+          "width": 44,
+          "height": 44,
+          "right": 1750,
+          "bottom": 46
+        },
+        {
+          "selector": "#btnHudPause",
+          "x": 1756,
+          "y": 2,
+          "width": 44,
+          "height": 44,
+          "right": 1800,
+          "bottom": 46
+        }
+      ],
+      "toast": {
+        "x": 596,
+        "y": 56,
+        "width": 620,
+        "height": 41,
+        "right": 1216,
+        "bottom": 97
+      },
+      "documentWidth": 1812
+    },
+    {
+      "name": "1446x791 home hint",
+      "viewport": {
+        "width": 1446,
+        "height": 791,
+        "dpr": 1
+      },
+      "compact": false,
+      "top": {
+        "x": 0,
+        "y": 0,
+        "width": 1446,
+        "height": 84,
+        "right": 1446,
+        "bottom": 84
+      },
+      "bottom": {
+        "x": 0,
+        "y": 679,
+        "width": 1446,
+        "height": 112,
+        "right": 1446,
+        "bottom": 791
+      },
+      "map": {
+        "x": 0,
+        "y": 84,
+        "width": 1446,
+        "height": 595,
+        "right": 1446,
+        "bottom": 679
+      },
+      "canvas": {
+        "x": 0,
+        "y": 84,
+        "width": 1446,
+        "height": 595,
+        "right": 1446,
+        "bottom": 679,
+        "logicalWidth": 480,
+        "logicalHeight": 198
+      },
+      "mapPercent": 75.22,
+      "labels": [
+        {
+          "selector": "#locName",
+          "text": "晨风镇",
+          "visible": true,
+          "box": {
+            "x": 23,
+            "y": 27.171875,
+            "width": 69.96875,
+            "height": 25.296875,
+            "right": 92.96875,
+            "bottom": 52.46875
+          },
+          "fontSize": "22px",
+          "lines": [
+            {
+              "x": 23,
+              "y": 27.171875,
+              "width": 69.96875,
+              "height": 25,
+              "right": 92.96875,
+              "bottom": 52.171875
+            }
+          ]
+        },
+        {
+          "selector": "#dayPhaseText",
+          "text": "白天",
+          "visible": true,
+          "box": {
+            "x": 283.875,
+            "y": 18.921875,
+            "width": 20,
+            "height": 14,
+            "right": 303.875,
+            "bottom": 32.921875
+          },
+          "fontSize": "10px",
+          "lines": [
+            {
+              "x": 283.875,
+              "y": 18.921875,
+              "width": 20,
+              "height": 14,
+              "right": 303.875,
+              "bottom": 32.921875
+            }
+          ]
+        },
+        {
+          "selector": "#dayNumber",
+          "text": "第 1 天",
+          "visible": true,
+          "box": {
+            "x": 308.875,
+            "y": 18.921875,
+            "width": 32.125,
+            "height": 14,
+            "right": 341,
+            "bottom": 32.921875
+          },
+          "fontSize": "10px",
+          "lines": [
+            {
+              "x": 308.875,
+              "y": 18.921875,
+              "width": 32.125,
+              "height": 14,
+              "right": 341,
+              "bottom": 32.921875
+            }
+          ]
+        },
+        {
+          "selector": "#dayTimer",
+          "text": "05:00",
+          "visible": true,
+          "box": {
+            "x": 274.3125,
+            "y": 34.921875,
+            "width": 66.6875,
+            "height": 24.140625,
+            "right": 341,
+            "bottom": 59.0625
+          },
+          "fontSize": "23px",
+          "lines": [
+            {
+              "x": 274.3125,
+              "y": 32.921875,
+              "width": 66.6875,
+              "height": 27,
+              "right": 341,
+              "bottom": 59.921875
+            }
+          ]
+        },
+        {
+          "selector": "#partnerName",
+          "text": "芽芽",
+          "visible": true,
+          "box": {
+            "x": 421,
+            "y": 30.25,
+            "width": 70.5,
+            "height": 21.25,
+            "right": 491.5,
+            "bottom": 51.5
+          },
+          "fontSize": "17px",
+          "lines": [
+            {
+              "x": 421,
+              "y": 31.25,
+              "width": 35.703125,
+              "height": 19,
+              "right": 456.703125,
+              "bottom": 50.25
+            }
+          ]
+        },
+        {
+          "selector": "#partnerMeta",
+          "text": "叶 · 常见 · Lv.1",
+          "visible": true,
+          "box": {
+            "x": 421,
+            "y": 51.5,
+            "width": 70.5,
+            "height": 13.75,
+            "right": 491.5,
+            "bottom": 65.25
+          },
+          "fontSize": "11px",
+          "lines": [
+            {
+              "x": 421,
+              "y": 50.5,
+              "width": 70.5,
+              "height": 15,
+              "right": 491.5,
+              "bottom": 65.5
+            }
+          ]
+        },
+        {
+          "selector": "#exploreCtaLabel",
+          "text": "看看我们的家",
+          "visible": true,
+          "box": {
+            "x": 457.765625,
+            "y": 709.796875,
+            "width": 148.328125,
+            "height": 27.59375,
+            "right": 606.09375,
+            "bottom": 737.390625
+          },
+          "fontSize": "24px",
+          "lines": [
+            {
+              "x": 457.765625,
+              "y": 709.796875,
+              "width": 148.328125,
+              "height": 27,
+              "right": 606.09375,
+              "bottom": 736.796875
+            }
+          ]
+        },
+        {
+          "selector": "#btnCodex > span:last-child",
+          "text": "图鉴",
+          "visible": true,
+          "box": {
+            "x": 846.9375,
+            "y": 725,
+            "width": 33.28125,
+            "height": 21,
+            "right": 880.21875,
+            "bottom": 746
+          },
+          "fontSize": "16px",
+          "lines": [
+            {
+              "x": 846.9375,
+              "y": 725,
+              "width": 33.28125,
+              "height": 21,
+              "right": 880.21875,
+              "bottom": 746
+            }
+          ]
+        },
+        {
+          "selector": "#btnSpirit > span:last-child",
+          "text": "伙伴",
+          "visible": true,
+          "box": {
+            "x": 959.21875,
+            "y": 725,
+            "width": 33.28125,
+            "height": 21,
+            "right": 992.5,
+            "bottom": 746
+          },
+          "fontSize": "16px",
+          "lines": [
+            {
+              "x": 959.21875,
+              "y": 725,
+              "width": 33.28125,
+              "height": 21,
+              "right": 992.5,
+              "bottom": 746
+            }
+          ]
+        },
+        {
+          "selector": "#btnGoHome > span:last-child",
+          "text": "一键回家",
+          "visible": true,
+          "box": {
+            "x": 1071.5,
+            "y": 725,
+            "width": 66.5625,
+            "height": 21,
+            "right": 1138.0625,
+            "bottom": 746
+          },
+          "fontSize": "16px",
+          "lines": [
+            {
+              "x": 1071.5,
+              "y": 725,
+              "width": 66.5625,
+              "height": 21,
+              "right": 1138.0625,
+              "bottom": 746
+            }
+          ]
+        },
+        {
+          "selector": "#exploreHint",
+          "text": "按空格 / E 或点大按钮",
+          "visible": true,
+          "box": {
+            "x": 469.1875,
+            "y": 758.59375,
+            "width": 125.5,
+            "height": 16.796875,
+            "right": 594.6875,
+            "bottom": 775.390625
+          },
+          "fontSize": "12px",
+          "lines": [
+            {
+              "x": 469.1875,
+              "y": 758.59375,
+              "width": 125.5,
+              "height": 16,
+              "right": 594.6875,
+              "bottom": 774.59375
+            }
+          ]
+        }
+      ],
+      "targets": [
+        {
+          "selector": "#exploreCta",
+          "x": 291.9375,
+          "y": 695.59375,
+          "width": 480,
+          "height": 56,
+          "right": 771.9375,
+          "bottom": 751.59375
+        },
+        {
+          "selector": "#btnCodex",
+          "x": 795.9375,
+          "y": 710.5,
+          "width": 100.28125,
+          "height": 50,
+          "right": 896.21875,
+          "bottom": 760.5
+        },
+        {
+          "selector": "#btnSpirit",
+          "x": 908.21875,
+          "y": 710.5,
+          "width": 100.28125,
+          "height": 50,
+          "right": 1008.5,
+          "bottom": 760.5
+        },
+        {
+          "selector": "#btnGoHome",
+          "x": 1020.5,
+          "y": 710.5,
+          "width": 133.5625,
+          "height": 50,
+          "right": 1154.0625,
+          "bottom": 760.5
+        },
+        {
+          "selector": "#btnHudSound",
+          "x": 1339,
+          "y": 19.5,
+          "width": 44,
+          "height": 44,
+          "right": 1383,
+          "bottom": 63.5
+        },
+        {
+          "selector": "#btnHudPause",
+          "x": 1390,
+          "y": 19.5,
+          "width": 44,
+          "height": 44,
+          "right": 1434,
+          "bottom": 63.5
+        }
+      ],
+      "toast": {
+        "x": 413,
+        "y": 90,
+        "width": 620,
+        "height": 41,
+        "right": 1033,
+        "bottom": 131
+      },
+      "documentWidth": 1446
+    },
+    {
+      "name": "1440x810 home hint",
+      "viewport": {
+        "width": 1440,
+        "height": 810,
+        "dpr": 1
+      },
+      "compact": false,
+      "top": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 84,
+        "right": 1440,
+        "bottom": 84
+      },
+      "bottom": {
+        "x": 0,
+        "y": 698,
+        "width": 1440,
+        "height": 112,
+        "right": 1440,
+        "bottom": 810
+      },
+      "map": {
+        "x": 0,
+        "y": 84,
+        "width": 1440,
+        "height": 614,
+        "right": 1440,
+        "bottom": 698
+      },
+      "canvas": {
+        "x": 0,
+        "y": 84,
+        "width": 1440,
+        "height": 614,
+        "right": 1440,
+        "bottom": 698,
+        "logicalWidth": 480,
+        "logicalHeight": 205
+      },
+      "mapPercent": 75.8,
+      "labels": [
+        {
+          "selector": "#locName",
+          "text": "晨风镇",
+          "visible": true,
+          "box": {
+            "x": 23,
+            "y": 27.171875,
+            "width": 69.96875,
+            "height": 25.296875,
+            "right": 92.96875,
+            "bottom": 52.46875
+          },
+          "fontSize": "22px",
+          "lines": [
+            {
+              "x": 23,
+              "y": 27.171875,
+              "width": 69.96875,
+              "height": 25,
+              "right": 92.96875,
+              "bottom": 52.171875
+            }
+          ]
+        },
+        {
+          "selector": "#dayPhaseText",
+          "text": "白天",
+          "visible": true,
+          "box": {
+            "x": 283.875,
+            "y": 18.921875,
+            "width": 20,
+            "height": 14,
+            "right": 303.875,
+            "bottom": 32.921875
+          },
+          "fontSize": "10px",
+          "lines": [
+            {
+              "x": 283.875,
+              "y": 18.921875,
+              "width": 20,
+              "height": 14,
+              "right": 303.875,
+              "bottom": 32.921875
+            }
+          ]
+        },
+        {
+          "selector": "#dayNumber",
+          "text": "第 1 天",
+          "visible": true,
+          "box": {
+            "x": 308.875,
+            "y": 18.921875,
+            "width": 32.125,
+            "height": 14,
+            "right": 341,
+            "bottom": 32.921875
+          },
+          "fontSize": "10px",
+          "lines": [
+            {
+              "x": 308.875,
+              "y": 18.921875,
+              "width": 32.125,
+              "height": 14,
+              "right": 341,
+              "bottom": 32.921875
+            }
+          ]
+        },
+        {
+          "selector": "#dayTimer",
+          "text": "05:00",
+          "visible": true,
+          "box": {
+            "x": 274.3125,
+            "y": 34.921875,
+            "width": 66.6875,
+            "height": 24.140625,
+            "right": 341,
+            "bottom": 59.0625
+          },
+          "fontSize": "23px",
+          "lines": [
+            {
+              "x": 274.3125,
+              "y": 32.921875,
+              "width": 66.6875,
+              "height": 27,
+              "right": 341,
+              "bottom": 59.921875
+            }
+          ]
+        },
+        {
+          "selector": "#partnerName",
+          "text": "芽芽",
+          "visible": true,
+          "box": {
+            "x": 421,
+            "y": 30.25,
+            "width": 70.5,
+            "height": 21.25,
+            "right": 491.5,
+            "bottom": 51.5
+          },
+          "fontSize": "17px",
+          "lines": [
+            {
+              "x": 421,
+              "y": 31.25,
+              "width": 35.703125,
+              "height": 19,
+              "right": 456.703125,
+              "bottom": 50.25
+            }
+          ]
+        },
+        {
+          "selector": "#partnerMeta",
+          "text": "叶 · 常见 · Lv.1",
+          "visible": true,
+          "box": {
+            "x": 421,
+            "y": 51.5,
+            "width": 70.5,
+            "height": 13.75,
+            "right": 491.5,
+            "bottom": 65.25
+          },
+          "fontSize": "11px",
+          "lines": [
+            {
+              "x": 421,
+              "y": 50.5,
+              "width": 70.5,
+              "height": 15,
+              "right": 491.5,
+              "bottom": 65.5
+            }
+          ]
+        },
+        {
+          "selector": "#exploreCtaLabel",
+          "text": "看看我们的家",
+          "visible": true,
+          "box": {
+            "x": 454.765625,
+            "y": 728.796875,
+            "width": 148.328125,
+            "height": 27.59375,
+            "right": 603.09375,
+            "bottom": 756.390625
+          },
+          "fontSize": "24px",
+          "lines": [
+            {
+              "x": 454.765625,
+              "y": 728.796875,
+              "width": 148.328125,
+              "height": 27,
+              "right": 603.09375,
+              "bottom": 755.796875
+            }
+          ]
+        },
+        {
+          "selector": "#btnCodex > span:last-child",
+          "text": "图鉴",
+          "visible": true,
+          "box": {
+            "x": 843.9375,
+            "y": 744,
+            "width": 33.28125,
+            "height": 21,
+            "right": 877.21875,
+            "bottom": 765
+          },
+          "fontSize": "16px",
+          "lines": [
+            {
+              "x": 843.9375,
+              "y": 744,
+              "width": 33.28125,
+              "height": 21,
+              "right": 877.21875,
+              "bottom": 765
+            }
+          ]
+        },
+        {
+          "selector": "#btnSpirit > span:last-child",
+          "text": "伙伴",
+          "visible": true,
+          "box": {
+            "x": 956.21875,
+            "y": 744,
+            "width": 33.28125,
+            "height": 21,
+            "right": 989.5,
+            "bottom": 765
+          },
+          "fontSize": "16px",
+          "lines": [
+            {
+              "x": 956.21875,
+              "y": 744,
+              "width": 33.28125,
+              "height": 21,
+              "right": 989.5,
+              "bottom": 765
+            }
+          ]
+        },
+        {
+          "selector": "#btnGoHome > span:last-child",
+          "text": "一键回家",
+          "visible": true,
+          "box": {
+            "x": 1068.5,
+            "y": 744,
+            "width": 66.5625,
+            "height": 21,
+            "right": 1135.0625,
+            "bottom": 765
+          },
+          "fontSize": "16px",
+          "lines": [
+            {
+              "x": 1068.5,
+              "y": 744,
+              "width": 66.5625,
+              "height": 21,
+              "right": 1135.0625,
+              "bottom": 765
+            }
+          ]
+        },
+        {
+          "selector": "#exploreHint",
+          "text": "按空格 / E 或点大按钮",
+          "visible": true,
+          "box": {
+            "x": 466.1875,
+            "y": 777.59375,
+            "width": 125.5,
+            "height": 16.796875,
+            "right": 591.6875,
+            "bottom": 794.390625
+          },
+          "fontSize": "12px",
+          "lines": [
+            {
+              "x": 466.1875,
+              "y": 777.59375,
+              "width": 125.5,
+              "height": 16,
+              "right": 591.6875,
+              "bottom": 793.59375
+            }
+          ]
+        }
+      ],
+      "targets": [
+        {
+          "selector": "#exploreCta",
+          "x": 288.9375,
+          "y": 714.59375,
+          "width": 480,
+          "height": 56,
+          "right": 768.9375,
+          "bottom": 770.59375
+        },
+        {
+          "selector": "#btnCodex",
+          "x": 792.9375,
+          "y": 729.5,
+          "width": 100.28125,
+          "height": 50,
+          "right": 893.21875,
+          "bottom": 779.5
+        },
+        {
+          "selector": "#btnSpirit",
+          "x": 905.21875,
+          "y": 729.5,
+          "width": 100.28125,
+          "height": 50,
+          "right": 1005.5,
+          "bottom": 779.5
+        },
+        {
+          "selector": "#btnGoHome",
+          "x": 1017.5,
+          "y": 729.5,
+          "width": 133.5625,
+          "height": 50,
+          "right": 1151.0625,
+          "bottom": 779.5
+        },
+        {
+          "selector": "#btnHudSound",
+          "x": 1333,
+          "y": 19.5,
+          "width": 44,
+          "height": 44,
+          "right": 1377,
+          "bottom": 63.5
+        },
+        {
+          "selector": "#btnHudPause",
+          "x": 1384,
+          "y": 19.5,
+          "width": 44,
+          "height": 44,
+          "right": 1428,
+          "bottom": 63.5
+        }
+      ],
+      "toast": {
+        "x": 410,
+        "y": 90,
+        "width": 620,
+        "height": 41,
+        "right": 1030,
+        "bottom": 131
+      },
+      "documentWidth": 1440
+    },
+    {
+      "name": "1366x768 home hint",
+      "viewport": {
+        "width": 1366,
+        "height": 768,
+        "dpr": 1
+      },
+      "compact": false,
+      "top": {
+        "x": 0,
+        "y": 0,
+        "width": 1366,
+        "height": 84,
+        "right": 1366,
+        "bottom": 84
+      },
+      "bottom": {
+        "x": 0,
+        "y": 656,
+        "width": 1366,
+        "height": 112,
+        "right": 1366,
+        "bottom": 768
+      },
+      "map": {
+        "x": 0,
+        "y": 84,
+        "width": 1366,
+        "height": 572,
+        "right": 1366,
+        "bottom": 656
+      },
+      "canvas": {
+        "x": 0,
+        "y": 84,
+        "width": 1366,
+        "height": 572,
+        "right": 1366,
+        "bottom": 656,
+        "logicalWidth": 480,
+        "logicalHeight": 201
+      },
+      "mapPercent": 74.48,
+      "labels": [
+        {
+          "selector": "#locName",
+          "text": "晨风镇",
+          "visible": true,
+          "box": {
+            "x": 23,
+            "y": 27.171875,
+            "width": 69.96875,
+            "height": 25.296875,
+            "right": 92.96875,
+            "bottom": 52.46875
+          },
+          "fontSize": "22px",
+          "lines": [
+            {
+              "x": 23,
+              "y": 27.171875,
+              "width": 69.96875,
+              "height": 25,
+              "right": 92.96875,
+              "bottom": 52.171875
+            }
+          ]
+        },
+        {
+          "selector": "#dayPhaseText",
+          "text": "白天",
+          "visible": true,
+          "box": {
+            "x": 284.03125,
+            "y": 18.921875,
+            "width": 20,
+            "height": 14,
+            "right": 304.03125,
+            "bottom": 32.921875
+          },
+          "fontSize": "10px",
+          "lines": [
+            {
+              "x": 284.03125,
+              "y": 18.921875,
+              "width": 20,
+              "height": 14,
+              "right": 304.03125,
+              "bottom": 32.921875
+            }
+          ]
+        },
+        {
+          "selector": "#dayNumber",
+          "text": "第 1 天",
+          "visible": true,
+          "box": {
+            "x": 308.875,
+            "y": 18.921875,
+            "width": 32.125,
+            "height": 14,
+            "right": 341,
+            "bottom": 32.921875
+          },
+          "fontSize": "10px",
+          "lines": [
+            {
+              "x": 308.875,
+              "y": 18.921875,
+              "width": 32.125,
+              "height": 14,
+              "right": 341,
+              "bottom": 32.921875
+            }
+          ]
+        },
+        {
+          "selector": "#dayTimer",
+          "text": "05:00",
+          "visible": true,
+          "box": {
+            "x": 274.3125,
+            "y": 34.921875,
+            "width": 66.6875,
+            "height": 24.140625,
+            "right": 341,
+            "bottom": 59.0625
+          },
+          "fontSize": "23px",
+          "lines": [
+            {
+              "x": 274.3125,
+              "y": 32.921875,
+              "width": 66.6875,
+              "height": 27,
+              "right": 341,
+              "bottom": 59.921875
+            }
+          ]
+        },
+        {
+          "selector": "#partnerName",
+          "text": "芽芽",
+          "visible": true,
+          "box": {
+            "x": 421,
+            "y": 30.25,
+            "width": 70.5,
+            "height": 21.25,
+            "right": 491.5,
+            "bottom": 51.5
+          },
+          "fontSize": "17px",
+          "lines": [
+            {
+              "x": 421,
+              "y": 31.25,
+              "width": 35.703125,
+              "height": 19,
+              "right": 456.703125,
+              "bottom": 50.25
+            }
+          ]
+        },
+        {
+          "selector": "#partnerMeta",
+          "text": "叶 · 常见 · Lv.1",
+          "visible": true,
+          "box": {
+            "x": 421,
+            "y": 51.5,
+            "width": 70.5,
+            "height": 13.75,
+            "right": 491.5,
+            "bottom": 65.25
+          },
+          "fontSize": "11px",
+          "lines": [
+            {
+              "x": 421,
+              "y": 50.5,
+              "width": 70.5,
+              "height": 15,
+              "right": 491.5,
+              "bottom": 65.5
+            }
+          ]
+        },
+        {
+          "selector": "#exploreCtaLabel",
+          "text": "看看我们的家",
+          "visible": true,
+          "box": {
+            "x": 417.765625,
+            "y": 686.796875,
+            "width": 148.328125,
+            "height": 27.59375,
+            "right": 566.09375,
+            "bottom": 714.390625
+          },
+          "fontSize": "24px",
+          "lines": [
+            {
+              "x": 417.765625,
+              "y": 686.796875,
+              "width": 148.328125,
+              "height": 27,
+              "right": 566.09375,
+              "bottom": 713.796875
+            }
+          ]
+        },
+        {
+          "selector": "#btnCodex > span:last-child",
+          "text": "图鉴",
+          "visible": true,
+          "box": {
+            "x": 806.9375,
+            "y": 702,
+            "width": 33.28125,
+            "height": 21,
+            "right": 840.21875,
+            "bottom": 723
+          },
+          "fontSize": "16px",
+          "lines": [
+            {
+              "x": 806.9375,
+              "y": 702,
+              "width": 33.28125,
+              "height": 21,
+              "right": 840.21875,
+              "bottom": 723
+            }
+          ]
+        },
+        {
+          "selector": "#btnSpirit > span:last-child",
+          "text": "伙伴",
+          "visible": true,
+          "box": {
+            "x": 919.21875,
+            "y": 702,
+            "width": 33.28125,
+            "height": 21,
+            "right": 952.5,
+            "bottom": 723
+          },
+          "fontSize": "16px",
+          "lines": [
+            {
+              "x": 919.21875,
+              "y": 702,
+              "width": 33.28125,
+              "height": 21,
+              "right": 952.5,
+              "bottom": 723
+            }
+          ]
+        },
+        {
+          "selector": "#btnGoHome > span:last-child",
+          "text": "一键回家",
+          "visible": true,
+          "box": {
+            "x": 1031.5,
+            "y": 702,
+            "width": 66.5625,
+            "height": 21,
+            "right": 1098.0625,
+            "bottom": 723
+          },
+          "fontSize": "16px",
+          "lines": [
+            {
+              "x": 1031.5,
+              "y": 702,
+              "width": 66.5625,
+              "height": 21,
+              "right": 1098.0625,
+              "bottom": 723
+            }
+          ]
+        },
+        {
+          "selector": "#exploreHint",
+          "text": "按空格 / E 或点大按钮",
+          "visible": true,
+          "box": {
+            "x": 429.1875,
+            "y": 735.59375,
+            "width": 125.5,
+            "height": 16.796875,
+            "right": 554.6875,
+            "bottom": 752.390625
+          },
+          "fontSize": "12px",
+          "lines": [
+            {
+              "x": 429.1875,
+              "y": 735.59375,
+              "width": 125.5,
+              "height": 16,
+              "right": 554.6875,
+              "bottom": 751.59375
+            }
+          ]
+        }
+      ],
+      "targets": [
+        {
+          "selector": "#exploreCta",
+          "x": 251.9375,
+          "y": 672.59375,
+          "width": 480,
+          "height": 56,
+          "right": 731.9375,
+          "bottom": 728.59375
+        },
+        {
+          "selector": "#btnCodex",
+          "x": 755.9375,
+          "y": 687.5,
+          "width": 100.28125,
+          "height": 50,
+          "right": 856.21875,
+          "bottom": 737.5
+        },
+        {
+          "selector": "#btnSpirit",
+          "x": 868.21875,
+          "y": 687.5,
+          "width": 100.28125,
+          "height": 50,
+          "right": 968.5,
+          "bottom": 737.5
+        },
+        {
+          "selector": "#btnGoHome",
+          "x": 980.5,
+          "y": 687.5,
+          "width": 133.5625,
+          "height": 50,
+          "right": 1114.0625,
+          "bottom": 737.5
+        },
+        {
+          "selector": "#btnHudSound",
+          "x": 1259,
+          "y": 19.5,
+          "width": 44,
+          "height": 44,
+          "right": 1303,
+          "bottom": 63.5
+        },
+        {
+          "selector": "#btnHudPause",
+          "x": 1310,
+          "y": 19.5,
+          "width": 44,
+          "height": 44,
+          "right": 1354,
+          "bottom": 63.5
+        }
+      ],
+      "toast": {
+        "x": 373,
+        "y": 90,
+        "width": 620,
+        "height": 41,
+        "right": 993,
+        "bottom": 131
+      },
+      "documentWidth": 1366
+    },
+    {
+      "name": "844x390 home hint",
+      "viewport": {
+        "width": 844,
+        "height": 390,
+        "dpr": 1
+      },
+      "compact": true,
+      "top": {
+        "x": 0,
+        "y": 0,
+        "width": 844,
+        "height": 50,
+        "right": 844,
+        "bottom": 50
+      },
+      "bottom": {
+        "x": 0,
+        "y": 332,
+        "width": 844,
+        "height": 58,
+        "right": 844,
+        "bottom": 390
+      },
+      "map": {
+        "x": 0,
+        "y": 50,
+        "width": 844,
+        "height": 282,
+        "right": 844,
+        "bottom": 332
+      },
+      "canvas": {
+        "x": 0,
+        "y": 50,
+        "width": 844,
+        "height": 282,
+        "right": 844,
+        "bottom": 332,
+        "logicalWidth": 480,
+        "logicalHeight": 160
+      },
+      "mapPercent": 72.31,
+      "labels": [
+        {
+          "selector": "#locName",
+          "text": "晨风镇",
+          "visible": true,
+          "box": {
+            "x": 12,
+            "y": 11.40625,
+            "width": 65.53125,
+            "height": 25.1875,
+            "right": 77.53125,
+            "bottom": 36.59375
+          },
+          "fontSize": "21px",
+          "lines": [
+            {
+              "x": 12,
+              "y": 12.40625,
+              "width": 65.53125,
+              "height": 23,
+              "right": 77.53125,
+              "bottom": 35.40625
+            }
+          ]
+        },
+        {
+          "selector": "#dayPhaseText",
+          "text": "白天",
+          "visible": true,
+          "box": {
+            "x": 129.53125,
+            "y": 16,
+            "width": 24,
+            "height": 16,
+            "right": 153.53125,
+            "bottom": 32
+          },
+          "fontSize": "12px",
+          "lines": [
+            {
+              "x": 129.53125,
+              "y": 16,
+              "width": 24,
+              "height": 16,
+              "right": 153.53125,
+              "bottom": 32
+            }
+          ]
+        },
+        {
+          "selector": "#dayNumber",
+          "text": "第 1 天",
+          "visible": true,
+          "box": {
+            "x": 159.53125,
+            "y": 16,
+            "width": 38.5625,
+            "height": 16,
+            "right": 198.09375,
+            "bottom": 32
+          },
+          "fontSize": "12px",
+          "lines": [
+            {
+              "x": 159.53125,
+              "y": 16,
+              "width": 38.5625,
+              "height": 16,
+              "right": 198.09375,
+              "bottom": 32
+            }
+          ]
+        },
+        {
+          "selector": "#dayTimer",
+          "text": "05:00",
+          "visible": true,
+          "box": {
+            "x": 207.09375,
+            "y": 11.40625,
+            "width": 60.890625,
+            "height": 25.1875,
+            "right": 267.984375,
+            "bottom": 36.59375
+          },
+          "fontSize": "21px",
+          "lines": [
+            {
+              "x": 207.09375,
+              "y": 11.40625,
+              "width": 60.890625,
+              "height": 24,
+              "right": 267.984375,
+              "bottom": 35.40625
+            }
+          ]
+        },
+        {
+          "selector": "#partnerName",
+          "text": "芽芽",
+          "visible": true,
+          "box": {
+            "x": 339.984375,
+            "y": 13.59375,
+            "width": 33.609375,
+            "height": 20.796875,
+            "right": 373.59375,
+            "bottom": 34.390625
+          },
+          "fontSize": "16px",
+          "lines": [
+            {
+              "x": 339.984375,
+              "y": 14.59375,
+              "width": 33.609375,
+              "height": 18,
+              "right": 373.59375,
+              "bottom": 32.59375
+            }
+          ]
+        },
+        {
+          "selector": "#partnerMeta",
+          "text": "叶 · 常见 · Lv.1",
+          "visible": true,
+          "box": {
+            "x": 381.59375,
+            "y": 17.59375,
+            "width": 70.5,
+            "height": 14.296875,
+            "right": 452.09375,
+            "bottom": 31.890625
+          },
+          "fontSize": "11px",
+          "lines": [
+            {
+              "x": 381.59375,
+              "y": 16.59375,
+              "width": 70.5,
+              "height": 15,
+              "right": 452.09375,
+              "bottom": 31.59375
+            }
+          ]
+        },
+        {
+          "selector": "#exploreCtaLabel",
+          "text": "看看我们的家",
+          "visible": true,
+          "box": {
+            "x": 114.390625,
+            "y": 348.921875,
+            "width": 129.78125,
+            "height": 24.140625,
+            "right": 244.171875,
+            "bottom": 373.0625
+          },
+          "fontSize": "21px",
+          "lines": [
+            {
+              "x": 114.390625,
+              "y": 348.921875,
+              "width": 129.78125,
+              "height": 23,
+              "right": 244.171875,
+              "bottom": 371.921875
+            }
+          ]
+        },
+        {
+          "selector": "#btnCodex > span:last-child",
+          "text": "图鉴",
+          "visible": true,
+          "box": {
+            "x": 508.28125,
+            "y": 350.5,
+            "width": 32.96875,
+            "height": 21,
+            "right": 541.25,
+            "bottom": 371.5
+          },
+          "fontSize": "16px",
+          "lines": [
+            {
+              "x": 508.28125,
+              "y": 350.5,
+              "width": 32.96875,
+              "height": 21,
+              "right": 541.25,
+              "bottom": 371.5
+            }
+          ]
+        },
+        {
+          "selector": "#btnSpirit > span:last-child",
+          "text": "伙伴",
+          "visible": true,
+          "box": {
+            "x": 608.28125,
+            "y": 350.5,
+            "width": 32.96875,
+            "height": 21,
+            "right": 641.25,
+            "bottom": 371.5
+          },
+          "fontSize": "16px",
+          "lines": [
+            {
+              "x": 608.28125,
+              "y": 350.5,
+              "width": 32.96875,
+              "height": 21,
+              "right": 641.25,
+              "bottom": 371.5
+            }
+          ]
+        },
+        {
+          "selector": "#btnGoHome > span:last-child",
+          "text": "一键回家",
+          "visible": true,
+          "box": {
+            "x": 708.28125,
+            "y": 350.5,
+            "width": 65.921875,
+            "height": 21,
+            "right": 774.203125,
+            "bottom": 371.5
+          },
+          "fontSize": "16px",
+          "lines": [
+            {
+              "x": 708.28125,
+              "y": 350.5,
+              "width": 65.921875,
+              "height": 21,
+              "right": 774.203125,
+              "bottom": 371.5
+            }
+          ]
+        },
+        {
+          "selector": "#exploreHint",
+          "text": "按空格 / E 或点大按钮",
+          "visible": true,
+          "box": {
+            "x": 317.78125,
+            "y": 352,
+            "width": 125.5,
+            "height": 18,
+            "right": 443.28125,
+            "bottom": 370
+          },
+          "fontSize": "12px",
+          "lines": [
+            {
+              "x": 317.78125,
+              "y": 353,
+              "width": 125.5,
+              "height": 16,
+              "right": 443.28125,
+              "bottom": 369
+            }
+          ]
+        }
+      ],
+      "targets": [
+        {
+          "selector": "#exploreCta",
+          "x": 56.78125,
+          "y": 338,
+          "width": 245,
+          "height": 46,
+          "right": 301.78125,
+          "bottom": 384
+        },
+        {
+          "selector": "#btnCodex",
+          "x": 465.28125,
+          "y": 339,
+          "width": 92,
+          "height": 44,
+          "right": 557.28125,
+          "bottom": 383
+        },
+        {
+          "selector": "#btnSpirit",
+          "x": 565.28125,
+          "y": 339,
+          "width": 92,
+          "height": 44,
+          "right": 657.28125,
+          "bottom": 383
+        },
+        {
+          "selector": "#btnGoHome",
+          "x": 665.28125,
+          "y": 339,
+          "width": 121.921875,
+          "height": 44,
+          "right": 787.203125,
+          "bottom": 383
+        },
+        {
+          "selector": "#btnHudSound",
+          "x": 738,
+          "y": 2,
+          "width": 44,
+          "height": 44,
+          "right": 782,
+          "bottom": 46
+        },
+        {
+          "selector": "#btnHudPause",
+          "x": 788,
+          "y": 2,
+          "width": 44,
+          "height": 44,
+          "right": 832,
+          "bottom": 46
+        }
+      ],
+      "toast": {
+        "x": 112,
+        "y": 56,
+        "width": 620,
+        "height": 41,
+        "right": 732,
+        "bottom": 97
+      },
+      "documentWidth": 844
+    },
+    {
+      "name": "932x430 home hint",
+      "viewport": {
+        "width": 932,
+        "height": 430,
+        "dpr": 1
+      },
+      "compact": true,
+      "top": {
+        "x": 0,
+        "y": 0,
+        "width": 932,
+        "height": 50,
+        "right": 932,
+        "bottom": 50
+      },
+      "bottom": {
+        "x": 0,
+        "y": 372,
+        "width": 932,
+        "height": 58,
+        "right": 932,
+        "bottom": 430
+      },
+      "map": {
+        "x": 0,
+        "y": 50,
+        "width": 932,
+        "height": 322,
+        "right": 932,
+        "bottom": 372
+      },
+      "canvas": {
+        "x": 0,
+        "y": 50,
+        "width": 932,
+        "height": 322,
+        "right": 932,
+        "bottom": 372,
+        "logicalWidth": 480,
+        "logicalHeight": 166
+      },
+      "mapPercent": 74.88,
+      "labels": [
+        {
+          "selector": "#locName",
+          "text": "晨风镇",
+          "visible": true,
+          "box": {
+            "x": 12,
+            "y": 11.40625,
+            "width": 65.53125,
+            "height": 25.1875,
+            "right": 77.53125,
+            "bottom": 36.59375
+          },
+          "fontSize": "21px",
+          "lines": [
+            {
+              "x": 12,
+              "y": 12.40625,
+              "width": 65.53125,
+              "height": 23,
+              "right": 77.53125,
+              "bottom": 35.40625
+            }
+          ]
+        },
+        {
+          "selector": "#dayPhaseText",
+          "text": "白天",
+          "visible": true,
+          "box": {
+            "x": 129.53125,
+            "y": 16,
+            "width": 24,
+            "height": 16,
+            "right": 153.53125,
+            "bottom": 32
+          },
+          "fontSize": "12px",
+          "lines": [
+            {
+              "x": 129.53125,
+              "y": 16,
+              "width": 24,
+              "height": 16,
+              "right": 153.53125,
+              "bottom": 32
+            }
+          ]
+        },
+        {
+          "selector": "#dayNumber",
+          "text": "第 1 天",
+          "visible": true,
+          "box": {
+            "x": 159.53125,
+            "y": 16,
+            "width": 38.5625,
+            "height": 16,
+            "right": 198.09375,
+            "bottom": 32
+          },
+          "fontSize": "12px",
+          "lines": [
+            {
+              "x": 159.53125,
+              "y": 16,
+              "width": 38.5625,
+              "height": 16,
+              "right": 198.09375,
+              "bottom": 32
+            }
+          ]
+        },
+        {
+          "selector": "#dayTimer",
+          "text": "05:00",
+          "visible": true,
+          "box": {
+            "x": 207.09375,
+            "y": 11.40625,
+            "width": 60.890625,
+            "height": 25.1875,
+            "right": 267.984375,
+            "bottom": 36.59375
+          },
+          "fontSize": "21px",
+          "lines": [
+            {
+              "x": 207.09375,
+              "y": 11.40625,
+              "width": 60.890625,
+              "height": 24,
+              "right": 267.984375,
+              "bottom": 35.40625
+            }
+          ]
+        },
+        {
+          "selector": "#partnerName",
+          "text": "芽芽",
+          "visible": true,
+          "box": {
+            "x": 339.984375,
+            "y": 13.59375,
+            "width": 33.609375,
+            "height": 20.796875,
+            "right": 373.59375,
+            "bottom": 34.390625
+          },
+          "fontSize": "16px",
+          "lines": [
+            {
+              "x": 339.984375,
+              "y": 14.59375,
+              "width": 33.609375,
+              "height": 18,
+              "right": 373.59375,
+              "bottom": 32.59375
+            }
+          ]
+        },
+        {
+          "selector": "#partnerMeta",
+          "text": "叶 · 常见 · Lv.1",
+          "visible": true,
+          "box": {
+            "x": 381.59375,
+            "y": 17.59375,
+            "width": 70.5,
+            "height": 14.296875,
+            "right": 452.09375,
+            "bottom": 31.890625
+          },
+          "fontSize": "11px",
+          "lines": [
+            {
+              "x": 381.59375,
+              "y": 16.59375,
+              "width": 70.5,
+              "height": 15,
+              "right": 452.09375,
+              "bottom": 31.59375
+            }
+          ]
+        },
+        {
+          "selector": "#exploreCtaLabel",
+          "text": "看看我们的家",
+          "visible": true,
+          "box": {
+            "x": 158.390625,
+            "y": 388.921875,
+            "width": 129.78125,
+            "height": 24.140625,
+            "right": 288.171875,
+            "bottom": 413.0625
+          },
+          "fontSize": "21px",
+          "lines": [
+            {
+              "x": 158.390625,
+              "y": 388.921875,
+              "width": 129.78125,
+              "height": 23,
+              "right": 288.171875,
+              "bottom": 411.921875
+            }
+          ]
+        },
+        {
+          "selector": "#btnCodex > span:last-child",
+          "text": "图鉴",
+          "visible": true,
+          "box": {
+            "x": 552.28125,
+            "y": 390.5,
+            "width": 32.96875,
+            "height": 21,
+            "right": 585.25,
+            "bottom": 411.5
+          },
+          "fontSize": "16px",
+          "lines": [
+            {
+              "x": 552.28125,
+              "y": 390.5,
+              "width": 32.96875,
+              "height": 21,
+              "right": 585.25,
+              "bottom": 411.5
+            }
+          ]
+        },
+        {
+          "selector": "#btnSpirit > span:last-child",
+          "text": "伙伴",
+          "visible": true,
+          "box": {
+            "x": 652.28125,
+            "y": 390.5,
+            "width": 32.96875,
+            "height": 21,
+            "right": 685.25,
+            "bottom": 411.5
+          },
+          "fontSize": "16px",
+          "lines": [
+            {
+              "x": 652.28125,
+              "y": 390.5,
+              "width": 32.96875,
+              "height": 21,
+              "right": 685.25,
+              "bottom": 411.5
+            }
+          ]
+        },
+        {
+          "selector": "#btnGoHome > span:last-child",
+          "text": "一键回家",
+          "visible": true,
+          "box": {
+            "x": 752.28125,
+            "y": 390.5,
+            "width": 65.921875,
+            "height": 21,
+            "right": 818.203125,
+            "bottom": 411.5
+          },
+          "fontSize": "16px",
+          "lines": [
+            {
+              "x": 752.28125,
+              "y": 390.5,
+              "width": 65.921875,
+              "height": 21,
+              "right": 818.203125,
+              "bottom": 411.5
+            }
+          ]
+        },
+        {
+          "selector": "#exploreHint",
+          "text": "按空格 / E 或点大按钮",
+          "visible": true,
+          "box": {
+            "x": 361.78125,
+            "y": 392,
+            "width": 125.5,
+            "height": 18,
+            "right": 487.28125,
+            "bottom": 410
+          },
+          "fontSize": "12px",
+          "lines": [
+            {
+              "x": 361.78125,
+              "y": 393,
+              "width": 125.5,
+              "height": 16,
+              "right": 487.28125,
+              "bottom": 409
+            }
+          ]
+        }
+      ],
+      "targets": [
+        {
+          "selector": "#exploreCta",
+          "x": 100.78125,
+          "y": 378,
+          "width": 245,
+          "height": 46,
+          "right": 345.78125,
+          "bottom": 424
+        },
+        {
+          "selector": "#btnCodex",
+          "x": 509.28125,
+          "y": 379,
+          "width": 92,
+          "height": 44,
+          "right": 601.28125,
+          "bottom": 423
+        },
+        {
+          "selector": "#btnSpirit",
+          "x": 609.28125,
+          "y": 379,
+          "width": 92,
+          "height": 44,
+          "right": 701.28125,
+          "bottom": 423
+        },
+        {
+          "selector": "#btnGoHome",
+          "x": 709.28125,
+          "y": 379,
+          "width": 121.921875,
+          "height": 44,
+          "right": 831.203125,
+          "bottom": 423
+        },
+        {
+          "selector": "#btnHudSound",
+          "x": 826,
+          "y": 2,
+          "width": 44,
+          "height": 44,
+          "right": 870,
+          "bottom": 46
+        },
+        {
+          "selector": "#btnHudPause",
+          "x": 876,
+          "y": 2,
+          "width": 44,
+          "height": 44,
+          "right": 920,
+          "bottom": 46
+        }
+      ],
+      "toast": {
+        "x": 156,
+        "y": 56,
+        "width": 620,
+        "height": 41,
+        "right": 776,
+        "bottom": 97
+      },
+      "documentWidth": 932
+    },
+    {
+      "name": "915x412 home hint",
+      "viewport": {
+        "width": 915,
+        "height": 412,
+        "dpr": 1
+      },
+      "compact": true,
+      "top": {
+        "x": 0,
+        "y": 0,
+        "width": 915,
+        "height": 50,
+        "right": 915,
+        "bottom": 50
+      },
+      "bottom": {
+        "x": 0,
+        "y": 354,
+        "width": 915,
+        "height": 58,
+        "right": 915,
+        "bottom": 412
+      },
+      "map": {
+        "x": 0,
+        "y": 50,
+        "width": 915,
+        "height": 304,
+        "right": 915,
+        "bottom": 354
+      },
+      "canvas": {
+        "x": 0,
+        "y": 50,
+        "width": 915,
+        "height": 304,
+        "right": 915,
+        "bottom": 354,
+        "logicalWidth": 480,
+        "logicalHeight": 159
+      },
+      "mapPercent": 73.79,
+      "labels": [
+        {
+          "selector": "#locName",
+          "text": "晨风镇",
+          "visible": true,
+          "box": {
+            "x": 12,
+            "y": 11.40625,
+            "width": 65.53125,
+            "height": 25.1875,
+            "right": 77.53125,
+            "bottom": 36.59375
+          },
+          "fontSize": "21px",
+          "lines": [
+            {
+              "x": 12,
+              "y": 12.40625,
+              "width": 65.53125,
+              "height": 23,
+              "right": 77.53125,
+              "bottom": 35.40625
+            }
+          ]
+        },
+        {
+          "selector": "#dayPhaseText",
+          "text": "白天",
+          "visible": true,
+          "box": {
+            "x": 129.53125,
+            "y": 16,
+            "width": 24,
+            "height": 16,
+            "right": 153.53125,
+            "bottom": 32
+          },
+          "fontSize": "12px",
+          "lines": [
+            {
+              "x": 129.53125,
+              "y": 16,
+              "width": 24,
+              "height": 16,
+              "right": 153.53125,
+              "bottom": 32
+            }
+          ]
+        },
+        {
+          "selector": "#dayNumber",
+          "text": "第 1 天",
+          "visible": true,
+          "box": {
+            "x": 159.53125,
+            "y": 16,
+            "width": 38.5625,
+            "height": 16,
+            "right": 198.09375,
+            "bottom": 32
+          },
+          "fontSize": "12px",
+          "lines": [
+            {
+              "x": 159.53125,
+              "y": 16,
+              "width": 38.5625,
+              "height": 16,
+              "right": 198.09375,
+              "bottom": 32
+            }
+          ]
+        },
+        {
+          "selector": "#dayTimer",
+          "text": "05:00",
+          "visible": true,
+          "box": {
+            "x": 207.09375,
+            "y": 11.40625,
+            "width": 60.890625,
+            "height": 25.1875,
+            "right": 267.984375,
+            "bottom": 36.59375
+          },
+          "fontSize": "21px",
+          "lines": [
+            {
+              "x": 207.09375,
+              "y": 11.40625,
+              "width": 60.890625,
+              "height": 24,
+              "right": 267.984375,
+              "bottom": 35.40625
+            }
+          ]
+        },
+        {
+          "selector": "#partnerName",
+          "text": "芽芽",
+          "visible": true,
+          "box": {
+            "x": 339.984375,
+            "y": 13.59375,
+            "width": 33.609375,
+            "height": 20.796875,
+            "right": 373.59375,
+            "bottom": 34.390625
+          },
+          "fontSize": "16px",
+          "lines": [
+            {
+              "x": 339.984375,
+              "y": 14.59375,
+              "width": 33.609375,
+              "height": 18,
+              "right": 373.59375,
+              "bottom": 32.59375
+            }
+          ]
+        },
+        {
+          "selector": "#partnerMeta",
+          "text": "叶 · 常见 · Lv.1",
+          "visible": true,
+          "box": {
+            "x": 381.59375,
+            "y": 17.59375,
+            "width": 70.5,
+            "height": 14.296875,
+            "right": 452.09375,
+            "bottom": 31.890625
+          },
+          "fontSize": "11px",
+          "lines": [
+            {
+              "x": 381.59375,
+              "y": 16.59375,
+              "width": 70.5,
+              "height": 15,
+              "right": 452.09375,
+              "bottom": 31.59375
+            }
+          ]
+        },
+        {
+          "selector": "#exploreCtaLabel",
+          "text": "看看我们的家",
+          "visible": true,
+          "box": {
+            "x": 149.890625,
+            "y": 370.921875,
+            "width": 129.78125,
+            "height": 24.140625,
+            "right": 279.671875,
+            "bottom": 395.0625
+          },
+          "fontSize": "21px",
+          "lines": [
+            {
+              "x": 149.890625,
+              "y": 370.921875,
+              "width": 129.78125,
+              "height": 23,
+              "right": 279.671875,
+              "bottom": 393.921875
+            }
+          ]
+        },
+        {
+          "selector": "#btnCodex > span:last-child",
+          "text": "图鉴",
+          "visible": true,
+          "box": {
+            "x": 543.78125,
+            "y": 372.5,
+            "width": 32.96875,
+            "height": 21,
+            "right": 576.75,
+            "bottom": 393.5
+          },
+          "fontSize": "16px",
+          "lines": [
+            {
+              "x": 543.78125,
+              "y": 372.5,
+              "width": 32.96875,
+              "height": 21,
+              "right": 576.75,
+              "bottom": 393.5
+            }
+          ]
+        },
+        {
+          "selector": "#btnSpirit > span:last-child",
+          "text": "伙伴",
+          "visible": true,
+          "box": {
+            "x": 643.78125,
+            "y": 372.5,
+            "width": 32.96875,
+            "height": 21,
+            "right": 676.75,
+            "bottom": 393.5
+          },
+          "fontSize": "16px",
+          "lines": [
+            {
+              "x": 643.78125,
+              "y": 372.5,
+              "width": 32.96875,
+              "height": 21,
+              "right": 676.75,
+              "bottom": 393.5
+            }
+          ]
+        },
+        {
+          "selector": "#btnGoHome > span:last-child",
+          "text": "一键回家",
+          "visible": true,
+          "box": {
+            "x": 743.78125,
+            "y": 372.5,
+            "width": 65.921875,
+            "height": 21,
+            "right": 809.703125,
+            "bottom": 393.5
+          },
+          "fontSize": "16px",
+          "lines": [
+            {
+              "x": 743.78125,
+              "y": 372.5,
+              "width": 65.921875,
+              "height": 21,
+              "right": 809.703125,
+              "bottom": 393.5
+            }
+          ]
+        },
+        {
+          "selector": "#exploreHint",
+          "text": "按空格 / E 或点大按钮",
+          "visible": true,
+          "box": {
+            "x": 353.28125,
+            "y": 374,
+            "width": 125.5,
+            "height": 18,
+            "right": 478.78125,
+            "bottom": 392
+          },
+          "fontSize": "12px",
+          "lines": [
+            {
+              "x": 353.28125,
+              "y": 375,
+              "width": 125.5,
+              "height": 16,
+              "right": 478.78125,
+              "bottom": 391
+            }
+          ]
+        }
+      ],
+      "targets": [
+        {
+          "selector": "#exploreCta",
+          "x": 92.28125,
+          "y": 360,
+          "width": 245,
+          "height": 46,
+          "right": 337.28125,
+          "bottom": 406
+        },
+        {
+          "selector": "#btnCodex",
+          "x": 500.78125,
+          "y": 361,
+          "width": 92,
+          "height": 44,
+          "right": 592.78125,
+          "bottom": 405
+        },
+        {
+          "selector": "#btnSpirit",
+          "x": 600.78125,
+          "y": 361,
+          "width": 92,
+          "height": 44,
+          "right": 692.78125,
+          "bottom": 405
+        },
+        {
+          "selector": "#btnGoHome",
+          "x": 700.78125,
+          "y": 361,
+          "width": 121.921875,
+          "height": 44,
+          "right": 822.703125,
+          "bottom": 405
+        },
+        {
+          "selector": "#btnHudSound",
+          "x": 809,
+          "y": 2,
+          "width": 44,
+          "height": 44,
+          "right": 853,
+          "bottom": 46
+        },
+        {
+          "selector": "#btnHudPause",
+          "x": 859,
+          "y": 2,
+          "width": 44,
+          "height": 44,
+          "right": 903,
+          "bottom": 46
+        }
+      ],
+      "toast": {
+        "x": 147.5,
+        "y": 56,
+        "width": 620,
+        "height": 41,
+        "right": 767.5,
+        "bottom": 97
+      },
+      "documentWidth": 915
+    },
+    {
+      "name": "390x844 home hint",
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "dpr": 1
+      },
+      "compact": false,
+      "top": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 74,
+        "right": 390,
+        "bottom": 74
+      },
+      "bottom": {
+        "x": 0,
+        "y": 670,
+        "width": 390,
+        "height": 174,
+        "right": 390,
+        "bottom": 844
+      },
+      "map": {
+        "x": 0,
+        "y": 74,
+        "width": 390,
+        "height": 596,
+        "right": 390,
+        "bottom": 670
+      },
+      "canvas": {
+        "x": 0,
+        "y": 74,
+        "width": 390,
+        "height": 596,
+        "right": 390,
+        "bottom": 670,
+        "logicalWidth": 480,
+        "logicalHeight": 734
+      },
+      "mapPercent": 70.62,
+      "labels": [
+        {
+          "selector": "#locName",
+          "text": "晨风镇",
+          "visible": true,
+          "box": {
+            "x": 14,
+            "y": 13.921875,
+            "width": 63.609375,
+            "height": 23,
+            "right": 77.609375,
+            "bottom": 36.921875
+          },
+          "fontSize": "20px",
+          "lines": [
+            {
+              "x": 14,
+              "y": 13.921875,
+              "width": 63.609375,
+              "height": 22,
+              "right": 77.609375,
+              "bottom": 35.921875
+            }
+          ]
+        },
+        {
+          "selector": "#dayPhaseText",
+          "text": "白天",
+          "visible": true,
+          "box": {
+            "x": 220.0625,
+            "y": 13.921875,
+            "width": 20,
+            "height": 14,
+            "right": 240.0625,
+            "bottom": 27.921875
+          },
+          "fontSize": "10px",
+          "lines": [
+            {
+              "x": 220.0625,
+              "y": 13.921875,
+              "width": 20,
+              "height": 14,
+              "right": 240.0625,
+              "bottom": 27.921875
+            }
+          ]
+        },
+        {
+          "selector": "#dayNumber",
+          "text": "第 1 天",
+          "visible": true,
+          "box": {
+            "x": 242.875,
+            "y": 13.921875,
+            "width": 32.125,
+            "height": 14,
+            "right": 275,
+            "bottom": 27.921875
+          },
+          "fontSize": "10px",
+          "lines": [
+            {
+              "x": 242.875,
+              "y": 13.921875,
+              "width": 32.125,
+              "height": 14,
+              "right": 275,
+              "bottom": 27.921875
+            }
+          ]
+        },
+        {
+          "selector": "#dayTimer",
+          "text": "05:00",
+          "visible": true,
+          "box": {
+            "x": 208.3125,
+            "y": 29.921875,
+            "width": 66.6875,
+            "height": 24.140625,
+            "right": 275,
+            "bottom": 54.0625
+          },
+          "fontSize": "23px",
+          "lines": [
+            {
+              "x": 208.3125,
+              "y": 27.921875,
+              "width": 66.6875,
+              "height": 27,
+              "right": 275,
+              "bottom": 54.921875
+            }
+          ]
+        },
+        {
+          "selector": "#partnerName",
+          "text": "芽芽",
+          "visible": false,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "right": 0,
+            "bottom": 0
+          },
+          "fontSize": "17px",
+          "lines": []
+        },
+        {
+          "selector": "#partnerMeta",
+          "text": "叶 · 常见 · Lv.1",
+          "visible": false,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "right": 0,
+            "bottom": 0
+          },
+          "fontSize": "11px",
+          "lines": []
+        },
+        {
+          "selector": "#exploreCtaLabel",
+          "text": "看看我们的家",
+          "visible": true,
+          "box": {
+            "x": 123.921875,
+            "y": 704.6875,
+            "width": 142.140625,
+            "height": 26.4375,
+            "right": 266.0625,
+            "bottom": 731.125
+          },
+          "fontSize": "23px",
+          "lines": [
+            {
+              "x": 123.921875,
+              "y": 704.6875,
+              "width": 142.140625,
+              "height": 26,
+              "right": 266.0625,
+              "bottom": 730.6875
+            }
+          ]
+        },
+        {
+          "selector": "#btnCodex > span:last-child",
+          "text": "图鉴",
+          "visible": true,
+          "box": {
+            "x": 72.328125,
+            "y": 791.59375,
+            "width": 28,
+            "height": 19,
+            "right": 100.328125,
+            "bottom": 810.59375
+          },
+          "fontSize": "14px",
+          "lines": [
+            {
+              "x": 72.328125,
+              "y": 791.59375,
+              "width": 28,
+              "height": 19,
+              "right": 100.328125,
+              "bottom": 810.59375
+            }
+          ]
+        },
+        {
+          "selector": "#btnSpirit > span:last-child",
+          "text": "伙伴",
+          "visible": true,
+          "box": {
+            "x": 193.984375,
+            "y": 791.59375,
+            "width": 28,
+            "height": 19,
+            "right": 221.984375,
+            "bottom": 810.59375
+          },
+          "fontSize": "14px",
+          "lines": [
+            {
+              "x": 193.984375,
+              "y": 791.59375,
+              "width": 28,
+              "height": 19,
+              "right": 221.984375,
+              "bottom": 810.59375
+            }
+          ]
+        },
+        {
+          "selector": "#btnGoHome > span:last-child",
+          "text": "一键回家",
+          "visible": true,
+          "box": {
+            "x": 301.65625,
+            "y": 791.59375,
+            "width": 56,
+            "height": 19,
+            "right": 357.65625,
+            "bottom": 810.59375
+          },
+          "fontSize": "14px",
+          "lines": [
+            {
+              "x": 301.65625,
+              "y": 791.59375,
+              "width": 56,
+              "height": 19,
+              "right": 357.65625,
+              "bottom": 810.59375
+            }
+          ]
+        },
+        {
+          "selector": "#exploreHint",
+          "text": "按空格 / E 或点大按钮",
+          "visible": true,
+          "box": {
+            "x": 132.25,
+            "y": 750.90625,
+            "width": 125.5,
+            "height": 16.1875,
+            "right": 257.75,
+            "bottom": 767.09375
+          },
+          "fontSize": "12px",
+          "lines": [
+            {
+              "x": 132.25,
+              "y": 750.90625,
+              "width": 125.5,
+              "height": 16,
+              "right": 257.75,
+              "bottom": 766.90625
+            }
+          ]
+        }
+      ],
+      "targets": [
+        {
+          "selector": "#exploreCta",
+          "x": 16,
+          "y": 691.90625,
+          "width": 358,
+          "height": 52,
+          "right": 374,
+          "bottom": 743.90625
+        },
+        {
+          "selector": "#btnCodex",
+          "x": 16,
+          "y": 779.09375,
+          "width": 114.65625,
+          "height": 44,
+          "right": 130.65625,
+          "bottom": 823.09375
+        },
+        {
+          "selector": "#btnSpirit",
+          "x": 137.65625,
+          "y": 779.09375,
+          "width": 114.671875,
+          "height": 44,
+          "right": 252.328125,
+          "bottom": 823.09375
+        },
+        {
+          "selector": "#btnGoHome",
+          "x": 259.328125,
+          "y": 779.09375,
+          "width": 114.671875,
+          "height": 44,
+          "right": 374,
+          "bottom": 823.09375
+        },
+        {
+          "selector": "#btnHudSound",
+          "x": 289,
+          "y": 14.5,
+          "width": 44,
+          "height": 44,
+          "right": 333,
+          "bottom": 58.5
+        },
+        {
+          "selector": "#btnHudPause",
+          "x": 340,
+          "y": 14.5,
+          "width": 44,
+          "height": 44,
+          "right": 384,
+          "bottom": 58.5
+        }
+      ],
+      "toast": {
+        "x": 19.5,
+        "y": 80,
+        "width": 351,
+        "height": 41,
+        "right": 370.5,
+        "bottom": 121
+      },
+      "documentWidth": 390
+    },
+    {
+      "name": "360x740 home hint",
+      "viewport": {
+        "width": 360,
+        "height": 740,
+        "dpr": 1
+      },
+      "compact": false,
+      "top": {
+        "x": 0,
+        "y": 0,
+        "width": 360,
+        "height": 74,
+        "right": 360,
+        "bottom": 74
+      },
+      "bottom": {
+        "x": 0,
+        "y": 566,
+        "width": 360,
+        "height": 174,
+        "right": 360,
+        "bottom": 740
+      },
+      "map": {
+        "x": 0,
+        "y": 74,
+        "width": 360,
+        "height": 492,
+        "right": 360,
+        "bottom": 566
+      },
+      "canvas": {
+        "x": 0,
+        "y": 74,
+        "width": 360,
+        "height": 492,
+        "right": 360,
+        "bottom": 566,
+        "logicalWidth": 480,
+        "logicalHeight": 656
+      },
+      "mapPercent": 66.49,
+      "labels": [
+        {
+          "selector": "#locName",
+          "text": "晨风镇",
+          "visible": true,
+          "box": {
+            "x": 14,
+            "y": 13.921875,
+            "width": 63.609375,
+            "height": 23,
+            "right": 77.609375,
+            "bottom": 36.921875
+          },
+          "fontSize": "20px",
+          "lines": [
+            {
+              "x": 14,
+              "y": 13.921875,
+              "width": 63.609375,
+              "height": 22,
+              "right": 77.609375,
+              "bottom": 35.921875
+            }
+          ]
+        },
+        {
+          "selector": "#dayPhaseText",
+          "text": "白天",
+          "visible": true,
+          "box": {
+            "x": 190.125,
+            "y": 13.921875,
+            "width": 20,
+            "height": 14,
+            "right": 210.125,
+            "bottom": 27.921875
+          },
+          "fontSize": "10px",
+          "lines": [
+            {
+              "x": 190.125,
+              "y": 13.921875,
+              "width": 20,
+              "height": 14,
+              "right": 210.125,
+              "bottom": 27.921875
+            }
+          ]
+        },
+        {
+          "selector": "#dayNumber",
+          "text": "第 1 天",
+          "visible": true,
+          "box": {
+            "x": 212.875,
+            "y": 13.921875,
+            "width": 32.125,
+            "height": 14,
+            "right": 245,
+            "bottom": 27.921875
+          },
+          "fontSize": "10px",
+          "lines": [
+            {
+              "x": 212.875,
+              "y": 13.921875,
+              "width": 32.125,
+              "height": 14,
+              "right": 245,
+              "bottom": 27.921875
+            }
+          ]
+        },
+        {
+          "selector": "#dayTimer",
+          "text": "05:00",
+          "visible": true,
+          "box": {
+            "x": 178.3125,
+            "y": 29.921875,
+            "width": 66.6875,
+            "height": 24.140625,
+            "right": 245,
+            "bottom": 54.0625
+          },
+          "fontSize": "23px",
+          "lines": [
+            {
+              "x": 178.3125,
+              "y": 27.921875,
+              "width": 66.6875,
+              "height": 27,
+              "right": 245,
+              "bottom": 54.921875
+            }
+          ]
+        },
+        {
+          "selector": "#partnerName",
+          "text": "芽芽",
+          "visible": false,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "right": 0,
+            "bottom": 0
+          },
+          "fontSize": "17px",
+          "lines": []
+        },
+        {
+          "selector": "#partnerMeta",
+          "text": "叶 · 常见 · Lv.1",
+          "visible": false,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "right": 0,
+            "bottom": 0
+          },
+          "fontSize": "11px",
+          "lines": []
+        },
+        {
+          "selector": "#exploreCtaLabel",
+          "text": "看看我们的家",
+          "visible": true,
+          "box": {
+            "x": 108.921875,
+            "y": 600.6875,
+            "width": 142.140625,
+            "height": 26.4375,
+            "right": 251.0625,
+            "bottom": 627.125
+          },
+          "fontSize": "23px",
+          "lines": [
+            {
+              "x": 108.921875,
+              "y": 600.6875,
+              "width": 142.140625,
+              "height": 26,
+              "right": 251.0625,
+              "bottom": 626.6875
+            }
+          ]
+        },
+        {
+          "selector": "#btnCodex > span:last-child",
+          "text": "图鉴",
+          "visible": true,
+          "box": {
+            "x": 67.328125,
+            "y": 687.59375,
+            "width": 28,
+            "height": 19,
+            "right": 95.328125,
+            "bottom": 706.59375
+          },
+          "fontSize": "14px",
+          "lines": [
+            {
+              "x": 67.328125,
+              "y": 687.59375,
+              "width": 28,
+              "height": 19,
+              "right": 95.328125,
+              "bottom": 706.59375
+            }
+          ]
+        },
+        {
+          "selector": "#btnSpirit > span:last-child",
+          "text": "伙伴",
+          "visible": true,
+          "box": {
+            "x": 178.984375,
+            "y": 687.59375,
+            "width": 28,
+            "height": 19,
+            "right": 206.984375,
+            "bottom": 706.59375
+          },
+          "fontSize": "14px",
+          "lines": [
+            {
+              "x": 178.984375,
+              "y": 687.59375,
+              "width": 28,
+              "height": 19,
+              "right": 206.984375,
+              "bottom": 706.59375
+            }
+          ]
+        },
+        {
+          "selector": "#btnGoHome > span:last-child",
+          "text": "一键回家",
+          "visible": true,
+          "box": {
+            "x": 276.65625,
+            "y": 687.59375,
+            "width": 56,
+            "height": 19,
+            "right": 332.65625,
+            "bottom": 706.59375
+          },
+          "fontSize": "14px",
+          "lines": [
+            {
+              "x": 276.65625,
+              "y": 687.59375,
+              "width": 56,
+              "height": 19,
+              "right": 332.65625,
+              "bottom": 706.59375
+            }
+          ]
+        },
+        {
+          "selector": "#exploreHint",
+          "text": "按空格 / E 或点大按钮",
+          "visible": true,
+          "box": {
+            "x": 117.25,
+            "y": 646.90625,
+            "width": 125.5,
+            "height": 16.1875,
+            "right": 242.75,
+            "bottom": 663.09375
+          },
+          "fontSize": "12px",
+          "lines": [
+            {
+              "x": 117.25,
+              "y": 646.90625,
+              "width": 125.5,
+              "height": 16,
+              "right": 242.75,
+              "bottom": 662.90625
+            }
+          ]
+        }
+      ],
+      "targets": [
+        {
+          "selector": "#exploreCta",
+          "x": 16,
+          "y": 587.90625,
+          "width": 328,
+          "height": 52,
+          "right": 344,
+          "bottom": 639.90625
+        },
+        {
+          "selector": "#btnCodex",
+          "x": 16,
+          "y": 675.09375,
+          "width": 104.65625,
+          "height": 44,
+          "right": 120.65625,
+          "bottom": 719.09375
+        },
+        {
+          "selector": "#btnSpirit",
+          "x": 127.65625,
+          "y": 675.09375,
+          "width": 104.671875,
+          "height": 44,
+          "right": 232.328125,
+          "bottom": 719.09375
+        },
+        {
+          "selector": "#btnGoHome",
+          "x": 239.328125,
+          "y": 675.09375,
+          "width": 104.671875,
+          "height": 44,
+          "right": 344,
+          "bottom": 719.09375
+        },
+        {
+          "selector": "#btnHudSound",
+          "x": 259,
+          "y": 14.5,
+          "width": 44,
+          "height": 44,
+          "right": 303,
+          "bottom": 58.5
+        },
+        {
+          "selector": "#btnHudPause",
+          "x": 310,
+          "y": 14.5,
+          "width": 44,
+          "height": 44,
+          "right": 354,
+          "bottom": 58.5
+        }
+      ],
+      "toast": {
+        "x": 18,
+        "y": 80,
+        "width": 324,
+        "height": 41,
+        "right": 342,
+        "bottom": 121
+      },
+      "documentWidth": 360
+    }
+  ],
+  "offline": {
+    "requested": false,
+    "status": "not-run"
+  },
+  "endedAt": "2026-12-25T04:02:12.494Z",
+  "ok": true,
+  "passed": 30,
+  "failed": 0
+}

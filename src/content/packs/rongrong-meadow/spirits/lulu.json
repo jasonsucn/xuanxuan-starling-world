@@ -1,0 +1,45 @@
+{
+  "id": "lulu",
+  "name": "露露蜗",
+  "title": "露水星灵",
+  "category": "wild",
+  "model": "lulu",
+  "pronoun": "她",
+  "description": "背着大露珠螺旋壳的小星灵，慢悠悠、软乎乎，最喜欢在沾着晨露的花径旁散步。",
+  "voiceIntro": "露露蜗说：咕叽咕叽～我是露露蜗，想和你做朋友。先来一场星光切磋吧！",
+  "vitality": 4,
+  "basicSkill": {
+    "id": "basic.pat",
+    "name": "嫩芽拍拍",
+    "description": "芽芽轻轻拍拍露露蜗，不用答题就能让她的活力星少一颗。"
+  },
+  "enhancedSkill": {
+    "id": "sunbloom",
+    "name": "阳光绽放",
+    "description": "答对星能题，芽芽会开出金色的阳光，露露蜗的活力星一次少两颗。",
+    "damage": 2
+  },
+  "dialogue": {
+    "chooseOpen": "咕叽咕叽～想和我做朋友吗？先来一场星光切磋吧！",
+    "chooseMid": "咕叽～好温暖的阳光！我们继续玩吧！",
+    "chooseLow": "咕叽～再一颗活力星，我就愿意和你做朋友啦！",
+    "afterBasicFree": "咕叽～嫩芽拍拍软软的、痒痒的！露露蜗的活力星少了一颗。",
+    "afterEnhancedFree": "咕叽～金色的阳光暖洋洋的！露露蜗的活力星少了两颗，好舒服呀。",
+    "feedbackRest": "露露蜗打了个可爱的小哈欠，软乎乎地趴下来休息啦。她愿意和你做朋友哦！",
+    "inviteIntro": "“咕叽～你算得真认真！我的活力星都变成小星星啦，我要打个哈欠休息一下。如果你能答对一道默契题，我就愿意和你做好朋友，一起摇响星愿风铃！”",
+    "inviteVoice": "露露蜗的活力星都变成小星星啦！她愿意和你做朋友，答对一道默契题，就可以邀请她啦。",
+    "invitePrompt": "露露蜗想和你做朋友！答对这道默契题，一起摇响星愿风铃吧：",
+    "inviteSuccessDesc": "露露蜗愿意和你一起在绒绒草原散步啦。以后想她的时候，就来花径找她玩吧！",
+    "replayDesc": "你们又一起完成了一次温暖的星光切磋。露露蜗说：咕叽～和你做朋友真开心！",
+    "successNewVoice": "叮铃～星愿风铃响啦！露露蜗成为你的好朋友啦！",
+    "successAgainVoice": "露露蜗说：咕叽～和你一起玩真开心！",
+    "successNewTitle": "新朋友：露露蜗！",
+    "successAgainTitle": "露露蜗还是你的好朋友！",
+    "friendMood": "想和你做朋友"
+  },
+  "invite": {
+    "prompt": "露露蜗愿意和你做朋友啦！再答对一道默契题，就可以摇响星愿风铃、邀请她成为你的伙伴。",
+    "wishSlot": 1,
+    "reward": "friend.lulu"
+  }
+}

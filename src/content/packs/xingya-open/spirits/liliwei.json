@@ -1,0 +1,22 @@
+{
+  "id": "liliwei",
+  "no": 9,
+  "name": "栗栗猬",
+  "title": "栗刺星灵",
+  "rarity": "rare",
+  "element": "leaf",
+  "model": "liliwei",
+  "description": "背着一顶层层叠叠的栗子色小刺斗篷，刺尖还缀着几片嫩绿的叶芽。它尖尖的小鼻子总爱在落叶堆里嗅来嗅去，一遇到动静就蜷成一颗圆圆的小松果，只露出圆耳朵和亮晶晶的眼睛。",
+  "baseStats": { "hp": 54, "atk": 15, "def": 16, "spd": 8 },
+  "skills": [
+    { "id": "liliwei-quill", "name": "栗刺轻弹", "element": "leaf", "category": "attack", "power": 13, "cooldown": 0, "description": "轻轻弹起一根栗子小刺，随时都能使用。" },
+    { "id": "liliwei-roll", "name": "松果刺球", "element": "leaf", "category": "attack", "power": 26, "cooldown": 1, "description": "蜷成松果一样的刺球滚过去，需要休息 1 回合。" },
+    { "id": "liliwei-curl", "name": "蜷刺护身", "element": "leaf", "category": "status", "power": 0, "cooldown": 2, "description": "把栗刺斗篷裹得紧紧的，自己的防御提高 2 级（3 回合）。", "effect": { "kind": "buff", "target": "self", "stat": "def", "stages": 2, "turns": 3 } },
+    { "id": "liliwei-leaf", "name": "落叶回春", "element": "leaf", "category": "status", "power": 0, "cooldown": 3, "description": "顶着一片嫩叶安静歇一歇，恢复自己最大生命的 22%。", "effect": { "kind": "heal", "target": "self", "healRatio": 0.22 } }
+  ],
+  "spawn": { "habitat": ["forest"], "weight": 3.5, "levelRange": [3, 4] },
+  "intro": "嗅嗅～我是栗栗猬，别怕我的小刺，它们只用来保护自己哦。",
+  "captureLine": "栗栗猬轻轻抖了抖背上的叶芽，把一颗亮亮的栗子放到你掌心。",
+  "faintLine": "栗栗猬蜷成小小的一团，把鼻子藏进爪子里呼呼睡着了。",
+  "modelingNote": "三层尖刺栗色背甲+少量叶尖点缀+尖吻粉鼻+圆耳粉内耳+四只小爪+头顶嫩叶芽；稀有，仅星露林，高防高生命。"
+}

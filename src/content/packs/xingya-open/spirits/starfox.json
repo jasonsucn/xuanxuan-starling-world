@@ -1,0 +1,22 @@
+{
+  "id": "starfox",
+  "no": 5,
+  "name": "星尾狐",
+  "title": "焰尾星灵",
+  "rarity": "rare",
+  "element": "ember",
+  "model": "starfox",
+  "description": "身披晚霞色皮毛的小狐狸，尖尖的吻部和两只大三角耳总是机警地竖着。最引人注目的是它蓬松的大尾巴——尾尖像一簇跳动的金色火焰，还缀着一颗小星星。",
+  "baseStats": { "hp": 50, "atk": 16, "def": 9, "spd": 16 },
+  "skills": [
+    { "id": "fox-ember", "name": "火星尾焰", "element": "ember", "category": "attack", "power": 12, "cooldown": 0, "description": "尾尖甩出几粒暖融融的小火星，随时都能使用。" },
+    { "id": "fox-meteor", "name": "流星火尾", "element": "ember", "category": "attack", "power": 25, "cooldown": 1, "description": "甩动大尾巴划出一道长长的火弧，需要休息 1 回合。" },
+    { "id": "fox-flame", "name": "狐火燃心", "element": "ember", "category": "status", "power": 0, "cooldown": 2, "description": "尾巴上的金色火焰烧得更旺，自己的攻击提高 1 级（3 回合）。", "effect": { "kind": "buff", "target": "self", "stat": "atk", "stages": 1, "turns": 3 } },
+    { "id": "fox-dash", "name": "狐影轻跃", "element": "ember", "category": "status", "power": 0, "cooldown": 2, "description": "轻巧地在林间闪一下，自己的速度提高 1 级（3 回合）。", "effect": { "kind": "buff", "target": "self", "stat": "spd", "stages": 1, "turns": 3 } }
+  ],
+  "spawn": { "habitat": ["forest"], "weight": 5.5, "levelRange": [3, 4] },
+  "intro": "呼噜噜～我是星尾狐。想追上我的火焰尾巴，可没那么容易哦！",
+  "captureLine": "星尾狐绕着你转了一圈，把尾巴上的小星星轻轻落在你手心。",
+  "faintLine": "星尾狐尾巴上的火焰变小了，它打了个哈欠，趴在草地上。",
+  "modelingNote": "尖吻+三角耳+四足+上扬火焰状超大蓬尾（浅金焰尖）+领巾星章；稀有，仅星露林低概率刷新，高攻高速但防御低。"
+}

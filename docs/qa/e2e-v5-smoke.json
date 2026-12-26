@@ -1,0 +1,48 @@
+{
+  "suite": "xingya-open-v3",
+  "base": "http://127.0.0.1:4173/",
+  "startedAt": "2026-12-26T10:16:53.818Z",
+  "tests": [
+    {
+      "name": "battle quizzes mix enabled question bank (including language/life) with generated arithmetic",
+      "ok": true,
+      "total": 40,
+      "bank": 22,
+      "generated": 18,
+      "categories": [
+        "life",
+        "math",
+        "language"
+      ]
+    },
+    {
+      "name": "parent mul/div and mathMax options govern battle questions",
+      "ok": true,
+      "total": 21,
+      "mulDiv": 3
+    },
+    {
+      "name": "disabled bank questions are excluded from battle draws",
+      "ok": true
+    },
+    {
+      "name": "quiz-mix-v5: zero runtime/console/HTTP/request errors",
+      "ok": true
+    }
+  ],
+  "errors": [],
+  "runtimeErrors": [],
+  "screenshots": [
+    "docs/screenshots/open-v5-quiz-bank.png",
+    "docs/screenshots/open-v5-quiz-mul.png"
+  ],
+  "explorationLayouts": [],
+  "offline": {
+    "requested": false,
+    "status": "not-run"
+  },
+  "endedAt": "2026-12-26T10:17:07.134Z",
+  "ok": true,
+  "passed": 4,
+  "failed": 0
+}

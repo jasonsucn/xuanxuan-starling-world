@@ -1,0 +1,13 @@
+{
+  "id": "yaya",
+  "name": "芽芽",
+  "title": "嫩芽星灵",
+  "category": "companion",
+  "model": "yaya",
+  "pronoun": "它",
+  "description": "叶帽上挂着一颗亮晶晶露珠的圆滚滚小伙伴，是萱萱最勇敢的小搭档。",
+  "voiceIntro": "芽芽说：唧啾～萱萱，我们一起帮助露露蜗吧！",
+  "vitality": 3,
+  "basicSkill": { "id": "basic.pat", "name": "嫩芽拍拍", "description": "轻拍一下，送出嫩芽的勇气。" },
+  "enhancedSkill": { "id": "sunbloom", "name": "阳光绽放", "description": "开出金色的阳光，照亮大家。", "damage": 2 }
+}

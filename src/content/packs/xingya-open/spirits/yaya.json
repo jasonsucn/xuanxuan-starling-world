@@ -1,0 +1,23 @@
+{
+  "id": "yaya",
+  "no": 1,
+  "name": "芽芽",
+  "title": "嫩芽星灵",
+  "rarity": "common",
+  "element": "leaf",
+  "model": "yaya",
+  "starter": true,
+  "description": "叶帽上挂着一颗亮晶晶露珠的圆滚滚小伙伴。它是萱萱最开始认识的星灵朋友，也是最勇敢的小搭档。",
+  "baseStats": { "hp": 52, "atk": 12, "def": 11, "spd": 11 },
+  "skills": [
+    { "id": "yaya-pat", "name": "嫩芽拍拍", "element": "leaf", "category": "attack", "power": 11, "cooldown": 0, "description": "用嫩芽轻轻拍一下，每回合都可以使用的小本领。" },
+    { "id": "yaya-leaf", "name": "飞叶小旋", "element": "leaf", "category": "attack", "power": 22, "cooldown": 1, "description": "卷起两片嫩叶转圈圈，力量更大，需要休息 1 回合。" },
+    { "id": "yaya-bloom", "name": "阳光绽放", "element": "leaf", "category": "attack", "power": 17, "cooldown": 2, "description": "送给对手一个暖暖的拥抱，自己的攻击也会提高 1 级（2 回合）。", "effect": { "kind": "buff", "target": "self", "stat": "atk", "stages": 1, "turns": 2 } },
+    { "id": "yaya-dew", "name": "晨露滋养", "element": "leaf", "category": "status", "power": 0, "cooldown": 2, "description": "喝一口晨露，恢复自己最大生命的 26%。", "effect": { "kind": "heal", "target": "self", "healRatio": 0.26 } }
+  ],
+  "spawn": null,
+  "intro": "唧啾～我是芽芽！我们一起在星原野上认识新朋友吧！",
+  "captureLine": "芽芽开心地晃了晃露珠叶帽。",
+  "faintLine": "芽芽累得坐了下来，需要歇一会儿。",
+  "modelingNote": "初始伙伴：叶帽露珠、圆滚滚嫩芽小精灵；既是跟随伙伴也是冒险起点。"
+}

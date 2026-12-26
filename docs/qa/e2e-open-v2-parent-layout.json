@@ -1,0 +1,149 @@
+{
+  "suite": "xingya-open-v2",
+  "base": "http://127.0.0.1:4189/",
+  "startedAt": "2026-12-25T02:42:57.040Z",
+  "tests": [
+    {
+      "name": "1446x791: parent modes form a padded vertical list with aligned wrapping and no horizontal overflow",
+      "ok": true,
+      "display": "block",
+      "field": {
+        "left": 327,
+        "right": 1119
+      },
+      "labels": [
+        {
+          "text": "星能模式（默认）：基础星技免答，强化星技先答一题",
+          "top": 430.296875,
+          "bottom": 474.296875,
+          "left": 345,
+          "right": 1101,
+          "radioRight": 363,
+          "textLeft": 371,
+          "lines": [
+            {
+              "left": 371,
+              "right": 731
+            }
+          ]
+        },
+        {
+          "text": "严格模式：基础与强化星技都先答一题",
+          "top": 484.296875,
+          "bottom": 528.296875,
+          "left": 345,
+          "right": 1101,
+          "radioRight": 363,
+          "textLeft": 371,
+          "lines": [
+            {
+              "left": 371,
+              "right": 626
+            }
+          ]
+        },
+        {
+          "text": "轻松模式：只有邀请星灵的默契题需要作答",
+          "top": 538.296875,
+          "bottom": 582.296875,
+          "left": 345,
+          "right": 1101,
+          "radioRight": 363,
+          "textLeft": 371,
+          "lines": [
+            {
+              "left": 371,
+              "right": 656
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "1446x791: parent settings save/reset remain reachable and functional",
+      "ok": true
+    },
+    {
+      "name": "390x844: parent modes form a padded vertical list with aligned wrapping and no horizontal overflow",
+      "ok": true,
+      "display": "block",
+      "field": {
+        "left": 25,
+        "right": 365
+      },
+      "labels": [
+        {
+          "text": "星能模式（默认）：基础星技免答，强化星技先答一题",
+          "top": 512.890625,
+          "bottom": 567.671875,
+          "left": 43,
+          "right": 347,
+          "radioRight": 61,
+          "textLeft": 69,
+          "lines": [
+            {
+              "left": 69,
+              "right": 335
+            },
+            {
+              "left": 69,
+              "right": 139
+            }
+          ]
+        },
+        {
+          "text": "严格模式：基础与强化星技都先答一题",
+          "top": 577.671875,
+          "bottom": 621.671875,
+          "left": 43,
+          "right": 347,
+          "radioRight": 61,
+          "textLeft": 69,
+          "lines": [
+            {
+              "left": 69,
+              "right": 307
+            }
+          ]
+        },
+        {
+          "text": "轻松模式：只有邀请星灵的默契题需要作答",
+          "top": 631.671875,
+          "bottom": 675.671875,
+          "left": 43,
+          "right": 347,
+          "radioRight": 61,
+          "textLeft": 69,
+          "lines": [
+            {
+              "left": 69,
+              "right": 335
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "390x844: parent settings save/reset remain reachable and functional",
+      "ok": true
+    },
+    {
+      "name": "parent-learning: zero runtime/console/HTTP/request errors",
+      "ok": true
+    }
+  ],
+  "errors": [],
+  "runtimeErrors": [],
+  "screenshots": [
+    "docs/screenshots/open-v2-parent-learning-1446x791.png",
+    "docs/screenshots/open-v2-parent-learning-390x844.png"
+  ],
+  "offline": {
+    "requested": false,
+    "status": "not-run"
+  },
+  "endedAt": "2026-12-25T02:43:00.016Z",
+  "ok": true,
+  "passed": 5,
+  "failed": 0
+}

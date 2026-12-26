@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "createdAt": "2026-12-01T00:00:00.000Z",
+  "updatedAt": "2026-12-02T00:00:00.000Z",
+  "game": "萱萱的星灵世界",
+  "save": {
+    "schemaVersion": 1,
+    "createdAt": "2026-12-01T00:00:00.000Z",
+    "updatedAt": "2026-12-02T00:00:00.000Z",
+    "progress": {
+      "heroX": 420,
+      "offsetY": 0,
+      "regionIndex": 0,
+      "wishCount": 1,
+      "lulu": {
+        "met": true,
+        "friend": true,
+        "plays": 2,
+        "wins": 2,
+        "friendship": 2
+      },
+      "flags": {
+        "introSeen": true
+      },
+      "totals": {
+        "answered": 10,
+        "correct": 8,
+        "wrong": 2
+      }
+    },
+    "settings": {
+      "mathMax": 20
+    },
+    "parent": {
+      "customQuestions": [],
+      "overrides": {},
+      "deletedBuiltinIds": []
+    }
+  }
+}

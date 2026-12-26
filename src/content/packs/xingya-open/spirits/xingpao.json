@@ -1,0 +1,22 @@
+{
+  "id": "xingpao",
+  "no": 8,
+  "name": "星泡鱼",
+  "title": "月灯星灵",
+  "rarity": "uncommon",
+  "element": "dew",
+  "model": "xingpao",
+  "description": "圆滚滚像一轮小月亮的湖中小鱼，头顶伸出一根细细的触角，尖端挂着会发光的星泡灯。它摆着扇子一样的大尾巴游来游去，一路吐出亮晶晶的小泡泡，把镜月湖照得温柔又安静。",
+  "baseStats": { "hp": 50, "atk": 12, "def": 10, "spd": 13 },
+  "skills": [
+    { "id": "xingpao-bubble", "name": "月光泡泡", "element": "dew", "category": "attack", "power": 11, "cooldown": 0, "description": "吐出一颗圆亮的月光小泡泡，随时都能使用。" },
+    { "id": "xingpao-beam", "name": "灯珠光波", "element": "dew", "category": "attack", "power": 23, "cooldown": 1, "description": "头顶的星泡灯亮起来，送出一束柔柔的水光，需要休息 1 回合。" },
+    { "id": "xingpao-glow", "name": "星灯轻游", "element": "dew", "category": "status", "power": 0, "cooldown": 2, "description": "让星泡灯照着水面，自己的速度提高 1 级（3 回合）。", "effect": { "kind": "buff", "target": "self", "stat": "spd", "stages": 1, "turns": 3 } },
+    { "id": "xingpao-heal", "name": "泡影回露", "element": "dew", "category": "status", "power": 0, "cooldown": 3, "description": "裹进一颗清凉的水泡里歇一歇，恢复自己最大生命的 24%。", "effect": { "kind": "heal", "target": "self", "healRatio": 0.24 } }
+  ],
+  "spawn": { "habitat": ["lakeside", "forest"], "weight": 7, "levelRange": [2, 3] },
+  "intro": "咕噜咕噜～我是星泡鱼，看我头顶的小月亮灯亮不亮！",
+  "captureLine": "星泡鱼吐出一颗亮晶晶的泡泡，轻轻飘到你面前。",
+  "faintLine": "星泡鱼的星泡灯暗了一点，慢慢摆着尾巴沉进水草里打盹。",
+  "modelingNote": "圆形灯笼鱼身+发光顶触角星泡+大扇叉尾+背鳍与侧胸鳍+上升气泡+暖色灯腹；少见，湖边与林间水洼，攻速均衡会回复。"
+}

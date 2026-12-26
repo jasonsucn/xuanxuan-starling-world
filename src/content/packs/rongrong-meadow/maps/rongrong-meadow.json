@@ -1,0 +1,29 @@
+{
+  "id": "rongrong-meadow",
+  "name": "绒绒草原",
+  "packId": "rongrong-meadow",
+  "size": [1440, 270],
+  "viewSize": [480, 270],
+  "start": { "x": 138, "offsetY": 0 },
+  "pathKeys": [[0, 214], [180, 218], [340, 224], [480, 224], [610, 228], [760, 230], [880, 228], [1000, 228], [1120, 232], [1240, 234], [1360, 229], [1440, 224]],
+  "walk": { "xMin": 44, "xMax": 1392, "offsetMin": -13, "offsetMax": 15 },
+  "regions": [
+    { "id": "morning-trail", "index": 0, "name": "晨露花径", "kicker": "星芽世界 · 绒绒草原", "chapter": "第一章", "xMin": 0, "xMax": 480, "subtitle": "露水还挂在花瓣上，风铃雀在前面等你", "objective": "露露蜗在花径上等你，去和她打个招呼吧", "musicTheme": "meadow" },
+    { "id": "windmill-town", "index": 1, "name": "风车镇入口", "kicker": "星芽世界 · 绒绒草原", "chapter": "第一章", "xMin": 480, "xMax": 980, "subtitle": "风车转呀转，石桥下的溪水叮咚作响", "objective": "风车下住着铃铃兔，和她打个招呼吧", "musicTheme": "meadow" },
+    { "id": "star-terrace", "index": 2, "name": "星塔远眺", "kicker": "星芽世界 · 绒绒草原", "chapter": "第一章", "xMin": 980, "xMax": 1440, "subtitle": "古老的星辉在石台上醒来", "objective": "星塔旁有星灯鸮，去认识新的朋友吧", "musicTheme": "startower" }
+  ],
+  "interactables": [
+    { "id": "lulu-meadow", "kind": "wild", "spiritId": "lulu", "x": 286, "yOffset": 3, "radius": 46, "nearLabel": "和露露蜗打个招呼", "farLabel": "去找露露蜗", "friendLabel": "再和露露蜗玩一次", "bubbleName": "露露蜗", "bubble": "咕叽～要一起玩吗？", "friendBubble": "咕叽～又见面啦！", "bubbleHeight": 42, "rarity": "first-friend" },
+    { "id": "star-stele", "kind": "landmark", "x": 192, "radius": 28, "nearLabel": "摸一摸星纹石碑", "bubbleName": "星纹石碑", "bubble": "去和露露蜗认识一下吧！", "bubbleHeight": 36, "message": "星纹石碑暖暖的，星纹在掌心轻轻发亮：去认识一位新朋友吧！" },
+    { "id": "windbell-sign", "kind": "landmark", "x": 332, "radius": 24, "nearLabel": "听听风铃路牌", "bubbleName": "风铃路牌", "bubble": "风车镇的钟楼就在前面～", "bubbleHeight": 38, "message": "风铃路牌上写着：前面是风车镇入口，钟楼上的风铃正在唱歌。" },
+    { "id": "lingling-windmill", "kind": "wild", "spiritId": "lingling-rabbit", "x": 700, "yOffset": 3, "radius": 46, "nearLabel": "和铃铃兔打个招呼", "farLabel": "去找铃铃兔", "friendLabel": "再和铃铃兔玩一次", "bubbleName": "铃铃兔", "bubble": "蹦蹦～要一起玩吗？", "friendBubble": "叮铃铃～又见面啦！", "bubbleHeight": 44, "rarity": "second-friend" },
+    { "id": "starlamp-startower", "kind": "wild", "spiritId": "starlamp-owl", "x": 1080, "yOffset": 2, "radius": 48, "nearLabel": "和星灯鸮打个招呼", "farLabel": "去找星灯鸮", "friendLabel": "再和星灯鸮玩一次", "bubbleName": "星灯鸮", "bubble": "咕咕～要一起看星星吗？", "friendBubble": "咕咕～星灯一直为你亮着！", "bubbleHeight": 46, "rarity": "third-friend" },
+    { "id": "star-dais", "kind": "landmark", "x": 1210, "radius": 36, "nearLabel": "摸一摸星辉石台", "bubbleName": "星辉石台", "bubble": "许个愿吧，星辉会听见的。", "bubbleHeight": 38, "message": "星辉石台亮起了温柔的光。等认识更多星灵朋友，星愿一定会闪闪发亮！" }
+  ],
+  "wildSpiritSpawns": [
+    { "id": "lulu-meadow", "spiritId": "lulu", "x": 286, "yOffset": 3 },
+    { "id": "lingling-windmill", "spiritId": "lingling-rabbit", "x": 700, "yOffset": 3 },
+    { "id": "starlamp-startower", "spiritId": "starlamp-owl", "x": 1080, "yOffset": 2 }
+  ],
+  "ambient": { "petals": 22, "motes": 34, "butterflies": 5, "windmill": true, "starMotes": true }
+}

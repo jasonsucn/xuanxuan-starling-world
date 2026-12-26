@@ -1,0 +1,22 @@
+{
+  "id": "windbell-sparrow",
+  "no": 10,
+  "name": "风铃雀",
+  "title": "风铃星灵",
+  "rarity": "uncommon",
+  "element": "star",
+  "model": "windbell-sparrow",
+  "description": "天蓝色的圆身小鸟，三缕上扫的冠羽，橘金色的小尖喙，尾羽上挂着一颗黄铜小铃。飞起来时叮铃叮铃，像一阵会唱歌的风，最喜欢在星原野的花丛和星露林的枝头间穿梭。",
+  "baseStats": { "hp": 46, "atk": 12, "def": 9, "spd": 16 },
+  "skills": [
+    { "id": "windbell-peck", "name": "铃羽轻拍", "element": "star", "category": "attack", "power": 10, "cooldown": 0, "description": "用柔软的羽尖轻轻拍一下，随时都能使用。" },
+    { "id": "windbell-breeze", "name": "清风铃声", "element": "star", "category": "attack", "power": 21, "cooldown": 1, "description": "清脆的尾铃带来一阵星光清风，需要休息 1 回合。" },
+    { "id": "windbell-chime", "name": "叮铃轻舞", "element": "star", "category": "status", "power": 0, "cooldown": 2, "description": "尾铃叮铃一响，自己的速度提高 1 级（3 回合）。", "effect": { "kind": "buff", "target": "self", "stat": "spd", "stages": 1, "turns": 3 } },
+    { "id": "windbell-lullaby", "name": "风铃小调", "element": "star", "category": "status", "power": 0, "cooldown": 3, "description": "轻轻唱起叮铃小调，对手的攻击降低 1 级（3 回合）。", "effect": { "kind": "debuff", "target": "foe", "stat": "atk", "stages": 1, "turns": 3 } }
+  ],
+  "spawn": { "habitat": ["meadow", "forest"], "weight": 9, "levelRange": [1, 2] },
+  "intro": "叮铃叮铃～我是风铃雀，一起迎着风出发吧！",
+  "captureLine": "风铃雀落在你的肩头，尾羽上的黄铜小铃轻轻响了一声。",
+  "faintLine": "风铃雀收起翅膀，把小铃藏在尾羽里，安静地打了个盹。",
+  "modelingNote": "复用归档 sparrow-v2 侧视鸟形：独立头部+双瓣橘喙+白眼圈+三缕后掠冠羽+分层飞羽翼+分叉尾羽与黄铜尾铃；少见，原野与森林，高速。"
+}

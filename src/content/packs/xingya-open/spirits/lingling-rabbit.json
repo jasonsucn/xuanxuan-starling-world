@@ -1,0 +1,22 @@
+{
+  "id": "lingling-rabbit",
+  "no": 3,
+  "name": "铃铃兔",
+  "title": "铃花星灵",
+  "rarity": "uncommon",
+  "element": "leaf",
+  "model": "lingling-rabbit",
+  "description": "耳朵像两片铃兰叶子的绒白小兔，圆滚滚的尾巴像一团棉花。脖子上系着露水青的丝带，金色小铃和耳边的铃铛花一摇，就会响起春天的声音。",
+  "baseStats": { "hp": 48, "atk": 13, "def": 9, "spd": 14 },
+  "skills": [
+    { "id": "rabbit-kick", "name": "青草踢", "element": "leaf", "category": "attack", "power": 11, "cooldown": 0, "description": "用有力的后腿轻轻一踢，随时都能使用。" },
+    { "id": "rabbit-leap", "name": "跃兔冲击", "element": "leaf", "category": "attack", "power": 23, "cooldown": 1, "description": "蹦得高高的再落下来，需要休息 1 回合。" },
+    { "id": "rabbit-bell", "name": "铃花摇铃", "element": "leaf", "category": "status", "power": 0, "cooldown": 2, "description": "摇响耳边的小铃花，自己的攻击提高 1 级（3 回合）。", "effect": { "kind": "buff", "target": "self", "stat": "atk", "stages": 1, "turns": 3 } },
+    { "id": "rabbit-clover", "name": "三叶回春", "element": "leaf", "category": "status", "power": 0, "cooldown": 3, "description": "嚼一片三叶草，恢复自己最大生命的 22%。", "effect": { "kind": "heal", "target": "self", "healRatio": 0.22 } }
+  ],
+  "spawn": { "habitat": ["meadow", "forest"], "weight": 11, "levelRange": [2, 3] },
+  "intro": "蹦蹦～我是铃铃兔！叮铃铃，你听见我的铃铛花了吗？",
+  "captureLine": "铃铃兔把一朵铃铛花别在你的衣角上。",
+  "faintLine": "铃铃兔的长耳朵垂了下来，抱着铃铛花喘口气。",
+  "modelingNote": "长耳粉内耳+圆棉尾+门牙+长后足+耳边铃花；少见，常见于原野与森林边缘，速度快。"
+}

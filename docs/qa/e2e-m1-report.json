@@ -1,0 +1,109 @@
+{
+  "base": "http://127.0.0.1:4173/",
+  "suite": "M1 first increment",
+  "startedAt": "2026-12-24T13:23:27.093Z",
+  "tests": [
+    {
+      "name": "barrier: unbefriended Lulu stops the hero beside her (heroX=250)",
+      "ok": true
+    },
+    {
+      "name": "desktop battle with 露露蜗 → new friend, wish 1/3",
+      "ok": true,
+      "spiritId": "lulu",
+      "wish": 1,
+      "vitality": 0
+    },
+    {
+      "name": "walking: second region reached, rabbit barrier at 663, world bubble/CTA update",
+      "ok": true,
+      "heroX": 663,
+      "objective": "风车下住着铃铃兔，和她打个招呼吧"
+    },
+    {
+      "name": "desktop battle with 铃铃兔 → new friend, wish 2/3",
+      "ok": true,
+      "spiritId": "lingling-rabbit",
+      "wish": 2,
+      "vitality": 0
+    },
+    {
+      "name": "walking: third region reached, owl barrier at 1036, world bubble/CTA update",
+      "ok": true,
+      "heroX": 1036,
+      "objective": "星塔旁有星灯鸮，去认识新的朋友吧"
+    },
+    {
+      "name": "desktop battle with 星灯鸮 → new friend, wish 3/3",
+      "ok": true,
+      "spiritId": "starlamp-owl",
+      "wish": 3,
+      "vitality": 0
+    },
+    {
+      "name": "full chapter: three distinct friends, wish 3/3, all in progress.spirits",
+      "ok": true,
+      "heroX": 1036
+    },
+    {
+      "name": "spirit codex is data-driven: three wild friends shown as 好朋友",
+      "ok": true
+    },
+    {
+      "name": "reload → 继续星旅 restores location, all three friends, wish 3/3 and CTA",
+      "ok": true,
+      "heroX": 1036
+    },
+    {
+      "name": "desktop M1 chapter suite: zero page/console errors",
+      "ok": true
+    },
+    {
+      "name": "legacy v1 save imported through the parent centre migrates to schema v2 / progress.spirits and keeps playing",
+      "ok": true,
+      "heroX": 420,
+      "wish": 1
+    },
+    {
+      "name": "legacy migration suite: zero page/console errors",
+      "ok": true
+    },
+    {
+      "name": "portrait 390×844: rabbit HUD/quiz/options ≥44px and no overflow; battle → friendship → wish 1/3 → CTA",
+      "ok": true,
+      "bounds": [
+        [
+          12,
+          399,
+          85,
+          66
+        ],
+        [
+          106,
+          399,
+          85,
+          66
+        ],
+        [
+          200,
+          399,
+          85,
+          66
+        ],
+        [
+          293,
+          399,
+          85,
+          66
+        ]
+      ]
+    },
+    {
+      "name": "portrait rabbit suite: zero page/console errors",
+      "ok": true
+    }
+  ],
+  "errors": [],
+  "endedAt": "2026-12-24T13:24:27.614Z",
+  "ok": true
+}

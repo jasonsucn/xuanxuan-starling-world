@@ -1,0 +1,21 @@
+{
+  "id": "lulu",
+  "no": 2,
+  "name": "露露蜗",
+  "title": "露水星灵",
+  "rarity": "common",
+  "element": "dew",
+  "model": "lulu",
+  "description": "背着大露珠螺旋壳的小星灵，慢悠悠、软乎乎。它最喜欢在沾着晨露的草地上散步，也爱在镜月湖的岸边喝水。",
+  "baseStats": { "hp": 48, "atk": 10, "def": 12, "spd": 8 },
+  "skills": [
+    { "id": "lulu-drop", "name": "水珠弹", "element": "dew", "category": "attack", "power": 11, "cooldown": 0, "description": "弹出一颗圆滚滚的小水珠，随时都能使用。" },
+    { "id": "lulu-bubble", "name": "螺旋水泡", "element": "dew", "category": "attack", "power": 21, "cooldown": 1, "description": "转着壳吐出一个大水泡，需要休息 1 回合。" },
+    { "id": "lulu-shell", "name": "硬壳守护", "element": "dew", "category": "status", "power": 0, "cooldown": 2, "description": "把露珠壳擦得亮亮的，自己的防御提高 1 级（3 回合）。", "effect": { "kind": "buff", "target": "self", "stat": "def", "stages": 1, "turns": 3 } }
+  ],
+  "spawn": { "habitat": ["meadow", "lakeside"], "weight": 34, "levelRange": [1, 2] },
+  "intro": "咕叽咕叽～我是露露蜗，要和我做朋友吗？",
+  "captureLine": "露露蜗慢慢探出头，把壳上的星花送给了你。",
+  "faintLine": "露露蜗缩进壳里，咕叽咕叽地睡着了。",
+  "modelingNote": "蓝色螺旋壳+绿色软体+叶触角；常见，常见于原野与湖边，水属性克制火属性。"
+}

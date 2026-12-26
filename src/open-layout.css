@@ -1,0 +1,188 @@
+/* V2: UI owns real layout tracks. No control panel or HUD is laid over actor pixels. */
+#app:not([data-screen="title"]) #stage { width: 100vw; height: 100dvh; max-height: none; aspect-ratio: auto; min-height: 0; display: grid; }
+#app[data-screen="explore"] #stage { grid-template-columns: minmax(0, 1fr); grid-template-rows: 84px minmax(0, 1fr) 112px; }
+#app[data-screen="explore"] #hud-explore { position: relative; inset: auto; grid-row: 1; display: flex; align-items: center; gap: 14px; padding: 6px 12px; background: #081e27; border-bottom: 1px solid #8b6c3d; }
+#app[data-screen="explore"] #viewport { position: relative; inset: auto; grid-row: 2; width: 100%; height: 100%; min-height: 0; aspect-ratio: auto; border: 0; }
+#app[data-screen="explore"] #game-host { position: absolute; inset: 0; transform: none; }
+#app[data-screen="explore"] #deck { position: relative; inset: auto; grid-row: 3; min-height: 0; display: block; overflow: hidden; background: #081e27; border-top: 1px solid #8b6c3d; }
+#app[data-screen="explore"] #explore-deck { position: relative; inset: auto; display: flex; align-items: center; justify-content: center; gap: 24px; width: 100%; height: 100%; padding: 10px 16px; }
+#app[data-screen="explore"] #hud-explore .world-card { position: relative; inset: auto; width: 340px; min-width: 0; max-width: none; padding: 6px 10px; gap: 10px; border-width: 1px; box-shadow: none; }
+#app[data-screen="explore"] #hud-explore .loc-kicker { font-size: 10px; }
+#app[data-screen="explore"] #hud-explore .world-name { font-size: 22px; }
+#app[data-screen="explore"] #hud-explore .world-name-row { gap: 6px; margin-top: 1px; }
+#app[data-screen="explore"] #hud-explore .world-tag { font-size: 10px; padding: 1px 5px; }
+#app[data-screen="explore"] #hud-explore .world-sub { font-size: 11px; margin-top: 2px; max-width: 210px; }
+#app[data-screen="explore"] #hud-explore .day-clock { width: 83px; padding-left: 8px; }
+#app[data-screen="explore"] #hud-explore .day-main { font-size: 10px; gap: 2px; }
+#app[data-screen="explore"] #hud-explore .day-icon { font-size: 16px; }
+#app[data-screen="explore"] #hud-explore .day-timer { font-size: 23px; margin-top: 1px; }
+#app[data-screen="explore"] #hud-explore .day-bar { height: 4px; margin-top: 2px; }
+#app[data-screen="explore"] #hud-explore .partner-chip { position: relative; inset: auto; display: flex; max-width: 230px; padding: 5px 9px; gap: 7px; border-width: 1px; box-shadow: none; }
+#app[data-screen="explore"] #hud-explore .partner-avatar { width: 38px; height: 38px; }
+#app[data-screen="explore"] #hud-explore .partner-cap { font-size: 10px; }
+#app[data-screen="explore"] #hud-explore .partner-info strong { font-size: 17px; }
+#app[data-screen="explore"] #hud-explore .partner-info span:last-child { font-size: 11px; }
+#app[data-screen="explore"] #hud-explore .hud-tr { position: relative; inset: auto; margin-left: auto; gap: 7px; }
+#app:not([data-screen="title"]) .pixel-round-btn { width: 44px; height: 44px; min-width: 44px; min-height: 44px; }
+#app:not([data-screen="title"]) .pixel-round-btn img { width: 25px; height: 25px; }
+#app:not([data-screen="title"]) .pause-glyph { width: 15px; height: 20px; }
+#app #bubble, #app #portraitInfo { display: none !important; }
+#app[data-screen="explore"] #explore-deck .cta-wrap { position: relative; inset: auto; transform: none; width: min(480px, 58%); max-width: none; gap: 7px; }
+#app[data-screen="explore"] #explore-deck .pixel-cta { width: 100%; max-width: none; min-width: 0; height: 56px; padding: 0 18px; font-size: 24px; letter-spacing: .03em; line-height: 1.15; white-space: normal; }
+#app[data-screen="explore"] #explore-deck .explore-hint { font-size: 12px; white-space: normal; max-width: none; }
+#app[data-screen="explore"] #explore-deck .dock-buttons { position: relative; inset: auto; gap: 12px; }
+#app[data-screen="explore"] #explore-deck .dock-btn { display: flex; flex-direction: row; align-items: center; gap: 7px; padding: 8px 15px; background: #123841; border: 1px solid #759e94; font-size: 16px; min-height: 50px; letter-spacing: .04em; }
+#app[data-screen="explore"] #explore-deck .dock-ico { width: 28px; height: 28px; background: none; box-shadow: none; border: 0; }
+#app[data-screen="explore"] #explore-deck .dock-ico img { width: 25px; height: 25px; }
+
+/* Landscape: stage and commands are siblings; even very tall quizzes cannot cover the stage. */
+#app[data-screen="battle"] #stage { grid-template-columns: minmax(0, 1fr) clamp(320px, 34vw, 480px); grid-template-rows: 92px minmax(0, 1fr); }
+#app[data-screen="battle"] #hud-battle { position: relative; inset: auto; grid-column: 1; grid-row: 1; display: grid; grid-template-columns: minmax(0, 1fr) 44px minmax(0, 1fr); gap: 8px; align-items: center; padding: 6px 8px; background: #081e27; border-bottom: 1px solid #8b6c3d; }
+#app[data-screen="battle"] #hud-battle .battle-card { position: relative; inset: auto; width: auto; min-width: 0; padding: 6px 8px; border-width: 1px; box-shadow: none; }
+#app[data-screen="battle"] #hud-battle .foe-card { grid-column: 1; grid-row: 1; }
+#app[data-screen="battle"] #hud-battle .ally-card { grid-column: 3; grid-row: 1; }
+#app[data-screen="battle"] #hud-battle .hud-tr { position: relative; inset: auto; transform: none; grid-column: 2; grid-row: 1; gap: 0; }
+#app[data-screen="battle"] #battleRoundChip { display: none; }
+#app[data-screen="battle"] #hud-battle .bc-head { font-size: 10px; gap: 4px; }
+#app[data-screen="battle"] #hud-battle .bc-rarity { font-size: 10px; padding: 1px 4px; }
+#app[data-screen="battle"] #hud-battle .bc-level { font-size: 12px; }
+#app[data-screen="battle"] #hud-battle .bc-name-row { gap: 5px; margin-top: 2px; }
+#app[data-screen="battle"] #hud-battle .bc-name { font-size: 19px; letter-spacing: .03em; }
+#app[data-screen="battle"] #hud-battle .bc-xp { font-size: 10px; }
+#app[data-screen="battle"] #hud-battle .element-badge { min-width: 20px; height: 20px; font-size: 12px; }
+#app[data-screen="battle"] #hud-battle .hp-row { margin-top: 3px; gap: 5px; }
+#app[data-screen="battle"] #hud-battle .hp-bar { height: 8px; border-width: 1px; }
+#app[data-screen="battle"] #hud-battle .hp-text { font-size: 11px; }
+#app[data-screen="battle"] #hud-battle .status-chips { margin-top: 2px; min-height: 0; gap: 3px; }
+#app[data-screen="battle"] #hud-battle .status-chip { font-size: 9px; padding: 1px 3px; }
+#app[data-screen="battle"] #viewport { position: relative; inset: auto; grid-column: 1; grid-row: 2; display: flex; align-items: center; justify-content: center; min-width: 0; min-height: 0; width: 100%; height: 100%; aspect-ratio: auto; border: 0; }
+#app[data-screen="battle"] #game-host { position: relative; inset: auto; transform: none; flex: none; }
+#app[data-screen="battle"] #deck { position: relative; inset: auto; grid-column: 2; grid-row: 1 / 3; display: flex; min-width: 0; min-height: 0; overflow: hidden; border-left: 2px solid #9a7945; background: #0a2630; pointer-events: auto; }
+#app[data-screen="battle"] #battle-panel { position: relative; inset: auto; transform: none; width: 100%; height: 100%; max-width: none; max-height: none; min-height: 0; padding: 16px; border: 0; box-shadow: none; overflow-y: auto; overflow-x: hidden; --u: 2px; }
+#app[data-screen="battle"] .battle-topline { gap: 7px; }
+#app[data-screen="battle"] .bt-round, .bt-mode { font-size: 12px; font-weight: 800; padding: 3px 7px; background: #173b42; border: 1px solid #7b754b; color: var(--gold-pale); }
+#app[data-screen="battle"] .bt-hint { flex-basis: 100%; font-size: 18px; }
+#app[data-screen="battle"] .bt-type-hint { display: block; margin: 0; font-size: 11px; white-space: normal; }
+#app[data-screen="battle"] .battle-log { display: flex; flex-direction: column; align-items: stretch; gap: 4px; min-height: 45px; margin: 10px 0; font-size: 12px; line-height: 1.4; }
+#app[data-screen="battle"] .skill-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 12px; }
+#app[data-screen="battle"] #battle-panel .skill-btn { padding: 10px; min-height: 116px; border: 2px solid var(--skill-color); border-left-width: 5px; background: linear-gradient(145deg, var(--skill-dark), #091e29); box-shadow: inset 0 0 0 1px #ffffff18, 0 3px 0 #030f15; }
+#app[data-screen="battle"] #battle-panel .skill-btn:disabled { opacity: .65; filter: saturate(.5); }
+#app[data-screen="battle"] #battle-panel .skill-head { gap: 5px; flex-wrap: wrap; }
+#app[data-screen="battle"] #battle-panel .skill-name { font-size: 19px; letter-spacing: 0; white-space: normal; flex-basis: 100%; }
+#app[data-screen="battle"] #battle-panel .skill-head .element-badge { min-width: 20px; height: 20px; font-size: 12px; }
+#app[data-screen="battle"] #battle-panel .skill-cd { margin: 0; font-size: 10px; }
+#app[data-screen="battle"] #battle-panel .skill-meta { font-size: 11px; margin-top: 4px; }
+#app[data-screen="battle"] #battle-panel .skill-desc { display: block; font-size: 11px; line-height: 1.45; margin-top: 4px; }
+.skill-learning { font-size: 10px; margin-top: 6px; color: #f2ecda; }
+[data-skill-type="attack"] { --skill-color: #ffa18b; --skill-dark: #542b32; }
+[data-skill-type="defense"] { --skill-color: #8bcaff; --skill-dark: #183e61; }
+[data-skill-type="buff"] { --skill-color: #ffe180; --skill-dark: #514423; }
+[data-skill-type="heal"] { --skill-color: #92edb2; --skill-dark: #174c3c; }
+[data-skill-type="debuff"] { --skill-color: #d3afff; --skill-dark: #42305e; }
+.skill-type-badge { display: inline-block; flex: none; color: var(--skill-color); border: 1px solid var(--skill-color); background: var(--skill-dark); padding: 1px 5px; font-size: 11px; line-height: 17px; font-weight: 800; white-space: nowrap; }
+.codex-skill[data-skill-type] { border-left: 3px solid var(--skill-color); background: linear-gradient(100deg, var(--skill-dark), #061920 48%); }
+.partner-skill { display: inline-flex; align-items: center; gap: 4px; margin: 3px 4px 0 0; color: var(--skill-color); }
+/* Fieldsets are vertical form groups, never the generic space-between flex row. */
+.modal-panel fieldset.field-row { display: block; width: 100%; min-width: 0; margin: 14px 0; padding: 10px 16px 12px; }
+.modal-panel fieldset.field-row > legend { width: 100%; max-width: 100%; padding: 0 4px; white-space: normal; }
+.modal-panel fieldset.field-row > .field-inline { min-width: 0; flex-wrap: wrap; gap: 10px 18px; }
+.modal-panel .mode-setting { display: flex; align-items: flex-start; gap: 8px; width: 100%; min-width: 0; min-height: 44px; margin: 10px 0; padding: 5px 0; line-height: 1.6; white-space: normal; }
+.modal-panel .mode-setting > input[type="radio"] { flex: 0 0 18px; width: 18px; height: 18px; margin: 4px 0 0; }
+.modal-panel .mode-setting-text { display: block; flex: 1; min-width: 0; overflow-wrap: break-word; }
+.modal-panel fieldset.field-row > .f-help { max-width: 100%; margin-bottom: 0; }
+.quiz-heading { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
+.quiz-heading h2, .invite-prompt h2 { font-size: 22px; color: var(--gold-pale); line-height: 1.4; margin: 12px 0; }
+.quiz-heading .px-btn { flex: none; font-size: 13px !important; padding: 5px 8px !important; }
+.quiz-rule, .invite-prompt p { font-size: 14px; line-height: 1.7; color: #d5eae3; }
+.quiz-equation { margin: 18px 0; text-align: center; color: #40301c; background: #fff3d5; border: 3px solid #c99b54; padding: 12px 8px; font: 900 clamp(30px, 4vw, 44px)/1.2 Consolas, monospace; }
+.quiz-options { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.quiz-option { min-height: 64px; min-width: 44px; font-size: 32px; font-weight: 900; color: #fff4d4; background: #1b4b55; border: 2px solid #dfb86c; box-shadow: inset 0 0 0 2px #0d3039, 0 3px 0 #030f15; cursor: pointer; }
+.quiz-option:hover { background: #29606a; }
+.quiz-option:disabled { opacity: .65; }
+.quiz-feedback { min-height: 54px; margin: 16px 0; font-size: 14px; line-height: 1.7; }
+.quiz-feedback.gentle { color: #ffe7ab; }
+.quiz-feedback.correct { color: #bbffc6; background: #164232; padding: 10px; }
+#app[data-screen="battle"] #battle-panel .battle-result { flex-direction: column; align-items: stretch; gap: 16px; padding: 8px 0; }
+#app[data-screen="battle"] #battle-panel .result-art { width: 80px; height: 80px; align-self: flex-start; }
+#app[data-screen="battle"] #battle-panel .result-title { font-size: 28px; }
+#app[data-screen="battle"] #battle-panel .result-desc { font-size: 14px; }
+#app[data-screen="battle"] #battle-panel .result-kicker { font-size: 12px; }
+#app[data-screen="battle"] #battle-panel .result-actions { display: flex; flex-direction: column; gap: 12px; margin-top: 18px; }
+#app[data-screen="battle"] #battle-panel .px-btn { min-width: 44px; min-height: 44px; white-space: normal; font-size: 16px; padding: 10px 12px; }
+#app:not([data-screen="title"]) .toast-root { top: auto; bottom: 12px; max-width: 90%; pointer-events: none; }
+#app:not([data-screen="title"]) .toast-root .toast:not(:last-child) { display: none; }
+
+@media (max-width: 1050px) and (orientation: landscape) {
+  #app[data-screen="battle"] #stage { grid-template-columns: minmax(0, 1fr) 330px; grid-template-rows: 82px minmax(0, 1fr); }
+  #app[data-screen="battle"] #battle-panel { padding: 12px; }
+  #app[data-screen="battle"] #hud-battle .bc-role, #app[data-screen="battle"] #hud-battle .bc-xp { display: none; }
+  #app[data-screen="battle"] #hud-battle .bc-name { font-size: 17px; }
+  #app[data-screen="battle"] #battle-panel .skill-desc { display: none; }
+  #app[data-screen="battle"] #battle-panel .skill-btn { min-height: 104px; }
+  #app[data-screen="explore"] #stage { grid-template-rows: 76px minmax(0, 1fr) 94px; }
+  #app[data-screen="explore"] #hud-explore .world-sub { display: none; }
+}
+@media (orientation: portrait) {
+  #app[data-screen="battle"] #stage { grid-template-columns: minmax(0, 1fr); grid-template-rows: 84px auto minmax(0, 1fr); }
+  #app[data-screen="battle"] #hud-battle { grid-column: 1; grid-row: 1; gap: 5px; padding: 5px; }
+  #app[data-screen="battle"] #hud-battle .battle-card { padding: 5px; }
+  #app[data-screen="battle"] #hud-battle .bc-name { font-size: 16px; }
+  #app[data-screen="battle"] #hud-battle .bc-role, #app[data-screen="battle"] #hud-battle .bc-xp { display: none; }
+  #app[data-screen="battle"] #hud-battle .bc-rarity { font-size: 9px; padding: 1px 2px; }
+  #app[data-screen="battle"] #viewport { grid-column: 1; grid-row: 2; width: 100%; height: auto; aspect-ratio: 16 / 9; }
+  #app[data-screen="battle"] #deck { grid-column: 1; grid-row: 3; border-left: 0; border-top: 2px solid #9a7945; }
+  #app[data-screen="battle"] #battle-panel { padding: 12px; }
+  #app[data-screen="battle"] .bt-hint { font-size: 16px; }
+  #app[data-screen="battle"] #battle-panel .skill-btn { padding: 8px; }
+  #app[data-screen="battle"] #battle-panel .skill-name { font-size: 19px; }
+  #app[data-screen="battle"] #battle-panel .result-actions { flex-direction: row; flex-wrap: wrap; }
+  #app[data-screen="explore"] #stage { grid-template-rows: 74px minmax(0, 1fr) 174px; }
+  #app[data-screen="explore"] #hud-explore { gap: 6px; padding: 5px 6px; }
+  #app[data-screen="explore"] #hud-explore .world-card { flex: 1; width: auto; max-width: none; padding: 5px 7px; gap: 5px; }
+  #app[data-screen="explore"] #hud-explore .world-name { font-size: 20px; }
+  #app[data-screen="explore"] #hud-explore .loc-kicker, #app[data-screen="explore"] #hud-explore .world-tag, #app[data-screen="explore"] #hud-explore .world-sub, #app[data-screen="explore"] #hud-explore .partner-chip { display: none; }
+  #app[data-screen="explore"] #hud-explore .day-clock { width: 82px; }
+  #app[data-screen="explore"] #explore-deck { display: flex; flex-direction: column; gap: 12px; padding: 12px 16px; }
+  #app[data-screen="explore"] #explore-deck .cta-wrap { width: 100%; gap: 7px; }
+  #app[data-screen="explore"] #explore-deck .pixel-cta { height: 52px; font-size: 23px; }
+  #app[data-screen="explore"] #explore-deck .dock-buttons { width: 100%; justify-content: center; gap: 14px; }
+  #app[data-screen="explore"] #explore-deck .dock-btn { flex: 1; min-width: 0; justify-content: center; max-width: 180px; font-size: 14px; min-height: 44px; padding: 5px 4px; gap: 3px; letter-spacing: 0; white-space: nowrap; }
+  #app[data-screen="explore"] #explore-deck .dock-buttons { gap: 7px; }
+  #app[data-screen="explore"] #explore-deck .dock-ico { flex: none; width: 23px; }
+}
+
+/* V3 wide-landscape exploration: two light toolbars, not tall letterbox panels.
+ * Keep this after the old compact rule; battle and portrait tracks are untouched. */
+@media (orientation: landscape) and (max-width: 1050px), (orientation: landscape) and (min-aspect-ratio: 19/10) {
+  #app[data-screen="explore"] #stage { grid-template-rows: 50px minmax(0, 1fr) 58px; }
+  #app[data-screen="explore"] #hud-explore { gap: 18px; padding: 2px 12px 3px; background: linear-gradient(110deg, #205359, #173f49 60%, #143740); border-bottom: 1px solid #b9a56c80; box-shadow: inset 0 1px 0 #b2e2d51a; }
+  #app[data-screen="explore"] #hud-explore .world-card { flex: 0 1 auto; width: auto; padding: 0; gap: 16px; border: 0; background: none; box-shadow: none; }
+  #app[data-screen="explore"] #hud-explore .loc-kicker,
+  #app[data-screen="explore"] #hud-explore .world-tag,
+  #app[data-screen="explore"] #hud-explore .world-sub,
+  #app[data-screen="explore"] #hud-explore .day-bar,
+  #app[data-screen="explore"] #hud-explore .partner-cap { display: none; }
+  #app[data-screen="explore"] #hud-explore .world-name-row { margin: 0; }
+  #app[data-screen="explore"] #hud-explore .world-name { font-size: 21px; line-height: 1.2; letter-spacing: .04em; text-shadow: 0 1px 0 #0a2a32; }
+  #app[data-screen="explore"] #hud-explore .day-clock { flex-direction: row; align-items: center; gap: 9px; width: auto; padding-left: 14px; border-left: 1px solid #b2d8cc50; }
+  #app[data-screen="explore"] #hud-explore .day-main { gap: 4px; font-size: 12px; }
+  #app[data-screen="explore"] #hud-explore .day-icon { font-size: 17px; }
+  #app[data-screen="explore"] #hud-explore .day-number { margin-left: 2px; }
+  #app[data-screen="explore"] #hud-explore .day-timer { margin: 0; font-size: 21px; line-height: 1.2; }
+  #app[data-screen="explore"] #hud-explore .partner-chip { display: flex; flex: 0 1 auto; max-width: none; gap: 7px; padding: 0 0 0 16px; border: 0; border-left: 1px solid #b2d8cc50; background: none; box-shadow: none; }
+  #app[data-screen="explore"] #hud-explore .partner-avatar { width: 30px; height: 30px; border: 1px solid #a9cfbd80; background: #15384180; }
+  #app[data-screen="explore"] #hud-explore .partner-info { flex-direction: row; align-items: baseline; gap: 8px; line-height: 1.3; }
+  #app[data-screen="explore"] #hud-explore .partner-info strong { font-size: 16px; }
+  #app[data-screen="explore"] #hud-explore .partner-info span:last-child { font-size: 11px; color: #d4ebe0; }
+  #app[data-screen="explore"] #hud-explore .hud-tr { gap: 6px; }
+  #app[data-screen="explore"] #hud-explore .pixel-round-btn { width: 44px; height: 44px; padding: 0; border: 1px solid #b5c69c70; border-radius: 3px; background: #10343d80; box-shadow: inset 0 1px 0 #ffffff0d; }
+  #app[data-screen="explore"] #deck { background: linear-gradient(100deg, #1a4b52, #163e48 60%, #143640); border-top: 1px solid #baa36a80; box-shadow: inset 0 1px 0 #e7efd515; }
+  #app[data-screen="explore"] #explore-deck { gap: 22px; padding: 4px 12px 5px; }
+  #app[data-screen="explore"] #explore-deck .cta-wrap { flex: 0 1 auto; flex-direction: row; align-items: center; gap: 16px; width: auto; max-width: none; }
+  #app[data-screen="explore"] #explore-deck .pixel-cta { flex: none; width: 245px; height: 46px; min-height: 46px; min-width: 215px; padding: 0 16px; border: 2px solid #926338; font-size: 21px; line-height: 1.15; letter-spacing: .03em; white-space: nowrap; box-shadow: inset 0 2px 0 #fff6c4, inset 0 -2px 0 #c68b3b, 0 2px 0 #092b32; }
+  #app[data-screen="explore"] #explore-deck .explore-hint { flex: 0 1 auto; max-width: 150px; margin: 0; font-size: 12px; line-height: 1.5; text-align: left; color: #e1eee5; text-shadow: none; }
+  #app[data-screen="explore"] #explore-deck .dock-buttons { flex: none; gap: 8px; }
+  #app[data-screen="explore"] #explore-deck .dock-btn { min-width: 92px; height: 44px; min-height: 44px; padding: 5px 12px; gap: 7px; border: 1px solid #b5c69c80; border-radius: 4px; background: #2b626750; font-size: 16px; letter-spacing: .03em; text-shadow: 0 1px 0 #14313a; box-shadow: inset 0 1px 0 #ffffff0c; }
+  #app[data-screen="explore"] #explore-deck .dock-ico { width: 23px; height: 23px; }
+  #app[data-screen="explore"] #explore-deck .dock-ico img { width: 22px; height: 22px; }
+}

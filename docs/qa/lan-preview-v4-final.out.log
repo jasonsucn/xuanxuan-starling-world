@@ -1,0 +1,8 @@
+
+> xuanxuan-starling-world@0.3.0-open preview:lan D:\DeepSeek Harness WorkSpace\萱萱的妖精世界\game
+> vite preview --host 0.0.0.0 --port 4173
+
+  ➜  Local:   http://localhost:4173/
+  ➜  Network: http://100.64.0.2:4173/
+  ➜  Network: http://192.168.3.165:4173/
+ ELIFECYCLE  Command failed with exit code 4294967295.

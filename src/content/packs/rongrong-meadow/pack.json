@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "rongrong-meadow",
+  "name": "绒绒草原",
+  "version": "0.2.0-m1",
+  "engine": "^0.1.0",
+  "description": "M1 首章内容包（第一批）：三屏绒绒草原、露露蜗 / 铃铃兔 / 星灯鸮三位星愿朋友、24 道内置题；模型描述表驱动角色呈现。",
+  "maps": ["maps/rongrong-meadow.json"],
+  "spirits": ["spirits/lulu.json", "spirits/windbell-sparrow.json", "spirits/yaya.json", "spirits/lingling-rabbit.json", "spirits/starlamp-owl.json"],
+  "questionPacks": ["questions/builtin.json"],
+  "musicThemes": ["meadow", "friendship", "journey", "startower"],
+  "dependencies": []
+}

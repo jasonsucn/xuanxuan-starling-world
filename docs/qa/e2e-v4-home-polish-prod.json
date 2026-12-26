@@ -1,0 +1,66 @@
+{
+  "suite": "xingya-open-v3",
+  "base": "http://127.0.0.1:4189/",
+  "startedAt": "2026-12-25T04:01:51.357Z",
+  "tests": [
+    {
+      "name": "home v4 daytime: immediate safe arrival cancels route, faces down, saves position and preserves progression",
+      "ok": true,
+      "arrival": {
+        "x": 1136,
+        "y": 816
+      },
+      "elapsed": 640
+    },
+    {
+      "name": "906x405-dpr2 day: home hint is one readable unclipped line",
+      "ok": true,
+      "text": "按空格 / E 或点大按钮",
+      "lines": 1,
+      "width": 125.5,
+      "textWidth": 125.5,
+      "fits": true
+    },
+    {
+      "name": "home v4 arrival coordinates persist across reload",
+      "ok": true
+    },
+    {
+      "name": "906x405-dpr2 night after cancel: home hint is one readable unclipped line",
+      "ok": true,
+      "text": "按空格 / E 或点大按钮",
+      "lines": 1,
+      "width": 125.5,
+      "textWidth": 125.5,
+      "fits": true
+    },
+    {
+      "name": "home v4 night: arrives then confirms; cancel keeps night CTA and unchanged progression at home",
+      "ok": true
+    },
+    {
+      "name": "home v4 night: repeated home after cancel can confirm existing goodnight flow",
+      "ok": true
+    },
+    {
+      "name": "home-v4: zero runtime/console/HTTP/request errors",
+      "ok": true
+    }
+  ],
+  "errors": [],
+  "runtimeErrors": [],
+  "screenshots": [
+    "docs/screenshots/open-906x405-dpr2-home-v4.png",
+    "docs/screenshots/open-906x405-dpr2-home-night-confirm-v4.png",
+    "docs/screenshots/open-906x405-dpr2-home-night-after-cancel-v4.png"
+  ],
+  "explorationLayouts": [],
+  "offline": {
+    "requested": false,
+    "status": "not-run"
+  },
+  "endedAt": "2026-12-25T04:01:58.321Z",
+  "ok": true,
+  "passed": 7,
+  "failed": 0
+}

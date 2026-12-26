@@ -1,0 +1,26 @@
+{
+  "note": "All assets are generated at runtime from JavaScript pixel primitives (logical 1x pixels). No AI images are used.",
+  "logicalResolution": "480x270 world view (3 screens = 1440x270 panorama); display 3x nearest = 1440x810",
+  "tilePx": 16,
+  "sprites": {
+    "xuanxuanExplore": "30x38 per frame",
+    "yaya": "30x28",
+    "sparrow": "34x30",
+    "battleSnail": "82x68",
+    "battleHeroBack": "62x80",
+    "battleYaya": "50x46"
+  },
+  "files": [
+    "world-panorama-1440x270.png",
+    "spritesheet-1x.png",
+    "spritesheet-4x.png",
+    "spritesheet-meta.json",
+    "palette-world.json",
+    "palette-sprites.json",
+    "battle-bg-480x270.png",
+    "lulu-snail-idle-82x68.png",
+    "xuanxuan-back-battle-62x80.png",
+    "yaya-battle-50x46.png"
+  ],
+  "errors": []
+}

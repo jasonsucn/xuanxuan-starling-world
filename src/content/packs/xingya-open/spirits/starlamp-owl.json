@@ -1,0 +1,22 @@
+{
+  "id": "starlamp-owl",
+  "no": 4,
+  "name": "星灯鸮",
+  "title": "星灯星灵",
+  "rarity": "uncommon",
+  "element": "star",
+  "model": "starlamp-owl",
+  "description": "圆圆的脑袋上立着两簇羽毛耳尖，奶油色的面盘里嵌着一对金色大圆眼。短钩喙下挂着一盏会发光的星星小灯，最喜欢在星露林的树影里安静地看星星。",
+  "baseStats": { "hp": 54, "atk": 12, "def": 12, "spd": 10 },
+  "skills": [
+    { "id": "owl-glow", "name": "星灯微光", "element": "star", "category": "attack", "power": 11, "cooldown": 0, "description": "从小灯里洒下一束柔和的星辉，随时都能使用。" },
+    { "id": "owl-dive", "name": "星辉俯冲", "element": "star", "category": "attack", "power": 22, "cooldown": 1, "description": "张开翅膀滑翔下来，带着星辉轻轻一碰，需要休息 1 回合。" },
+    { "id": "owl-gaze", "name": "夜羽凝视", "element": "star", "category": "status", "power": 0, "cooldown": 2, "description": "用圆溜溜的大眼睛盯着对手，对手的攻击降低 1 级（3 回合）。", "effect": { "kind": "debuff", "target": "foe", "stat": "atk", "stages": 1, "turns": 3 } },
+    { "id": "owl-heal", "name": "月眠恢复", "element": "star", "category": "status", "power": 0, "cooldown": 3, "description": "抱着星灯打个短短的盹，恢复自己最大生命的 24%。", "effect": { "kind": "heal", "target": "self", "healRatio": 0.24 } }
+  ],
+  "spawn": { "habitat": ["forest"], "weight": 11, "levelRange": [2, 3] },
+  "intro": "咕咕～我是星灯鸮，我胸前的星灯亮不亮？",
+  "captureLine": "星灯鸮把星灯凑近你，暖暖的光照在你们脸上。",
+  "faintLine": "星灯鸮的圆眼睛眯成月牙，抱着星灯打起了小呼噜。",
+  "modelingNote": "圆头+短羽耳簇+金色大圆眼面盘+短钩喙+叠羽翼+三趾爪+胸前星灯；少见，森林专属，星属性中性。"
+}

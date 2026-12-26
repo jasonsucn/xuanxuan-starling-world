@@ -1,0 +1,37 @@
+{
+  "id": "lingling-rabbit",
+  "name": "铃铃兔",
+  "title": "铃花星灵",
+  "category": "wild",
+  "model": "lingling-rabbit",
+  "pronoun": "她",
+  "description": "耳朵像两片铃兰叶子的绒白小兔，圆滚滚的尾巴像一团棉花。脖子上系着露水青的丝带，金色小铃和耳边的铃铛花一摇，就会响起春天的声音。",
+  "voiceIntro": "铃铃兔说：叮铃铃～我是铃铃兔！耳朵上的小铃花一摇，就会响起春天的声音。来和我玩一场星光切磋吧！",
+  "vitality": 3,
+  "basicSkill": { "id": "basic.pat", "name": "嫩芽拍拍", "description": "芽芽轻轻拍拍铃铃兔，送上嫩芽的勇气。" },
+  "enhancedSkill": { "id": "sunbloom", "name": "阳光绽放", "description": "答对星能题，芽芽会开出金色的阳光，铃铃兔的活力星一次少两颗。", "damage": 2 },
+  "dialogue": {
+    "chooseOpen": "蹦蹦～想和我交朋友吗？先来一场暖暖的星光切磋吧！",
+    "chooseMid": "蹦蹦！阳光照在耳朵上，好舒服呀，我们继续玩吧！",
+    "chooseLow": "蹦蹦～只差一颗活力星啦！再答对一次，我就愿意和你做朋友。",
+    "afterBasicFree": "蹦蹦～嫩芽拍拍软绵绵的！铃铃兔的活力星少了一颗。",
+    "afterEnhancedFree": "哇～金色的花开啦！铃铃兔的活力星少了两颗，耳朵都暖得扇起来了。",
+    "feedbackRest": "铃铃兔的长耳朵慢慢垂下来，打了个小哈欠，抱着铃铛花蜷成一团毛茸茸的小球。她愿意和你做朋友哦！",
+    "inviteIntro": "“叮铃～叮铃～你算得真认真！我的活力星都变成小星星了，我要抱着铃铛花休息一下。如果你能答对一道默契题，我就愿意和你做好朋友，一起摇响星愿风铃！”",
+    "inviteVoice": "铃铃兔的活力星都变成小星星啦！她愿意和你做朋友，答对一道默契题，就可以邀请她啦。",
+    "invitePrompt": "铃铃兔想和你做朋友！答对这道默契题，一起摇响星愿风铃吧：",
+    "inviteSuccessDesc": "铃铃兔愿意把她最珍爱的铃铛花送给你！以后走过风车镇时，她会摇着长耳朵和你打招呼。",
+    "replayDesc": "你们又在风车下玩得开开心心。铃铃兔说：叮铃～和你一起玩，连耳朵都会跳舞！",
+    "successNewVoice": "叮铃～星愿风铃响啦！铃铃兔成为你的好朋友啦！",
+    "successAgainVoice": "铃铃兔说：叮铃铃～和你一起玩真开心！",
+    "successNewTitle": "新朋友：铃铃兔！",
+    "successAgainTitle": "铃铃兔还是你的好朋友！",
+    "friendMood": "想和你做朋友"
+  },
+  "invite": {
+    "prompt": "铃铃兔愿意和你做朋友啦！再答对一道默契题，就可以摇响星愿风铃、邀请她成为你的伙伴。",
+    "wishSlot": 2,
+    "reward": "friend.lingling-rabbit"
+  },
+  "modelingNote": "M1 辨识度评审：长而直立的叶形双耳（粉色内耳）、圆棉尾、门牙、长后足与蹲坐梨形身体，明确读作兔子；青色领巾、金铃与耳边铃花是辨认标记。"
+}

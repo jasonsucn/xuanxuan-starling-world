@@ -1,0 +1,1287 @@
+{
+  "suite": "xingya-open",
+  "base": "http://127.0.0.1:5188/",
+  "startedAt": "2026-12-25T01:07:07.125Z",
+  "tests": [
+    {
+      "name": "new v3 save starts at title with starter only",
+      "ok": true
+    },
+    {
+      "name": "town start, wider camera and random reachable wild spawns",
+      "ok": true,
+      "spawns": [
+        {
+          "id": "wild-1",
+          "speciesId": "lulu",
+          "level": 2,
+          "x": 427,
+          "y": 269
+        },
+        {
+          "id": "wild-2",
+          "speciesId": "lulu",
+          "level": 2,
+          "x": 399,
+          "y": 653
+        },
+        {
+          "id": "wild-3",
+          "speciesId": "lulu",
+          "level": 1,
+          "x": 654,
+          "y": 558
+        }
+      ],
+      "camera": {
+        "x": 899,
+        "y": 585,
+        "width": 667,
+        "height": 375,
+        "zoom": 0.72
+      }
+    },
+    {
+      "name": "keyboard supports free horizontal and vertical exploration",
+      "ok": true
+    },
+    {
+      "name": "building collision stops walking; door remains interactable",
+      "ok": true,
+      "position": {
+        "x": 1140,
+        "y": 808,
+        "regionId": "town",
+        "regionName": "晨风镇",
+        "moving": false,
+        "dir": "up",
+        "near": {
+          "kind": "home",
+          "name": "我们的家"
+        },
+        "spawnCount": 3,
+        "bubble": {
+          "leftPct": 49.9,
+          "topPct": 23.2
+        }
+      }
+    },
+    {
+      "name": "desktop exploration targets >=44px, no overflow",
+      "ok": true,
+      "viewport": [
+        1440,
+        810
+      ],
+      "scrollWidth": 1440,
+      "targets": [
+        {
+          "selector": ".dp-btn",
+          "text": "向上走",
+          "x": 80.53125,
+          "y": 636.59375,
+          "width": 44.9375,
+          "height": 44.9375,
+          "inside": true,
+          "clippedX": false
+        },
+        {
+          "selector": ".dp-btn",
+          "text": "向左走",
+          "x": 32.59375,
+          "y": 684.53125,
+          "width": 44.9375,
+          "height": 44.9375,
+          "inside": true,
+          "clippedX": false
+        },
+        {
+          "selector": ".dp-btn",
+          "text": "向右走",
+          "x": 128.46875,
+          "y": 684.53125,
+          "width": 44.9375,
+          "height": 44.9375,
+          "inside": true,
+          "clippedX": false
+        },
+        {
+          "selector": ".dp-btn",
+          "text": "向下走",
+          "x": 80.53125,
+          "y": 732.46875,
+          "width": 44.9375,
+          "height": 44.9375,
+          "inside": true,
+          "clippedX": false
+        },
+        {
+          "selector": "#exploreCta",
+          "text": "看看我们的家",
+          "x": 610.828125,
+          "y": 711.6875,
+          "width": 218.34375,
+          "height": 57,
+          "inside": true,
+          "clippedX": false
+        },
+        {
+          "selector": "#btnCodex",
+          "text": "图鉴",
+          "x": 1319,
+          "y": 727.109375,
+          "width": 44,
+          "height": 58.890625,
+          "inside": true,
+          "clippedX": false
+        },
+        {
+          "selector": "#btnSpirit",
+          "text": "伙伴",
+          "x": 1372,
+          "y": 727.109375,
+          "width": 44,
+          "height": 58.890625,
+          "inside": true,
+          "clippedX": false
+        },
+        {
+          "selector": "#btnHudPause",
+          "text": "暂停",
+          "x": 1372,
+          "y": 24,
+          "width": 44,
+          "height": 44,
+          "inside": true,
+          "clippedX": false
+        },
+        {
+          "selector": "#btnHudSound",
+          "text": "音乐开关",
+          "x": 1321.40625,
+          "y": 24,
+          "width": 44,
+          "height": 44,
+          "inside": true,
+          "clippedX": false
+        }
+      ]
+    },
+    {
+      "name": "uncaptured codex is silhouette/question marks and modal locks movement",
+      "ok": true
+    },
+    {
+      "name": "real skill button resolves speed, elemental damage, both HP bars and cooldown",
+      "ok": true,
+      "firstRound": {
+        "before": {
+          "phase": "command",
+          "round": 1,
+          "busy": false,
+          "playerHp": 52,
+          "playerMax": 52,
+          "enemyHp": 48,
+          "enemyMax": 48,
+          "enemySpeciesId": "lulu",
+          "partnerSpeciesId": "yaya",
+          "outcome": null
+        },
+        "after": {
+          "phase": "command",
+          "round": 2,
+          "busy": false,
+          "playerHp": 43,
+          "playerMax": 52,
+          "enemyHp": 25,
+          "enemyMax": 48,
+          "enemySpeciesId": "lulu",
+          "partnerSpeciesId": "yaya",
+          "outcome": null
+        }
+      },
+      "response": {
+        "before": {
+          "phase": "command",
+          "round": 1,
+          "busy": false,
+          "playerHp": 52,
+          "playerMax": 52,
+          "enemyHp": 48,
+          "enemyMax": 48,
+          "enemySpeciesId": "lulu",
+          "partnerSpeciesId": "yaya",
+          "outcome": null
+        },
+        "after": {
+          "phase": "command",
+          "round": 2,
+          "busy": false,
+          "playerHp": 43,
+          "playerMax": 52,
+          "enemyHp": 25,
+          "enemyMax": 48,
+          "enemySpeciesId": "lulu",
+          "partnerSpeciesId": "yaya",
+          "outcome": null
+        }
+      }
+    },
+    {
+      "name": "victory captures and unlocks roster; selected partner changes live follow sprite",
+      "ok": true,
+      "follow": {
+        "player": {
+          "x": 1269.497599999998,
+          "y": 844
+        },
+        "partnerId": "lulu",
+        "partner": {
+          "x": 1237,
+          "y": 851,
+          "texture": "luluWorld",
+          "frame": "__BASE"
+        },
+        "locked": false,
+        "phase": "day",
+        "camera": {
+          "x": 928,
+          "y": 585,
+          "width": 667,
+          "height": 375,
+          "zoom": 0.72
+        }
+      },
+      "roster": {
+        "yaya": {
+          "level": 1,
+          "xp": 15,
+          "captures": 1,
+          "capturedAt": "2026-12-25T01:07:08.411Z"
+        },
+        "lulu": {
+          "level": 1,
+          "xp": 0,
+          "captures": 1,
+          "capturedAt": "2026-12-25T01:07:18.529Z"
+        }
+      }
+    },
+    {
+      "name": "captured codex reveals introduction, element, stats, skills and rarity",
+      "ok": true
+    },
+    {
+      "name": "chosen follower battles; defeat removes wild opponent without capture and returns to exploration",
+      "ok": true
+    },
+    {
+      "name": "shop and clinic exteriors have working coming-soon interactions",
+      "ok": true
+    },
+    {
+      "name": "pause, local music switching, voice/audio toggles and reduced motion save correctly",
+      "ok": true
+    },
+    {
+      "name": "parent gate rejects wrong answer, accepts 42 and changes real daytime duration",
+      "ok": true
+    },
+    {
+      "name": "save/title/reload restores open-map coordinates, captured roster and partner",
+      "ok": true
+    },
+    {
+      "name": "nightfall during modal clears all wilds, blocks refresh for >13s, keeps movement/codex usable",
+      "ok": true
+    },
+    {
+      "name": "reloading an unrested night never grants a fresh day",
+      "ok": true
+    },
+    {
+      "name": "home confirmation persists rested and attempts auto-exit with browser-safe fallback",
+      "ok": true,
+      "autoClosed": false
+    },
+    {
+      "name": "next launch wakes on day +1 with the full parent-set timer and fresh spawns",
+      "ok": true
+    },
+    {
+      "name": "desktop: zero runtime/network/console errors",
+      "ok": true
+    },
+    {
+      "name": "390x844: title controls",
+      "ok": true,
+      "viewport": [
+        390,
+        844
+      ],
+      "scrollWidth": 390,
+      "targets": [
+        {
+          "selector": "#btnTitlePrimary",
+          "text": "开始冒险",
+          "x": 84.984375,
+          "y": 287.578125,
+          "width": 220,
+          "height": 58.796875,
+          "inside": true,
+          "clippedX": false
+        },
+        {
+          "selector": "#btnTitleParent",
+          "text": "家长中心",
+          "x": 145.296875,
+          "y": 355.375,
+          "width": 99.375,
+          "height": 50,
+          "inside": true,
+          "clippedX": false
+        }
+      ]
+    },
+    {
+      "name": "390x844: responsive world camera preserves pixel-art proportions",
+      "ok": true,
+      "logical": [
+        480,
+        580
+      ],
+      "css": [
+        390,
+        470.625
+      ]
+    },
+    {
+      "name": "390x844: exploration targets >=44px and no clipping/overflow",
+      "ok": true,
+      "viewport": [
+        390,
+        844
+      ],
+      "scrollWidth": 390,
+      "targets": [
+        {
+          "selector": ".dp-btn",
+          "text": "向上走",
+          "x": 70.328125,
+          "y": 568.625,
+          "width": 45.328125,
+          "height": 45.328125,
+          "inside": true,
+          "clippedX": false
+        },
+        {
+          "selector": ".dp-btn",
+          "text": "向左走",
+          "x": 22,
+          "y": 616.953125,
+          "width": 45.328125,
+          "height": 45.328125,
+          "inside": true,
+          "clippedX": false
+        },
+        {
+          "selector": ".dp-btn",
+          "text": "向右走",
+          "x": 118.65625,
+          "y": 616.953125,
+          "width": 45.328125,
+          "height": 45.328125,
+          "inside": true,
+          "clippedX": false
+        },
+        {
+          "selector": ".dp-btn",
+          "text": "向下走",
+          "x": 70.328125,
+          "y": 665.28125,
+          "width": 45.328125,
+          "height": 45.328125,
+          "inside": true,
+          "clippedX": false
+        },
+        {
+          "selector": "#exploreCta",
+          "text": "四处探索",
+          "x": 186,
+          "y": 563.984375,
+          "width": 190,
+          "height": 62,
+          "inside": true,
+          "clippedX": false
+        },
+        {
+          "selector": "#btnCodex",
+          "text": "图鉴",
+          "x": 201,
+          "y": 671.25,
+          "width": 76,
+          "height": 44,
+          "inside": true,
+          "clippedX": false
+        },
+        {
+          "selector": "#btnSpirit",
+          "text": "伙伴",
+          "x": 285,
+          "y": 671.25,
+          "width": 76,
+          "height": 44,
+          "inside": true,
+          "clippedX": false
+        },
+        {
+          "selector": "#btnHudPause",
+          "text": "暂停",
+          "x": 340,
+          "y": 6,
+          "width": 44,
+          "height": 44,
+          "inside": true,
+          "clippedX": false
+        },
+        {
+          "selector": "#btnHudSound",
+          "text": "音乐开关",
+          "x": 291,
+          "y": 6,
+          "width": 44,
+          "height": 44,
+          "inside": true,
+          "clippedX": false
+        }
+      ]
+    },
+    {
+      "name": "390x844: real touch press/release moves and reliably stops avatar",
+      "ok": true
+    },
+    {
+      "name": "390x844: battle skill targets >=44px and no clipping/overflow",
+      "ok": true,
+      "viewport": [
+        390,
+        844
+      ],
+      "scrollWidth": 390,
+      "targets": [
+        {
+          "selector": ".skill-btn",
+          "text": "叶嫩芽拍拍\n        攻击 · 威力 11 · 随时可",
+          "x": 12,
+          "y": 288.375,
+          "width": 179,
+          "height": 100.34375,
+          "inside": true,
+          "clippedX": false
+        },
+        {
+          "selector": ".skill-btn",
+          "text": "叶飞叶小旋\n        攻击 · 威力 22 · 冷却 ",
+          "x": 199,
+          "y": 288.375,
+          "width": 179,
+          "height": 100.34375,
+          "inside": true,
+          "clippedX": false
+        },
+        {
+          "selector": ".skill-btn",
+          "text": "叶阳光绽放\n        攻击 · 威力 17 · 冷却 ",
+          "x": 12,
+          "y": 396.71875,
+          "width": 179,
+          "height": 117.015625,
+          "inside": true,
+          "clippedX": false
+        },
+        {
+          "selector": ".skill-btn",
+          "text": "叶晨露滋养\n        恢复 · 26% · 冷却 2 ",
+          "x": 199,
+          "y": 396.71875,
+          "width": 179,
+          "height": 117.015625,
+          "inside": true,
+          "clippedX": false
+        },
+        {
+          "selector": "#btnBattlePause",
+          "text": "暂停",
+          "x": 173,
+          "y": 7,
+          "width": 44,
+          "height": 44,
+          "inside": true,
+          "clippedX": false
+        }
+      ]
+    },
+    {
+      "name": "390x844: cooldown layout",
+      "ok": true,
+      "viewport": [
+        390,
+        844
+      ],
+      "scrollWidth": 390,
+      "targets": [
+        {
+          "selector": ".skill-btn",
+          "text": "叶嫩芽拍拍\n        攻击 · 威力 11 · 随时可",
+          "x": 12,
+          "y": 331.9375,
+          "width": 179,
+          "height": 120.34375,
+          "inside": true,
+          "clippedX": false
+        },
+        {
+          "selector": ".skill-btn",
+          "text": "叶飞叶小旋冷却 1 回合\n        攻击 · 威力 2",
+          "x": 199,
+          "y": 331.9375,
+          "width": 179,
+          "height": 120.34375,
+          "inside": true,
+          "clippedX": false
+        },
+        {
+          "selector": ".skill-btn",
+          "text": "叶阳光绽放\n        攻击 · 威力 17 · 冷却 ",
+          "x": 12,
+          "y": 460.28125,
+          "width": 179,
+          "height": 117.015625,
+          "inside": true,
+          "clippedX": false
+        },
+        {
+          "selector": ".skill-btn",
+          "text": "叶晨露滋养\n        恢复 · 26% · 冷却 2 ",
+          "x": 199,
+          "y": 460.28125,
+          "width": 179,
+          "height": 117.015625,
+          "inside": true,
+          "clippedX": false
+        },
+        {
+          "selector": "#btnBattlePause",
+          "text": "暂停",
+          "x": 173,
+          "y": 7,
+          "width": 44,
+          "height": 44,
+          "inside": true,
+          "clippedX": false
+        }
+      ]
+    },
+    {
+      "name": "390x844: battle result buttons",
+      "ok": true,
+      "viewport": [
+        390,
+        844
+      ],
+      "scrollWidth": 390,
+      "targets": [
+        {
+          "selector": "[data-br-action]",
+          "text": "让露露蜗跟随",
+          "x": 94,
+          "y": 341.96875,
+          "width": 125.40625,
+          "height": 44,
+          "inside": true,
+          "clippedX": false
+        },
+        {
+          "selector": "[data-br-action]",
+          "text": "回星芽原野",
+          "x": 227.40625,
+          "y": 341.96875,
+          "width": 109.5,
+          "height": 44,
+          "inside": true,
+          "clippedX": false
+        }
+      ]
+    },
+    {
+      "name": "390x844: touch battle -> capture -> change follower complete",
+      "ok": true
+    },
+    {
+      "name": "390x844: zero runtime/network/console errors",
+      "ok": true
+    },
+    {
+      "name": "360x740: title controls",
+      "ok": true,
+      "viewport": [
+        360,
+        740
+      ],
+      "scrollWidth": 360,
+      "targets": [
+        {
+          "selector": "#btnTitlePrimary",
+          "text": "开始冒险",
+          "x": 70,
+          "y": 296.25,
+          "width": 220,
+          "height": 58.796875,
+          "inside": true,
+          "clippedX": false
+        },
+        {
+          "selector": "#btnTitleParent",
+          "text": "家长中心",
+          "x": 130.3125,
+          "y": 364.046875,
+          "width": 99.375,
+          "height": 50,
+          "inside": true,
+          "clippedX": false
+        }
+      ]
+    },
+    {
+      "name": "360x740: responsive world camera preserves pixel-art proportions",
+      "ok": true,
+      "logical": [
+        480,
+        549
+      ],
+      "css": [
+        360,
+        412.390625
+      ]
+    },
+    {
+      "name": "360x740: exploration targets >=44px and no clipping/overflow",
+      "ok": true,
+      "viewport": [
+        360,
+        740
+      ],
+      "scrollWidth": 360,
+      "targets": [
+        {
+          "selector": ".dp-btn",
+          "text": "向上走",
+          "x": 70.328125,
+          "y": 510.390625,
+          "width": 45.328125,
+          "height": 45.328125,
+          "inside": true,
+          "clippedX": false
+        },
+        {
+          "selector": ".dp-btn",
+          "text": "向左走",
+          "x": 22,
+          "y": 558.71875,
+          "width": 45.328125,
+          "height": 45.328125,
+          "inside": true,
+          "clippedX": false
+        },
+        {
+          "selector": ".dp-btn",
+          "text": "向右走",
+          "x": 118.65625,
+          "y": 558.71875,
+          "width": 45.328125,
+          "height": 45.328125,
+          "inside": true,
+          "clippedX": false
+        },
+        {
+          "selector": ".dp-btn",
+          "text": "向下走",
+          "x": 70.328125,
+          "y": 607.046875,
+          "width": 45.328125,
+          "height": 45.328125,
+          "inside": true,
+          "clippedX": false
+        },
+        {
+          "selector": "#exploreCta",
+          "text": "四处探索",
+          "x": 186,
+          "y": 505.75,
+          "width": 160,
+          "height": 62,
+          "inside": true,
+          "clippedX": false
+        },
+        {
+          "selector": "#btnCodex",
+          "text": "图鉴",
+          "x": 186,
+          "y": 613.015625,
+          "width": 76,
+          "height": 44,
+          "inside": true,
+          "clippedX": false
+        },
+        {
+          "selector": "#btnSpirit",
+          "text": "伙伴",
+          "x": 270,
+          "y": 613.015625,
+          "width": 76,
+          "height": 44,
+          "inside": true,
+          "clippedX": false
+        },
+        {
+          "selector": "#btnHudPause",
+          "text": "暂停",
+          "x": 310,
+          "y": 6,
+          "width": 44,
+          "height": 44,
+          "inside": true,
+          "clippedX": false
+        },
+        {
+          "selector": "#btnHudSound",
+          "text": "音乐开关",
+          "x": 261,
+          "y": 6,
+          "width": 44,
+          "height": 44,
+          "inside": true,
+          "clippedX": false
+        }
+      ]
+    },
+    {
+      "name": "360x740: real touch press/release moves and reliably stops avatar",
+      "ok": true
+    },
+    {
+      "name": "360x740: battle skill targets >=44px and no clipping/overflow",
+      "ok": true,
+      "viewport": [
+        360,
+        740
+      ],
+      "scrollWidth": 360,
+      "targets": [
+        {
+          "selector": ".skill-btn",
+          "text": "叶嫩芽拍拍\n        攻击 · 威力 11 · 随时可",
+          "x": 12,
+          "y": 292.875,
+          "width": 164,
+          "height": 116.34375,
+          "inside": true,
+          "clippedX": false
+        },
+        {
+          "selector": ".skill-btn",
+          "text": "叶飞叶小旋\n        攻击 · 威力 22 · 冷却 ",
+          "x": 184,
+          "y": 292.875,
+          "width": 164,
+          "height": 116.34375,
+          "inside": true,
+          "clippedX": false
+        },
+        {
+          "selector": ".skill-btn",
+          "text": "叶阳光绽放\n        攻击 · 威力 17 · 冷却 ",
+          "x": 12,
+          "y": 417.21875,
+          "width": 164,
+          "height": 133.015625,
+          "inside": true,
+          "clippedX": false
+        },
+        {
+          "selector": ".skill-btn",
+          "text": "叶晨露滋养\n        恢复 · 26% · 冷却 2 ",
+          "x": 184,
+          "y": 417.21875,
+          "width": 164,
+          "height": 133.015625,
+          "inside": true,
+          "clippedX": false
+        },
+        {
+          "selector": "#btnBattlePause",
+          "text": "暂停",
+          "x": 158,
+          "y": 7,
+          "width": 44,
+          "height": 44,
+          "inside": true,
+          "clippedX": false
+        }
+      ]
+    },
+    {
+      "name": "360x740: cooldown layout",
+      "ok": true,
+      "viewport": [
+        360,
+        740
+      ],
+      "scrollWidth": 360,
+      "targets": [
+        {
+          "selector": ".skill-btn",
+          "text": "叶嫩芽拍拍\n        攻击 · 威力 11 · 随时可",
+          "x": 12,
+          "y": 315.0625,
+          "width": 164,
+          "height": 136.34375,
+          "inside": true,
+          "clippedX": false
+        },
+        {
+          "selector": ".skill-btn",
+          "text": "叶飞叶小旋冷却 1 回合\n        攻击 · 威力 2",
+          "x": 184,
+          "y": 315.0625,
+          "width": 164,
+          "height": 136.34375,
+          "inside": true,
+          "clippedX": false
+        },
+        {
+          "selector": ".skill-btn",
+          "text": "叶阳光绽放\n        攻击 · 威力 17 · 冷却 ",
+          "x": 12,
+          "y": 459.40625,
+          "width": 164,
+          "height": 133.015625,
+          "inside": true,
+          "clippedX": false
+        },
+        {
+          "selector": ".skill-btn",
+          "text": "叶晨露滋养\n        恢复 · 26% · 冷却 2 ",
+          "x": 184,
+          "y": 459.40625,
+          "width": 164,
+          "height": 133.015625,
+          "inside": true,
+          "clippedX": false
+        },
+        {
+          "selector": "#btnBattlePause",
+          "text": "暂停",
+          "x": 158,
+          "y": 7,
+          "width": 44,
+          "height": 44,
+          "inside": true,
+          "clippedX": false
+        }
+      ]
+    },
+    {
+      "name": "360x740: battle result buttons",
+      "ok": true,
+      "viewport": [
+        360,
+        740
+      ],
+      "scrollWidth": 360,
+      "targets": [
+        {
+          "selector": "[data-br-action]",
+          "text": "让露露蜗跟随",
+          "x": 94,
+          "y": 325.09375,
+          "width": 125.40625,
+          "height": 44,
+          "inside": true,
+          "clippedX": false
+        },
+        {
+          "selector": "[data-br-action]",
+          "text": "回星芽原野",
+          "x": 227.40625,
+          "y": 325.09375,
+          "width": 109.5,
+          "height": 44,
+          "inside": true,
+          "clippedX": false
+        }
+      ]
+    },
+    {
+      "name": "360x740: touch battle -> capture -> change follower complete",
+      "ok": true
+    },
+    {
+      "name": "360x740: zero runtime/network/console errors",
+      "ok": true
+    },
+    {
+      "name": "844x390: title controls",
+      "ok": true,
+      "viewport": [
+        844,
+        390
+      ],
+      "scrollWidth": 844,
+      "targets": [
+        {
+          "selector": "#btnTitlePrimary",
+          "text": "开始冒险",
+          "x": 226.296875,
+          "y": 257.9375,
+          "width": 280,
+          "height": 56.390625,
+          "inside": true,
+          "clippedX": false
+        },
+        {
+          "selector": "#btnTitleParent",
+          "text": "家长中心",
+          "x": 518.296875,
+          "y": 257.9375,
+          "width": 99.375,
+          "height": 56.390625,
+          "inside": true,
+          "clippedX": false
+        }
+      ]
+    },
+    {
+      "name": "844x390: responsive world camera preserves pixel-art proportions",
+      "ok": true,
+      "logical": [
+        480,
+        270
+      ],
+      "css": [
+        693.328125,
+        389.984375
+      ]
+    },
+    {
+      "name": "844x390: exploration targets >=44px and no clipping/overflow",
+      "ok": true,
+      "viewport": [
+        844,
+        390
+      ],
+      "scrollWidth": 844,
+      "targets": [
+        {
+          "selector": ".dp-btn",
+          "text": "向上走",
+          "x": 140.65625,
+          "y": 227.8125,
+          "width": 47.328125,
+          "height": 47.3125,
+          "inside": true,
+          "clippedX": false
+        },
+        {
+          "selector": ".dp-btn",
+          "text": "向左走",
+          "x": 91.15625,
+          "y": 277.3125,
+          "width": 47.3125,
+          "height": 47.328125,
+          "inside": true,
+          "clippedX": false
+        },
+        {
+          "selector": ".dp-btn",
+          "text": "向右走",
+          "x": 190.171875,
+          "y": 277.3125,
+          "width": 47.328125,
+          "height": 47.328125,
+          "inside": true,
+          "clippedX": false
+        },
+        {
+          "selector": ".dp-btn",
+          "text": "向下走",
+          "x": 140.65625,
+          "y": 326.828125,
+          "width": 47.328125,
+          "height": 47.328125,
+          "inside": true,
+          "clippedX": false
+        },
+        {
+          "selector": "#exploreCta",
+          "text": "四处探索",
+          "x": 326.984375,
+          "y": 311.234375,
+          "width": 190,
+          "height": 50,
+          "inside": true,
+          "clippedX": false
+        },
+        {
+          "selector": "#btnCodex",
+          "text": "图鉴",
+          "x": 656.65625,
+          "y": 318.984375,
+          "width": 46,
+          "height": 63,
+          "inside": true,
+          "clippedX": false
+        },
+        {
+          "selector": "#btnSpirit",
+          "text": "伙伴",
+          "x": 712.65625,
+          "y": 318.984375,
+          "width": 46,
+          "height": 63,
+          "inside": true,
+          "clippedX": false
+        },
+        {
+          "selector": "#btnHudPause",
+          "text": "暂停",
+          "x": 716.65625,
+          "y": 8,
+          "width": 44,
+          "height": 44,
+          "inside": true,
+          "clippedX": false
+        },
+        {
+          "selector": "#btnHudSound",
+          "text": "音乐开关",
+          "x": 665.65625,
+          "y": 8,
+          "width": 44,
+          "height": 44,
+          "inside": true,
+          "clippedX": false
+        }
+      ]
+    },
+    {
+      "name": "844x390: real touch press/release moves and reliably stops avatar",
+      "ok": true
+    },
+    {
+      "name": "844x390: battle skill targets >=44px and no clipping/overflow",
+      "ok": true,
+      "viewport": [
+        844,
+        390
+      ],
+      "scrollWidth": 844,
+      "targets": [
+        {
+          "selector": ".skill-btn",
+          "text": "叶嫩芽拍拍\n        攻击 · 威力 11 · 随时可",
+          "x": 93.3203125,
+          "y": 321.984375,
+          "width": 159.078125,
+          "height": 51,
+          "inside": true,
+          "clippedX": false
+        },
+        {
+          "selector": ".skill-btn",
+          "text": "叶飞叶小旋\n        攻击 · 威力 22 · 冷却 ",
+          "x": 259.3984375,
+          "y": 321.984375,
+          "width": 159.078125,
+          "height": 51,
+          "inside": true,
+          "clippedX": false
+        },
+        {
+          "selector": ".skill-btn",
+          "text": "叶阳光绽放\n        攻击 · 威力 17 · 冷却 ",
+          "x": 425.4765625,
+          "y": 321.984375,
+          "width": 159.078125,
+          "height": 51,
+          "inside": true,
+          "clippedX": false
+        },
+        {
+          "selector": ".skill-btn",
+          "text": "叶晨露滋养\n        恢复 · 26% · 冷却 2 ",
+          "x": 591.5546875,
+          "y": 321.984375,
+          "width": 159.09375,
+          "height": 51,
+          "inside": true,
+          "clippedX": false
+        },
+        {
+          "selector": "#btnBattlePause",
+          "text": "暂停",
+          "x": 716.65625,
+          "y": 78,
+          "width": 44,
+          "height": 44,
+          "inside": true,
+          "clippedX": false
+        }
+      ]
+    },
+    {
+      "name": "844x390: cooldown layout",
+      "ok": true,
+      "viewport": [
+        844,
+        390
+      ],
+      "scrollWidth": 844,
+      "targets": [
+        {
+          "selector": ".skill-btn",
+          "text": "叶嫩芽拍拍\n        攻击 · 威力 11 · 随时可",
+          "x": 93.3203125,
+          "y": 304.984375,
+          "width": 159.078125,
+          "height": 68,
+          "inside": true,
+          "clippedX": false
+        },
+        {
+          "selector": ".skill-btn",
+          "text": "叶飞叶小旋冷却 1 回合\n        攻击 · 威力 2",
+          "x": 259.3984375,
+          "y": 304.984375,
+          "width": 159.078125,
+          "height": 68,
+          "inside": true,
+          "clippedX": false
+        },
+        {
+          "selector": ".skill-btn",
+          "text": "叶阳光绽放\n        攻击 · 威力 17 · 冷却 ",
+          "x": 425.4765625,
+          "y": 304.984375,
+          "width": 159.078125,
+          "height": 68,
+          "inside": true,
+          "clippedX": false
+        },
+        {
+          "selector": ".skill-btn",
+          "text": "叶晨露滋养\n        恢复 · 26% · 冷却 2 ",
+          "x": 591.5546875,
+          "y": 304.984375,
+          "width": 159.09375,
+          "height": 68,
+          "inside": true,
+          "clippedX": false
+        },
+        {
+          "selector": "#btnBattlePause",
+          "text": "暂停",
+          "x": 716.65625,
+          "y": 78,
+          "width": 44,
+          "height": 44,
+          "inside": true,
+          "clippedX": false
+        }
+      ]
+    },
+    {
+      "name": "844x390: battle result buttons",
+      "ok": true,
+      "viewport": [
+        844,
+        390
+      ],
+      "scrollWidth": 844,
+      "targets": [
+        {
+          "selector": "[data-br-action]",
+          "text": "让露露蜗跟随",
+          "x": 165.3203125,
+          "y": 326.984375,
+          "width": 117.046875,
+          "height": 44,
+          "inside": true,
+          "clippedX": false
+        },
+        {
+          "selector": "[data-br-action]",
+          "text": "回星芽原野",
+          "x": 289.3671875,
+          "y": 326.984375,
+          "width": 102.203125,
+          "height": 44,
+          "inside": true,
+          "clippedX": false
+        }
+      ]
+    },
+    {
+      "name": "844x390: touch battle -> capture -> change follower complete",
+      "ok": true
+    },
+    {
+      "name": "844x390: zero runtime/network/console errors",
+      "ok": true
+    }
+  ],
+  "errors": [],
+  "runtimeErrors": [],
+  "screenshots": [
+    "docs/screenshots/open-desktop-title.png",
+    "docs/screenshots/open-desktop-town.png",
+    "docs/screenshots/open-desktop-codex-locked.png",
+    "docs/screenshots/open-desktop-battle-command.png",
+    "docs/screenshots/open-desktop-battle-cooldown.png",
+    "docs/screenshots/open-desktop-captured.png",
+    "docs/screenshots/open-desktop-lulu-follows.png",
+    "docs/screenshots/open-desktop-codex-unlocked.png",
+    "docs/screenshots/open-desktop-fox-battle.png",
+    "docs/screenshots/open-desktop-defeat.png",
+    "docs/screenshots/open-desktop-parent-time.png",
+    "docs/screenshots/open-desktop-night.png",
+    "docs/screenshots/open-desktop-goodnight.png",
+    "docs/screenshots/open-desktop-next-morning.png",
+    "docs/screenshots/open-390x844-title.png",
+    "docs/screenshots/open-390x844-explore.png",
+    "docs/screenshots/open-390x844-codex.png",
+    "docs/screenshots/open-390x844-battle.png",
+    "docs/screenshots/open-390x844-cooldown.png",
+    "docs/screenshots/open-390x844-captured.png",
+    "docs/screenshots/open-360x740-title.png",
+    "docs/screenshots/open-360x740-explore.png",
+    "docs/screenshots/open-360x740-codex.png",
+    "docs/screenshots/open-360x740-battle.png",
+    "docs/screenshots/open-360x740-cooldown.png",
+    "docs/screenshots/open-360x740-captured.png",
+    "docs/screenshots/open-844x390-title.png",
+    "docs/screenshots/open-844x390-explore.png",
+    "docs/screenshots/open-844x390-codex.png",
+    "docs/screenshots/open-844x390-battle.png",
+    "docs/screenshots/open-844x390-cooldown.png",
+    "docs/screenshots/open-844x390-captured.png"
+  ],
+  "offline": {
+    "requested": false,
+    "status": "not-run"
+  },
+  "endedAt": "2026-12-25T01:08:18.999Z",
+  "ok": true,
+  "passed": 46,
+  "failed": 0
+}

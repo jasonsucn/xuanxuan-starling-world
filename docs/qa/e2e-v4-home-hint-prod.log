@@ -1,0 +1,31 @@
+﻿PASS 906x405-dpr2: home hint is one readable unclipped line {"text":"按空格 / E 或点大按钮","lines":1,"width":125.5,"textWidth":125.5,"fits":true}
+PASS 906x405-dpr2 home hint: exploration toolbar/map geometry {"top":50,"bottom":58,"map":297,"mapPercent":73.33,"dpr":2,"logicalCanvas":[480,157],"cssCanvas":[906,297]}
+PASS home-hint-v4: zero runtime/console/HTTP/request errors {}
+PASS 1812x810: home hint is one readable unclipped line {"text":"按空格 / E 或点大按钮","lines":1,"width":125.5,"textWidth":125.5,"fits":true}
+PASS 1812x810 home hint: exploration toolbar/map geometry {"top":50,"bottom":58,"map":702,"mapPercent":86.67,"dpr":1,"logicalCanvas":[480,186],"cssCanvas":[1812,702]}
+PASS home-hint-v4: zero runtime/console/HTTP/request errors {}
+PASS 1446x791: home hint is one readable unclipped line {"text":"按空格 / E 或点大按钮","lines":1,"width":125.5,"textWidth":125.5,"fits":true}
+PASS 1446x791 home hint: exploration toolbar/map geometry {"top":84,"bottom":112,"map":595,"mapPercent":75.22,"dpr":1,"logicalCanvas":[480,198],"cssCanvas":[1446,595]}
+PASS home-hint-v4: zero runtime/console/HTTP/request errors {}
+PASS 1440x810: home hint is one readable unclipped line {"text":"按空格 / E 或点大按钮","lines":1,"width":125.5,"textWidth":125.5,"fits":true}
+PASS 1440x810 home hint: exploration toolbar/map geometry {"top":84,"bottom":112,"map":614,"mapPercent":75.8,"dpr":1,"logicalCanvas":[480,205],"cssCanvas":[1440,614]}
+PASS home-hint-v4: zero runtime/console/HTTP/request errors {}
+PASS 1366x768: home hint is one readable unclipped line {"text":"按空格 / E 或点大按钮","lines":1,"width":125.5,"textWidth":125.5,"fits":true}
+PASS 1366x768 home hint: exploration toolbar/map geometry {"top":84,"bottom":112,"map":572,"mapPercent":74.48,"dpr":1,"logicalCanvas":[480,201],"cssCanvas":[1366,572]}
+PASS home-hint-v4: zero runtime/console/HTTP/request errors {}
+PASS 844x390: home hint is one readable unclipped line {"text":"按空格 / E 或点大按钮","lines":1,"width":125.5,"textWidth":125.5,"fits":true}
+PASS 844x390 home hint: exploration toolbar/map geometry {"top":50,"bottom":58,"map":282,"mapPercent":72.31,"dpr":1,"logicalCanvas":[480,160],"cssCanvas":[844,282]}
+PASS home-hint-v4: zero runtime/console/HTTP/request errors {}
+PASS 932x430: home hint is one readable unclipped line {"text":"按空格 / E 或点大按钮","lines":1,"width":125.5,"textWidth":125.5,"fits":true}
+PASS 932x430 home hint: exploration toolbar/map geometry {"top":50,"bottom":58,"map":322,"mapPercent":74.88,"dpr":1,"logicalCanvas":[480,166],"cssCanvas":[932,322]}
+PASS home-hint-v4: zero runtime/console/HTTP/request errors {}
+PASS 915x412: home hint is one readable unclipped line {"text":"按空格 / E 或点大按钮","lines":1,"width":125.5,"textWidth":125.5,"fits":true}
+PASS 915x412 home hint: exploration toolbar/map geometry {"top":50,"bottom":58,"map":304,"mapPercent":73.79,"dpr":1,"logicalCanvas":[480,159],"cssCanvas":[915,304]}
+PASS home-hint-v4: zero runtime/console/HTTP/request errors {}
+PASS 390x844: home hint is one readable unclipped line {"text":"按空格 / E 或点大按钮","lines":1,"width":125.5,"textWidth":125.5,"fits":true}
+PASS 390x844 home hint: exploration toolbar/map geometry {"top":74,"bottom":174,"map":596,"mapPercent":70.62,"dpr":1,"logicalCanvas":[480,734],"cssCanvas":[390,596]}
+PASS home-hint-v4: zero runtime/console/HTTP/request errors {}
+PASS 360x740: home hint is one readable unclipped line {"text":"按空格 / E 或点大按钮","lines":1,"width":125.5,"textWidth":125.5,"fits":true}
+PASS 360x740 home hint: exploration toolbar/map geometry {"top":74,"bottom":174,"map":492,"mapPercent":66.49,"dpr":1,"logicalCanvas":[480,656],"cssCanvas":[360,492]}
+PASS home-hint-v4: zero runtime/console/HTTP/request errors {}
+OPEN V3 E2E ALL PASS passed=30 failed=0 runtime=0

@@ -1,0 +1,35 @@
+{
+  "suite": "xingya-open-v3",
+  "base": "http://127.0.0.1:4173/",
+  "startedAt": "2026-12-26T11:57:39.317Z",
+  "tests": [
+    {
+      "name": "parent spawn-weight overrides apply to live spawner",
+      "ok": true,
+      "catalog": 10,
+      "picks": 30
+    },
+    {
+      "name": "restoring default spawn weights restores variety",
+      "ok": true
+    },
+    {
+      "name": "spawn-weights-v7: zero runtime/console/HTTP/request errors",
+      "ok": true
+    }
+  ],
+  "errors": [],
+  "runtimeErrors": [],
+  "screenshots": [
+    "docs/screenshots/open-v7-spawn-weights.png"
+  ],
+  "explorationLayouts": [],
+  "offline": {
+    "requested": false,
+    "status": "not-run"
+  },
+  "endedAt": "2026-12-26T11:57:43.613Z",
+  "ok": true,
+  "passed": 3,
+  "failed": 0
+}

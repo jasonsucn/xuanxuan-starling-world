@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 2,
+  "id": "xingya-open",
+  "name": "星芽原野 · 开放世界",
+  "version": "0.3.0-m2",
+  "description": "开放世界重构：星芽原野、晨风镇、家与时间系统；随机星灵、属性/稀有度/回合制战斗、图鉴与伙伴选择。",
+  "world": "assets/pixel/open/xingya-open-world.png",
+  "worldSize": [1600, 960],
+  "regions": ["晨风镇", "绒绒原野", "星露林", "镜月湖"],
+  "spiritDir": "spirits",
+  "modelManifest": "model-manifest.json"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "windbell-sparrow",
+  "name": "风铃雀",
+  "title": "风铃星灵",
+  "category": "companion",
+  "model": "windbell-sparrow",
+  "pronoun": "它",
+  "description": "天蓝色的圆身小鸟，三缕上扫的冠羽，橘金色的小尖喙，尾羽上挂着一颗黄铜小铃。飞起来时叮铃叮铃，像一阵会唱歌的风。",
+  "voiceIntro": "风铃雀说：叮铃叮铃～我是风铃雀，我们一起出发吧！",
+  "vitality": 3,
+  "basicSkill": { "id": "basic.peck", "name": "铃羽轻拍", "description": "用柔软的羽尖打个招呼。" },
+  "enhancedSkill": { "id": "breezewing", "name": "清风铃声", "description": "清脆的尾铃带来一阵清风。", "damage": 1 },
+  "modelingNote": "辨识度重建：侧视鸟形——独立头部、突出的双瓣橘色喙、白眼圈+深色瞳孔、三缕后掠冠羽、分层飞羽翅膀、分叉尾羽与垂挂黄铜尾铃；抬翼时翅膀绘制在头部之后，绝不遮住眼睛和喙。"
+}

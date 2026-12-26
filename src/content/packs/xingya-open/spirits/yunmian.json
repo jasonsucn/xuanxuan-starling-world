@@ -1,0 +1,21 @@
+{
+  "id": "yunmian",
+  "no": 7,
+  "name": "绵云咩",
+  "title": "云绒星灵",
+  "rarity": "common",
+  "element": "dew",
+  "model": "yunmian",
+  "description": "身上蓬着一大团像白云一样的卷卷毛，四只短短的小脚踩在草地上轻轻晃。头顶两只小小的卷角，脖子上挂着一颗会发亮的星铃，走起路来叮叮当当，软乎乎又暖呼呼。",
+  "baseStats": { "hp": 56, "atk": 10, "def": 14, "spd": 7 },
+  "skills": [
+    { "id": "yunmian-puff", "name": "云绒轻撞", "element": "dew", "category": "attack", "power": 10, "cooldown": 0, "description": "用软绵绵的云朵身子轻轻碰一下，随时都能使用。" },
+    { "id": "yunmian-cloud", "name": "绵云滚球", "element": "dew", "category": "attack", "power": 20, "cooldown": 1, "description": "卷成一颗蓬松的小云球滚过去，需要休息 1 回合。" },
+    { "id": "yunmian-bell", "name": "星铃守护", "element": "dew", "category": "status", "power": 0, "cooldown": 2, "description": "摇响脖子上的星铃，云绒鼓起来，自己的防御提高 1 级（3 回合）。", "effect": { "kind": "buff", "target": "self", "stat": "def", "stages": 1, "turns": 3 } }
+  ],
+  "spawn": { "habitat": ["meadow", "lakeside"], "weight": 22, "levelRange": [1, 2] },
+  "intro": "咩～我是绵云咩，我的毛毛像不像天上软软的云？",
+  "captureLine": "绵云咩晃了晃脖子上的星铃，把一团暖暖的云绒塞进你手心。",
+  "faintLine": "绵云咩蜷起四条小短腿，咩咩地打了个软绵绵的哈欠。",
+  "modelingNote": "大朵扇贝状云卷毛+四条短腿深蹄+一对小卷角+垂耳+温柔眼睛+颈间星铃；常见，原野与湖边，高生命高防御。"
+}

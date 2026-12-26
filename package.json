@@ -1,0 +1,31 @@
+{
+  "name": "xuanxuan-starling-world",
+  "private": true,
+  "version": "0.3.0-open",
+  "description": "萱萱的星灵世界 — 开放世界探索、回合制切磋与星灵图鉴（Phaser 3 + TypeScript + Vite + PWA）",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5173",
+    "dev:lan": "vite --host 0.0.0.0 --port 5173",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173",
+    "preview:lan": "vite preview --host 0.0.0.0 --port 4173",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "art:bake": "node scripts/bake-art.mjs",
+    "qa:e2e": "node scripts/e2e-open.mjs",
+    "qa:open": "node scripts/e2e-open.mjs",
+    "validate:content": "vitest run tests/open-content.test.ts tests/open-world.test.ts tests/content.test.ts tests/generator.test.ts"
+  },
+  "dependencies": {
+    "phaser": "3.90.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "typescript": "^5.8.3",
+    "vite": "^7.0.0",
+    "vite-plugin-pwa": "^1.0.0",
+    "vitest": "^3.2.4",
+    "workbox-window": "^7.3.0"
+  }
+}
